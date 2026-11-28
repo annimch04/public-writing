@@ -14,7 +14,7 @@ related_projects:
 source_repository: "https://github.com/annimch04/fieldlight-mesh"
 ---
 
-> **November 27, 2026 implementation update:** Mella's Mac–System76 worker has now demonstrated approved, recoverable cross-machine research execution. This is a related but distinct implementation; it does not close the Mesh SIL transport or protocol security gaps documented below. Read [Fieldlight Mesh: From Message Passing to Governed Work](https://fieldlight.com/writing/fieldlight-mesh-from-message-passing-to-governed-work/).
+> **November 27, 2026 implementation update:** Mella's Mac–System76 worker has now demonstrated approved, recoverable cross-machine research execution. This is a related but distinct implementation; it does not close the Mesh SIL transport or protocol security gaps documented below. Read [Fieldlight Mesh: From Message Passing to Governed Work](https://github.com/annimch04/public-writing/blob/main/edge-infrastructure-and-safety/fieldlight-mesh-from-message-passing-to-governed-work.md).
 
 # Fieldlight Mesh: What Works, What Doesn't Yet, and What Comes Next
 
