@@ -10,6 +10,10 @@ Cross-repository works are tracked in the [Institutional Works Register](INSTITU
 
 ## Latest publication
 
+[What an Orchard Makes Possible](meaning-power-and-symbolism/what-an-orchard-makes-possible.md) — [Read on Fieldlight](https://fieldlight.com/writing/what-an-orchard-makes-possible/). 2 December 2026.
+
+## Previous publication
+
 [The Third Institution](runtime-trust-and-governance/the-third-institution.md) — [Read on Fieldlight](https://fieldlight.com/writing/the-third-institution/). 19 November 2026.
 
 ## Previous publication
