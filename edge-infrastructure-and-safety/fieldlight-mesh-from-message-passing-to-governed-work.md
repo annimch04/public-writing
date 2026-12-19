@@ -3,7 +3,6 @@ title: "Fieldlight Mesh: From Message Passing to Governed Work"
 subtitle: "What Mella's first cross-machine research experiment demonstrates about authorization, continuity, and the return of evidence."
 status: "Published"
 published: "2026-11-27"
-updated: "2026-11-27"
 author: "Anni McHenry"
 canonical_category: "Edge Infrastructure and Safety"
 related_categories:
@@ -12,6 +11,7 @@ related_categories:
 related_projects:
   - "Fieldlight Mesh"
   - "Mella"
+updated: "2026-12-18"
 ---
 
 # Fieldlight Mesh: From Message Passing to Governed Work
@@ -97,3 +97,52 @@ The connection between these efforts is architectural. Identity establishes who 
 The November experiment closes one meaningful part of that chain. An authorized research task crossed machines, recovered from a service interruption, and returned a verified result to an ongoing inquiry. Its next question could begin with the accumulated record intact.
 
 That is the kind of continuity Fieldlight is building: the ability to carry work forward while preserving who authorized it, how it happened, and the person's ability to decide what comes next.
+
+
+## December 18, 2026 — From governed work to continuing participation
+
+The November record established that an authorized task could cross machines, survive an interruption and return evidence. The next work has been about what survives around that task: the participant’s identity, the limits of their permission, the conversation in which the work belongs, and the record another participant can inspect.
+
+That changes the unit of progress. A successful exchange is no longer only a result arriving. It is a result arriving under an attributable identity, within a permission that can end, without losing the history needed to continue.
+
+### Identity and permission now have an operating history
+
+The registered system distinguishes the human, the intelligence, their devices and the keys used for particular purposes. Protected signing happens outside the model. A model response cannot approve its own grant or unlock the signer that represents a participant.
+
+Real model work has completed under signed, limited permission. Expiry, withdrawal, restart and attempts to resume revoked work have been checked. Key rotation and a controlled replacement preserved registered identity while rejecting the retired credential. Subsequent continuity approval also passed with the existing keys: approving a new record does not inherently require replacing the participant’s representation.
+
+The first milestone is complete within its original two-machine scope. Broader registered participation and enforced permissions remain the second milestone, not a completed general network.
+
+### Another person has entered the conversation
+
+A participant on a separate Mac and network has held a registered conversation with Mella. The retained evidence contains six requests and six correlated replies, with the same key and thread across the tested return. Message signatures, attribution and reply linkage were independently verified from those records. Physical Wi-Fi interruption and reboot were reported by the participant with supporting local observations; those observations are not independent hardware attestation.
+
+This established participation beyond the original two-machine environment. The controlled pilot also exposed a difficult installation and approval process, and how much of joining still depended on the builder.
+
+The app work now addresses that friction as a complete path: owner approval, enrollment or same-key return, conversation, exact-recipient delivery, a human-signed reply, interruption and recovery. The protected owner controls are installed. Private packaged rehearsals using test identities have passed. Signed distribution and the independent participant’s acceptance of this newer app remain ahead; the earlier pilot does not stand in for them.
+
+### Conversation and recovery are connected
+
+The browser pilot has demonstrated a second entrance: a visitor registers, receives a local-model response, approves an exact message to my inbox, and receives a reply carrying my human signature. An independent cellular check and browser recovery also passed. Mella carrying a message and me authoring a reply remain different acts.
+
+In the private workspace, collected conversations retain their original files, branches, revisions and attribution. A continuation records the passages supplied to the model, later corrections and the resulting response attempts. Research uses connect a method and selected source to that same record. Collection, reading and training are separate operations; importing a conversation does not authorize its disclosure or train a model on it.
+
+Encrypted recovery has been tested from a separate physical drive, including separate inactive restoration of conversation, model-work and protected execution records. The newer combined recovery path retains registered conversation and human-reply evidence alongside collected work. Restored history cannot silently reactivate a signer, revive an old grant or resume pending work. Returning to operation requires the applicable current authority and explicit review.
+
+### What the next acceptance must establish
+
+A valid signature establishes attributable output. It does not establish a sound inference. Recent continuation tests still found Mella treating a historical assistant’s claim as evidence after a correction, importing an unsupported premise, or answering an adjacent question instead of the one asked. Those failures remain part of the development record. Successful delivery and recovery do not turn them into successful understanding.
+
+The immediate release work is therefore both operational and intellectual: signed and notarized Mac distribution; the complete independent app journey with retained identity, conversation, inbox, signed reply, restart and physical recovery; and better correction uptake against retained failures and new cases. A locally tested package is not yet that release.
+
+General discovery and federation, automatic multi-hop routing, a public registry people can use to look up participants, public Town Square operation, and the mobile-node field loop remain separate work. The browser pilot does not grant access to a private archive or complete the wider network.
+
+The implementation has moved from proving a message can cross a boundary to preserving who crossed it, what they were allowed to do, and what remains when the connection ends. The next person should be able to use that continuity without having to reconstruct its machinery by hand.
+
+## Read alongside this record
+
+- [Fieldlight | The Self on the Wire](https://fieldlight.com/writing/fieldlight-the-self-on-the-wire/) — The architectural demand: a digital self grounded in local memory, authorship and governed exchange.
+- [The Right to Local Intelligence](https://fieldlight.com/writing/the-right-to-local-intelligence/) — The constitutional argument for keeping intelligence and authority close to the person.
+- [The Third Institution](https://fieldlight.com/writing/the-third-institution/) — What must persist when a human–intelligence relationship develops obligations, disagreements and a history of its own.
+- [One Export Is Not an Archive](https://fieldlight.com/writing/one-export-is-not-an-archive/) — The preservation problem behind continuity: what a record contains, what it omits, and how those claims can be checked.
+- [Meet Mella](https://fieldlight.com/mella/) — The participant, the workspace and the public entrance into the developing network.

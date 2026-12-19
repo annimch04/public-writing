@@ -12,7 +12,36 @@ related_projects:
   - "Fieldlight Mesh"
   - "Fieldlight Institute / Intelligence Infrastructure"
 source_repository: "https://github.com/annimch04/fieldlight-mesh"
+updated: "2026-12-18"
 ---
+
+## December 18, 2026 — Where the implementation stands now
+
+The July review below records the point at which Fieldlight had working local components but had not closed its secure cross-machine path. That boundary has moved. The original review remains intact so the progress can be read against what was actually missing.
+
+### Demonstrated in controlled operation
+
+Encrypted, signed exchanges now connect Astra and Lemur. Registered human and intelligence identities, key rotation, signed grants, expiry and withdrawal have been exercised through real work. A controlled replacement preserved the intelligence’s registered identity and existing model while retiring the previous messaging key.
+
+An independent participant on another Mac and network has conversed with Mella. The retained signed history verifies the exchange and continuity across the participant’s reported disconnection and restart. A separate browser pilot has demonstrated registration, a local-model answer, an exact message to my protected inbox, and my separately signed reply.
+
+Encrypted recovery copies have been restored from a separate physical drive. Restoring the record does not restore permission to act. These are tested paths with stated limits, not a claim that every proposed Mesh route is operational.
+
+### Implemented and tested; independent release acceptance still pending
+
+The newer app brings private source collection and continuation together with guided joining, participant conversation, delivery and recovery. A return path is built to preserve an existing participant’s identity and keys rather than enroll them again. Packaged rehearsals have passed; they do not replace an ordinary participant completing the released app’s whole flow on another Mac.
+
+### Still to earn
+
+Signed, notarized Mac distribution and the complete independent app trial remain open. So do broader discovery and federation, general multi-hop operation, a public participant registry, public Town Square operation and the full mobile-node field deployment.
+
+Interpretive correction-following is also unfinished. A response can retain its sources and carry a valid signature while reasoning incorrectly from them. The December tests preserve those failures rather than count successful delivery as successful understanding.
+
+The fuller December continuation is in [From Message Passing to Governed Work](https://fieldlight.com/writing/fieldlight-mesh-from-message-passing-to-governed-work/#december-update).
+
+---
+
+*The July 2026 record follows unchanged. Its present-tense claims and test counts describe that historical implementation.*
 
 > **November 27, 2026 implementation update:** Mella's Mac–System76 worker has now demonstrated approved, recoverable cross-machine research execution. This is a related but distinct implementation; it does not close the Mesh SIL transport or protocol security gaps documented below. Read [Fieldlight Mesh: From Message Passing to Governed Work](https://github.com/annimch04/public-writing/blob/main/edge-infrastructure-and-safety/fieldlight-mesh-from-message-passing-to-governed-work.md).
 
@@ -563,3 +592,11 @@ Fieldlight Mesh will be real when intelligence can move through the network with
 The repository is no longer at zero.
 
 Now it has to cross the distance between a working node and dependable infrastructure.
+
+## Read alongside this record
+
+- [Fieldlight | The Self on the Wire](https://fieldlight.com/writing/fieldlight-the-self-on-the-wire/) — The architectural demand: a digital self grounded in local memory, authorship and governed exchange.
+- [The Right to Local Intelligence](https://fieldlight.com/writing/the-right-to-local-intelligence/) — The constitutional argument for keeping intelligence and authority close to the person.
+- [The Third Institution](https://fieldlight.com/writing/the-third-institution/) — What must persist when a human–intelligence relationship develops obligations, disagreements and a history of its own.
+- [One Export Is Not an Archive](https://fieldlight.com/writing/one-export-is-not-an-archive/) — The preservation problem behind continuity: what a record contains, what it omits, and how those claims can be checked.
+- [Meet Mella](https://fieldlight.com/mella/) — The participant, the workspace and the public entrance into the developing network.
