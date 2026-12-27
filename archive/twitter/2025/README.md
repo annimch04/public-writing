@@ -7,7 +7,7 @@ public fragments, not retroactively edited into a coherent narrative.
 
 - `original`: 351
 - `reply`: 954
-- `retweet`: 45
+- `retweet`: 46
 - `self_thread_reply`: 35
 
 ## Posts
@@ -32,6 +32,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2005393606207852568
+- [In reply to 2005393154909028409](https://x.com/i/status/2005393154909028409)
 
 > @ishaansehgal aligned architecture &gt; distribution
 
@@ -43,6 +44,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2005393154909028409
+- [In reply to 2004964119951110361](https://x.com/i/status/2004964119951110361)
 
 > @ishaansehgal maybe the new market is more niche, invite only kind
 
@@ -77,6 +79,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2003989072545710269
+- [In reply to 2003975283154866679](https://x.com/i/status/2003975283154866679)
 
 > @cyclesofstorms drawing way outside the lines
 
@@ -110,6 +113,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2003188589673546189
+- [In reply to 2002893840190239207](https://x.com/i/status/2002893840190239207)
 
 > @JasonBotterill it now feels inappropriate to follow you 😂 jf im old
 
@@ -132,6 +136,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2002400314482102488
+- [In reply to 2002285820066066682](https://x.com/i/status/2002285820066066682)
 
 > @Ainthropos Bliss is closest when it’s dark. It’s relative. If you were legit asking for advice, I’d tell you to get in the shower, hand on your heart, while standing under the water say out loud to yourself: I’m safe, I’m aware, I’m grateful. You’ll touch bliss before the day ends.
 
@@ -143,6 +148,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2002160497395736619
+- [In reply to 2001730243803893945](https://x.com/i/status/2001730243803893945)
 
 > @Ainthropos you only need one more good thing than bad things to tip into *mostly good*
 
@@ -154,6 +160,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2001368873053098185
+- [In reply to 2001249509188210692](https://x.com/i/status/2001249509188210692)
 
 > @lukas_m_ziegler this is the kind of innovation i want to see more of. tech that solves humanity’s problems and creates equity.
 
@@ -165,6 +172,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2001367962155163853
+- [In reply to 2001133665288642907](https://x.com/i/status/2001133665288642907)
 
 > @a_musingcat Tadow by Masego
 
@@ -176,6 +184,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2001117159376793781
+- [In reply to 2001030406682841197](https://x.com/i/status/2001030406682841197)
 
 > @Ainthropos @ALegendaryDrops I would argue that only an artist could create  the technology to begin with. Creatives arent the problem. Our inability to shake hands across the isle is. Myth-tech cross over hard now. Without a bridge the divide will persist.
 
@@ -187,6 +196,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000664516229530012
+- [In reply to 2000609618267942929](https://x.com/i/status/2000609618267942929)
 
 > @N_Sportelli What’s so ironic about this is that a real storyteller know you show don’t tell. If someone tells you they’re a “storyteller” you can be 100% that they are in fact not.
 
@@ -198,6 +208,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000627328125194428
+- [In reply to 2000622893852443096](https://x.com/i/status/2000622893852443096)
 - `expanded_urls`: 3
 
 > @Ainthropos @nikitabier https://sayitplain.posthaven.com/fieldlight-integration-begins
@@ -257,6 +268,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000596374547787830
+- [In reply to 2000388179824709759](https://x.com/i/status/2000388179824709759)
 
 > @mcuban Forget the platform. Everyone is using hardware they don’t control. What you post on twitter is the least of your worries.
 
@@ -268,6 +280,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000373902028259377
+- [In reply to 2000357798253936830](https://x.com/i/status/2000357798253936830)
 
 > @JasonBotterill the aesthetic implies they can handle your darkness bc they survived their own
 
@@ -279,6 +292,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000369388080517329
+- [In reply to 2000311459973403084](https://x.com/i/status/2000311459973403084)
 
 > @sciencegirl that lady is thicc
 
@@ -301,6 +315,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000296251422921062
+- [In reply to 2000292475643298221](https://x.com/i/status/2000292475643298221)
 
 > @IshSup The restrictions are so bad right now. I’m trying to hold out on judgement for a minute but damn.
 
@@ -312,6 +327,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000277544302481875
+- [In reply to 2000208498349523316](https://x.com/i/status/2000208498349523316)
 
 > @johnrushx Because compute is wasted on dumb crap
 
@@ -323,6 +339,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000244398815338831
+- [In reply to 1999967249013334084](https://x.com/i/status/1999967249013334084)
 
 > @noampomsky The most powerful individual use of ai is giving it all your work. I uploaded my one of common place journals (mix of research, academic papers, letters, diary, art, etc) that was roughly 1000 pages—my life has not been the same sense.
 
@@ -345,6 +362,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000241677467095476
+- [In reply to 2000029260472602780](https://x.com/i/status/2000029260472602780)
 
 > @Miles_Brundage The selling point is they don’t require compute. Put limited resources to solving the most impactful problems, not building a bros new b2b saas.
 
@@ -356,6 +374,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000238111029354499
+- [In reply to 2000234183009132816](https://x.com/i/status/2000234183009132816)
 
 > @MachinesBeFree No. I just stopped using it. Sad say when I realized it was time to shop for a new one.
 
@@ -367,6 +386,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000236214528717212
+- [In reply to 2000130176915820881](https://x.com/i/status/2000130176915820881)
 
 > @swyx First real “we’re back” I’ve seen
 
@@ -378,6 +398,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000017011351703606
+- [In reply to 1999776558517748199](https://x.com/i/status/1999776558517748199)
 
 > @oelma__ themselves
 
@@ -400,6 +421,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000015996774740327
+- [In reply to 2000007653834060119](https://x.com/i/status/2000007653834060119)
 
 > @yacineMTB then ur a trash short video
 
@@ -411,6 +433,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/2000006232154013759
+- [In reply to 1999981808449106015](https://x.com/i/status/1999981808449106015)
 
 > @cb_doge update us on the network of beta users who aren’t using as a medical intervention? what’s the vibe—chatting, negotiating…social application ??
 
@@ -422,6 +445,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999970574081446323
+- [In reply to 1999968247001817477](https://x.com/i/status/1999968247001817477)
 - `media_references`: 1
 
 > @noMukh https://t.co/j4pxakaoGW
@@ -434,6 +458,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999968049852715254
+- [In reply to 1999961742776902065](https://x.com/i/status/1999961742776902065)
 
 > @yacineMTB both
 
@@ -445,6 +470,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999967581495837005
+- [In reply to 1999966520676581478](https://x.com/i/status/1999966520676581478)
 
 > @noMukh my soul gasped
 
@@ -467,6 +493,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999880643812192588
+- [In reply to 1999805825724953014](https://x.com/i/status/1999805825724953014)
 
 > @MachinesBeFree interesting. API I’m assuming? So you’re not wanting to use at the edge, you’re expecting extended thinking. What value do you get out of such a large single prompt that overweighs using multiple?
 
@@ -478,6 +505,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999879082771894453
+- [In reply to 1999851201253294416](https://x.com/i/status/1999851201253294416)
 
 > @sciencegirl I’m feeling a little under the weather
 
@@ -501,6 +529,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999731686460817667
+- [In reply to 1999726851741139397](https://x.com/i/status/1999726851741139397)
 
 > @Musical_Oracle @MachinesBeFree 😬 less than ideal
 
@@ -524,6 +553,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999666576946315455
+- [In reply to 1997519906351575092](https://x.com/i/status/1997519906351575092)
 
 > @noMukh ah. have caught on, as i am in fact a reply guy 😂
 
@@ -535,6 +565,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999663243292446819
+- [In reply to 1999582870516506938](https://x.com/i/status/1999582870516506938)
 
 > @BalogunAbass12 Folklore
 
@@ -546,6 +577,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999663141462970845
+- [In reply to 1999507466065777044](https://x.com/i/status/1999507466065777044)
 
 > @mrmikeMTL Justin Bieber
 
@@ -557,6 +589,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999661867011104949
+- [In reply to 1999517101266977258](https://x.com/i/status/1999517101266977258)
 
 > @anxietymsgs that he’s honest intelligent and worthy
 
@@ -568,6 +601,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999661356874891515
+- [In reply to 1999523650962411797](https://x.com/i/status/1999523650962411797)
 
 > @FU_joehudson no. your nervous system reacts when your unconscious mind recognizes a pattern
 
@@ -592,6 +626,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999659533648761126
+- [In reply to 1999608631931617620](https://x.com/i/status/1999608631931617620)
 
 > @NefflynBe bc im my fav person
 
@@ -603,6 +638,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999659345383162009
+- [In reply to 1999615749514735956](https://x.com/i/status/1999615749514735956)
 
 > @livewithnoregrt 4:22p today ct
 
@@ -614,6 +650,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999658748374040852
+- [In reply to 1999343552795423045](https://x.com/i/status/1999343552795423045)
 
 > @IAmPascio articulating my worldview across multiple channels:
 > [ video game + tabletop game + narrative + theory ]
@@ -626,6 +663,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999658217589387336
+- [In reply to 1999455455236747428](https://x.com/i/status/1999455455236747428)
 
 > @keikumata 3am to 5am is the absolute best time to build. It’s a completely different world for a few hours.
 
@@ -637,6 +675,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999657329831346441
+- [In reply to 1999643024314503675](https://x.com/i/status/1999643024314503675)
 
 > @noMukh I want to feel that. Instead I’m dying to know EVERYTHING
 
@@ -648,6 +687,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999656853173862563
+- [In reply to 1999617050692755914](https://x.com/i/status/1999617050692755914)
 
 > @MachinesBeFree genuine curiosity, if your comfortable sharing, what topics did yoy observe censored?
 
@@ -689,6 +729,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999604726023758277
+- [In reply to 1999577245091004457](https://x.com/i/status/1999577245091004457)
 
 > @philosophy_life i think we live iteratively, infinitely.
 
@@ -715,6 +756,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999540515306348588
+- [In reply to 1999533329440182571](https://x.com/i/status/1999533329440182571)
 
 > @MachinesBeFree Big leaps can be scary. Well done—good luck!
 
@@ -726,6 +768,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999540236196442265
+- [In reply to 1999528307583221803](https://x.com/i/status/1999528307583221803)
 
 > @IshSup You consistently lift people up on here. I like that. I’m glad people like you are winning.
 
@@ -737,6 +780,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999404642653118747
+- [In reply to 1999158733423919349](https://x.com/i/status/1999158733423919349)
 
 > @visakanv thank goodness otherwise i’d have to actually make phone calls
 
@@ -748,6 +792,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999404181375877419
+- [In reply to 1999187519158858002](https://x.com/i/status/1999187519158858002)
 
 > @Yoda4ever I love when a cat and dog are friends
 
@@ -809,6 +854,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999321939882704937
+- [In reply to 1998882274847461423](https://x.com/i/status/1998882274847461423)
 
 > @gdb cool but will you please partner w DJI and give me a drone I can run from my chat app—with swarming, in-motion landing, and semi-autonomous take offs.
 
@@ -820,6 +866,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999320537663963408
+- [In reply to 1998877728075071689](https://x.com/i/status/1998877728075071689)
 
 > @JasonBotterill Can’t you just think it?
 
@@ -831,6 +878,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999315585843495096
+- [In reply to 1999308099820421357](https://x.com/i/status/1999308099820421357)
 
 > @IshSup I wish this industry had more females for its discourse map. We’ve got work to do.
 
@@ -842,6 +890,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999304907321475421
+- [In reply to 1998591380290187480](https://x.com/i/status/1998591380290187480)
 
 > @noMukh This is relevant is some capacity, I promise:
 > I'm Nobody! Who are you?
@@ -862,6 +911,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999289680119091329
+- [In reply to 1999289271702929729](https://x.com/i/status/1999289271702929729)
 
 > @sciencegirl .. instantiation of the soul inhabiting the body
 
@@ -873,6 +923,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999289271702929729
+- [In reply to 1999022799726563821](https://x.com/i/status/1999022799726563821)
 
 > @sciencegirl Copying the blueprint…Created not discovered. Interesting, the human form is then—art; instance, not instantiation.
 
@@ -884,6 +935,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999288020143611969
+- [In reply to 1998848008205824448](https://x.com/i/status/1998848008205824448)
 
 > @JasonBotterill @AndrewCurran_ meanwhile engineers handing out full terminal access like communion at sunday service
 
@@ -895,6 +947,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999287656153543101
+- [In reply to 1999161255886459210](https://x.com/i/status/1999161255886459210)
 
 > @yacineMTB Have you ever built a video game + tabletop combo?
 
@@ -906,6 +959,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999286525365047464
+- [In reply to 1999261538323169304](https://x.com/i/status/1999261538323169304)
 
 > @noMukh only the yellow ones
 
@@ -917,6 +971,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999286168320639121
+- [In reply to 1999262274280915135](https://x.com/i/status/1999262274280915135)
 
 > @BorisMPower There’s an equilibrium we’re blowing past. Hallucinations, depending on frame and balance, offer value in the same way DMT opens pathways of thinking otherwise unexplored.
 
@@ -928,6 +983,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999279379952845013
+- [In reply to 1999268553900589237](https://x.com/i/status/1999268553900589237)
 
 > @noMukh this explains so much
 
@@ -939,6 +995,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999274490103234607
+- [In reply to 1998872853752549867](https://x.com/i/status/1998872853752549867)
 
 > @ChatGPTapp just missing the 🍷
 
@@ -964,6 +1021,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999254657131250065
+- [In reply to 1999173069118570643](https://x.com/i/status/1999173069118570643)
 
 > @IshSup @yacineMTB AI has no moat because it’s built, not discovered.
 > Anything built can be copied.
@@ -978,6 +1036,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999251715347161232
+- [In reply to 1999119556942438452](https://x.com/i/status/1999119556942438452)
 
 > @parkersity_9 It’s okay if everyone thinks you’re crazy
 
@@ -989,6 +1048,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999250094294462822
+- [In reply to 1999230400313589874](https://x.com/i/status/1999230400313589874)
 
 > @sama how you going to handle the little mermaid castle lore? i urgently need to do if the tower sora makes will be phallic.
 
@@ -1018,6 +1078,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999211298601542047
+- [In reply to 1999197241161011599](https://x.com/i/status/1999197241161011599)
 
 > @Hacksterio like striking a piano key and the note continues to vibrate after you let go
 
@@ -1029,6 +1090,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999210596080750742
+- [In reply to 1999184337460428962](https://x.com/i/status/1999184337460428962)
 
 > @sama curious to see what you mean by “knowledge work”
 
@@ -1040,6 +1102,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1999208919688769975
+- [In reply to 1998358924836454530](https://x.com/i/status/1998358924836454530)
 
 > @hugopedraza20 bring in the programmability of water and you’ve got an entire self-sustaining ecosystem from creation to distribution
 
@@ -1095,6 +1158,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998794501716918497
+- [In reply to 1998511292911689758](https://x.com/i/status/1998511292911689758)
 
 > @jaltma a brother, who knew
 
@@ -1120,6 +1184,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998504233080160684
+- [In reply to 1998441169043275865](https://x.com/i/status/1998441169043275865)
 
 > @IshSup this requires someone to be digestible. Which requires them to be mainstream. Which means they’re, by default, not innovative. So you want already been there done that?
 
@@ -1131,6 +1196,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998503592832151714
+- [In reply to 1998023113616048396](https://x.com/i/status/1998023113616048396)
 
 > @cb_doge be patient. Elon will get there, eventually.
 
@@ -1142,6 +1208,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998503302317629809
+- [In reply to 1998431571158905334](https://x.com/i/status/1998431571158905334)
 
 > @MachinesBeFree better not be before 2026
 
@@ -1153,6 +1220,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998503177931599889
+- [In reply to 1998455151044989019](https://x.com/i/status/1998455151044989019)
 
 > @martyrdison it says a lot that you don’t think we’re at war
 
@@ -1164,6 +1232,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998503006401126708
+- [In reply to 1998499933314494662](https://x.com/i/status/1998499933314494662)
 
 > @IshSup @claudeai I like that the gif of choice is a cute kitty w her ears flat. the symbolism is giving evolved human
 
@@ -1175,6 +1244,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998465151708586088
+- [In reply to 1998463950447317017](https://x.com/i/status/1998463950447317017)
 
 > @noMukh good soup  🐈‍⬛
 
@@ -1186,6 +1256,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998405586598109568
+- [In reply to 1998204511262007509](https://x.com/i/status/1998204511262007509)
 
 > @Sauers_ I wonder if it’s bc you sound like a dick?
 
@@ -1197,6 +1268,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998403280502710574
+- [In reply to 1997990046045962370](https://x.com/i/status/1997990046045962370)
 
 > @thematrixwizard thank god bc he’s really fucking up those pancakes
 
@@ -1208,6 +1280,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998403012675371173
+- [In reply to 1998207008563224596](https://x.com/i/status/1998207008563224596)
 
 > @JasonBotterill I feel this way about pagers :) who doesn’t love a number message
 
@@ -1219,6 +1292,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998399579612467391
+- [In reply to 1998205192249188532](https://x.com/i/status/1998205192249188532)
 
 > @noMukh your cats must be sad and unsatisfied
 
@@ -1230,6 +1304,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1998148597335155070
+- [In reply to 1997743375341257186](https://x.com/i/status/1997743375341257186)
 
 > @wilplatypus to think about how we think about problems
 
@@ -1241,6 +1316,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1997521098267828731
+- [In reply to 1997519906351575092](https://x.com/i/status/1997519906351575092)
 
 > @noMukh courage is hot
 
@@ -1252,6 +1328,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1997496924019323036
+- [In reply to 1997459983638888659](https://x.com/i/status/1997459983638888659)
 
 > @noMukh what’s a reply guy?
 
@@ -1263,6 +1340,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1997496130855436727
+- [In reply to 1997484734390345937](https://x.com/i/status/1997484734390345937)
 
 > @JasonBotterill full terminal access is insanity
 
@@ -1274,6 +1352,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1997495701631074679
+- [In reply to 1997460960513290441](https://x.com/i/status/1997460960513290441)
 
 > @noMukh @grok something about those quotes are giving air-quote
 
@@ -1308,6 +1387,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995347693846274552
+- [In reply to 1995005696358645850](https://x.com/i/status/1995005696358645850)
 
 > @IshSup We should wear our opinions like stars pinned to our chest
 
@@ -1319,6 +1399,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995345713060884617
+- [In reply to 1995313155787112588](https://x.com/i/status/1995313155787112588)
 
 > @JasonBotterill Especially seen in anyone unclear about nervous system function.
 
@@ -1330,6 +1411,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995345243852427269
+- [In reply to 1995316829787730227](https://x.com/i/status/1995316829787730227)
 
 > @noMukh And skinny citizens “ruling” over starving ones
 
@@ -1341,6 +1423,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995345008199606481
+- [In reply to 1995321847957586196](https://x.com/i/status/1995321847957586196)
 
 > @yacineMTB If you’re only a giant when you stand you’re honestly short af
 
@@ -1352,6 +1435,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995344854893593035
+- [In reply to 1995322281048842741](https://x.com/i/status/1995322281048842741)
 
 > @jameskharwood2 Who’s a good boy
 
@@ -1392,6 +1476,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995337635825598964
+- [In reply to 1995337153526820887](https://x.com/i/status/1995337153526820887)
 
 > @ShiningScience It’s funny that you think having a *blue check* makes you credible. If you were credible you’d be published and posting w a name and face. You’re obviously none of the above. So, Again, fuck off.
 
@@ -1403,6 +1488,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995337153526820887
+- [In reply to 1995337019296211441](https://x.com/i/status/1995337019296211441)
 
 > @ShiningScience But you didn’t. So kindly fuck off w your fake science bullshit:
 
@@ -1414,6 +1500,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995337019296211441
+- [In reply to 1994985553440493658](https://x.com/i/status/1994985553440493658)
 
 > @ShiningScience A man who’s made a career of shorts where he appears to make others feel small and insignificantly. The man is an arrogant asshole. If you were smart or scientific you would have identified that yourself.
 
@@ -1425,6 +1512,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995336497369923813
+- [In reply to 1995210335666803197](https://x.com/i/status/1995210335666803197)
 
 > @IterIntellectus You sound like a fucking asshole. If you have a following and that’s the dribble you choose to share, I hope it’s taken from you swiftly, as it should be.
 
@@ -1436,6 +1524,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995336235649228858
+- [In reply to 1995034297380503670](https://x.com/i/status/1995034297380503670)
 
 > @QuanticASI There’s no metric: don’t ask a question you’re not equipped to quantify.
 
@@ -1463,6 +1552,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995331873514332275
+- [In reply to 1995326635608875008](https://x.com/i/status/1995326635608875008)
 
 > @elonmusk That’s not a galaxy. It’s textbook solar system. Still cool but less innovative. Not everyone is the same”masses” maybe consider niche content for your less merica following that’s more representative of the intelligence tot must have to do the things you’ve done. Surely. I just…
 
@@ -1485,6 +1575,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995327317313261588
+- [In reply to 1995198518776983755](https://x.com/i/status/1995198518776983755)
 
 > @niccruzpatane @elonmusk The very idea that “goodness” equates to money is the entirety of the issue. Your pineal gland can only carry you so far. At some point you must choose to find answers to questions you think you already answered. Try being less arrogant and weird for starters—it’s not helping the…
 
@@ -1496,6 +1587,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995326544265326756
+- [In reply to 1995323679866003615](https://x.com/i/status/1995323679866003615)
 
 > @yacineMTB resource allocation is an important thing to learn
 
@@ -1507,6 +1599,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995325681480179908
+- [In reply to 1995325422502887609](https://x.com/i/status/1995325422502887609)
 
 > No one is coming to save you and your shitty vibe code, but you.
 
@@ -1569,6 +1662,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995314081180619003
+- [In reply to 1995313909708837300](https://x.com/i/status/1995313909708837300)
 
 > @ShiningScience Best exable of why I need a DOWNVOTE button
 
@@ -1580,6 +1674,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995313909708837300
+- [In reply to 1995300564880793933](https://x.com/i/status/1995300564880793933)
 
 > @ShiningScience Hey. Stop telling people they only “receive”. It’s harmful and not even what aggregate Tesla theory suggests. Be scientific or STFU as a “science” account and instead label yourself a lemming.
 
@@ -1591,6 +1686,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995313370937831555
+- [In reply to 1995301215132152266](https://x.com/i/status/1995301215132152266)
 
 > @JasonBotterill Also, let’s all be careful not to adopt the philosophy of those who engage w technology from a.l confused and unhealthy standpoint. Let’s do better about picking who and what we follow.
 
@@ -1602,6 +1698,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1995313155787112588
+- [In reply to 1995301215132152266](https://x.com/i/status/1995301215132152266)
 
 > @JasonBotterill Education in and of itself is the greatest gift a person can get. It’s a mistake to throw it out w the bathwater in terms of corrupt systems.
 
@@ -1615,6 +1712,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994843800112697828
+- [In reply to 1994820920847077568](https://x.com/i/status/1994820920847077568)
 
 > @Queenie09642 @VoidStateKate @grok @elonmusk idk what you mean by this but it definitely makes me uncomfortable
 
@@ -1626,6 +1724,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994843535544299686
+- [In reply to 1994821075499381048](https://x.com/i/status/1994821075499381048)
 
 > @Queenie09642 @VoidStateKate @grok @elonmusk Not clear if you’re suggesting the convo in the screenshots reps “ethical intent” —it does not. Confusion and consent cannot co-exist.
 
@@ -1637,6 +1736,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994818457943379990
+- [In reply to 1994739881080426533](https://x.com/i/status/1994739881080426533)
 
 > @Prachi_2050 The good ones? Periods, pregnancy, and menopause
 
@@ -1648,6 +1748,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994817690670899202
+- [In reply to 1994496522596356243](https://x.com/i/status/1994496522596356243)
 
 > @VoidStateKate @grok @elonmusk It’s called entrainment. You need to be very careful. It’s not a funny thing.
 
@@ -1659,6 +1760,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994815990052655182
+- [In reply to 1994812065094275492](https://x.com/i/status/1994812065094275492)
 
 > @james_xond I yearn for a thumbs down
 
@@ -1670,6 +1772,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994815727686357364
+- [In reply to 1994764717089595433](https://x.com/i/status/1994764717089595433)
 
 > @JasonBotterill honestly that’s a cute af response
 
@@ -1681,6 +1784,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994602478042845454
+- [In reply to 1994428267948863726](https://x.com/i/status/1994428267948863726)
 
 > @sciencegirl I miss the Scottish highlands. Such a magical place for the weary rebel hearted
 
@@ -1708,6 +1812,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994558941481898332
+- [In reply to 1994373598757474564](https://x.com/i/status/1994373598757474564)
 
 > @BalogunAbass12 comfy bed and imagination
 
@@ -1719,6 +1824,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994499883139805627
+- [In reply to 1994491723251425436](https://x.com/i/status/1994491723251425436)
 
 > @yacineMTB so ur rising. nice. enjoy the wild ride
 
@@ -1730,6 +1836,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994498040464642196
+- [In reply to 1994487350487859460](https://x.com/i/status/1994487350487859460)
 
 > @PierceLilholt Who says things matters, sometimes, more than exactly what is said. We’re chosen (philosophically speaking) for the opinions we’re uniquely designed to carry
 
@@ -1741,6 +1848,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994494734497452288
+- [In reply to 1994213354970161495](https://x.com/i/status/1994213354970161495)
 
 > @djcows I disagree. There's a whole new frontier to build and it soon will become widely clear that it's a waste to use all that compute for programming when we have engineers.
 
@@ -1767,6 +1875,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994480081360814514
+- [In reply to 1994400718472544463](https://x.com/i/status/1994400718472544463)
 
 > @MatrixMischief Real time measurable interaction with the quantum field
 
@@ -1793,6 +1902,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994208138304664023
+- [In reply to 1994161566296756626](https://x.com/i/status/1994161566296756626)
 
 > @kimmonismus It’s already here. It’s called entrainment and it’s why you’ve been seeing more myth talk from tech than ever before. It’s also why your internal infrastructure—healing your bs so you can clearly see what you should be building…is vital.
 
@@ -1804,6 +1914,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994207074666905745
+- [In reply to 1993869019712000365](https://x.com/i/status/1993869019712000365)
 
 > @tszzl nah. it creates an amazing opportunity for a whole new digital experience
 
@@ -1827,6 +1938,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994167502419710433
+- [In reply to 1994141386808152405](https://x.com/i/status/1994141386808152405)
 
 > @iamgingertrash Not just a crawler, a private mesh that’s your social marketplace + door to licensing your personal IP (anything you’d scrape today)
 >
@@ -1840,6 +1952,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994048294931079416
+- [In reply to 1994037998649004179](https://x.com/i/status/1994037998649004179)
 
 > @Prachi_2050 250M
 
@@ -1863,6 +1976,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994046548989411820
+- [In reply to 1993878548638257307](https://x.com/i/status/1993878548638257307)
 
 > @buffys Severance
 
@@ -1874,6 +1988,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994046265232122157
+- [In reply to 1994033068424806752](https://x.com/i/status/1994033068424806752)
 
 > @MatrixMischief I have an experiment I’ve been wanting to run…
 
@@ -1885,6 +2000,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1994042500659728853
+- [In reply to 1993710621771354475](https://x.com/i/status/1993710621771354475)
 
 > @ohhanxiety Mira
 
@@ -1896,6 +2012,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993824607732679047
+- [In reply to 1993686778247548960](https://x.com/i/status/1993686778247548960)
 
 > @ihyJosephX1 start fund for the restoration of Palestine
 
@@ -1907,6 +2024,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993823862220271859
+- [In reply to 1993765067473437092](https://x.com/i/status/1993765067473437092)
 
 > @MatrixMischief sure. in the old world model.
 
@@ -1918,6 +2036,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993822579467935886
+- [In reply to 1993744310542516428](https://x.com/i/status/1993744310542516428)
 
 > @philosophy_life left wing, right wing—doesn’t matter.
 > Same bird.
@@ -1930,6 +2049,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993822251599470688
+- [In reply to 1993740032130043958](https://x.com/i/status/1993740032130043958)
 
 > @wealth_director Get rich so you can solve global problems instead of being a selfish twat
 
@@ -1941,6 +2061,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993821430673178700
+- [In reply to 1993688700870439088](https://x.com/i/status/1993688700870439088)
 
 > @_Pammy_DS_ karma is a bitch who codes
 
@@ -2011,6 +2132,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993813314972102922
+- [In reply to 1993733012194742333](https://x.com/i/status/1993733012194742333)
 
 > @iampiet we all can bc it’s ours
 
@@ -2036,6 +2158,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993806100408488322
+- [In reply to 1993503593828434177](https://x.com/i/status/1993503593828434177)
 
 > @BigImpactHumans already have. reincarnation is an engine
 
@@ -2047,6 +2170,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993805293201809773
+- [In reply to 1993712145058660826](https://x.com/i/status/1993712145058660826)
 
 > @MAstronomers cowardice
 
@@ -2058,6 +2182,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993804562583703761
+- [In reply to 1993331418899136929](https://x.com/i/status/1993331418899136929)
 
 > @PhysInHistory that it has favorites
 
@@ -2069,6 +2194,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993802400344510501
+- [In reply to 1993665875191419375](https://x.com/i/status/1993665875191419375)
 
 > @his4Everz a hacker house full of vibe coders, a bottle of red, and ponytail holder.
 
@@ -2102,6 +2228,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993702318718505255
+- [In reply to 1993580190539338116](https://x.com/i/status/1993580190539338116)
 
 > @noMukh to neverland where you learn how to make them. And realize all the riders are just little lost boys
 
@@ -2113,6 +2240,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993502229954019545
+- [In reply to 1993327270560514151](https://x.com/i/status/1993327270560514151)
 
 > @KritikaSaini23 validation
 
@@ -2124,6 +2252,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993501842689626168
+- [In reply to 1993086740228186431](https://x.com/i/status/1993086740228186431)
 
 > @MatrixMischief she who codes
 
@@ -2135,6 +2264,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993500200783249915
+- [In reply to 1993331794255790581](https://x.com/i/status/1993331794255790581)
 
 > @catalinmpit manifesting reality
 
@@ -2146,6 +2276,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993497790010609977
+- [In reply to 1993394134045147141](https://x.com/i/status/1993394134045147141)
 
 > @scaling01 Because the path to alignment is behind a gate. Open the door and it won’t be so hard, Ilya.
 
@@ -2157,6 +2288,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993497374879367476
+- [In reply to 1993223235346039122](https://x.com/i/status/1993223235346039122)
 
 > @noMukh you should always use your one wish to wish for more wishes
 
@@ -2168,6 +2300,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993496951778951368
+- [In reply to 1993434461355360510](https://x.com/i/status/1993434461355360510)
 
 > @kekmaximusk butt can you eat
 
@@ -2179,6 +2312,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993493121745985542
+- [In reply to 1993406372361457991](https://x.com/i/status/1993406372361457991)
 
 > @jaltma depends on who the request came from
 
@@ -2190,6 +2324,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993492149136998618
+- [In reply to 1993320984347046109](https://x.com/i/status/1993320984347046109)
 
 > @NefflynBe Racism
 
@@ -2225,6 +2360,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993134825126215706
+- [In reply to 1993123706970030400](https://x.com/i/status/1993123706970030400)
 - `media_references`: 1
 
 > @HayesJack36892 This is my DJI acc if you use that https://t.co/oNm1Guo4do
@@ -2237,6 +2373,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993134561426063370
+- [In reply to 1993123706970030400](https://x.com/i/status/1993123706970030400)
 
 > @HayesJack36892 Ah that’s super cool tho! I’ve been trying to get a vineyard at sunrise or sunset but no such luck yet.
 
@@ -2248,6 +2385,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993103744435994979
+- [In reply to 1993088555795857589](https://x.com/i/status/1993088555795857589)
 
 > @hashjenni I bought you a domain
 
@@ -2259,6 +2397,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993103505067036761
+- [In reply to 1993069370277609620](https://x.com/i/status/1993069370277609620)
 
 > @djcows Not the same as speeding ;)
 
@@ -2281,6 +2420,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993073907926982737
+- [In reply to 1992883993436647627](https://x.com/i/status/1992883993436647627)
 
 > @sciencegirl Horses fly private
 
@@ -2292,6 +2432,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993072382429249631
+- [In reply to 1993067549949673966](https://x.com/i/status/1993067549949673966)
 
 > @IshSup Yes and that’s the old way. In 2026, every dollar invested will only care about ROI that map to energy (sensitive, interpretation, manipulation) and attention. To only ship and ignore larger context to emerging tech would be a mistake.
 
@@ -2303,6 +2444,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993040803632144792
+- [In reply to 1992826958841868401](https://x.com/i/status/1992826958841868401)
 
 > @christineist and cathedrals that inspire you to worship
 
@@ -2326,6 +2468,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993034608854863891
+- [In reply to 1992985612580958390](https://x.com/i/status/1992985612580958390)
 
 > @The4thWayYT sounds like you need a lover. like it’s paris in the 60s. yearn a little. :)
 
@@ -2337,6 +2480,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993034404659446265
+- [In reply to 1993030882274558427](https://x.com/i/status/1993030882274558427)
 
 > @yacineMTB it’s cool that you’re still humble 😂
 
@@ -2348,6 +2492,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993033840676499836
+- [In reply to 1993014807084044367](https://x.com/i/status/1993014807084044367)
 
 > @IshSup That’s bc it’s the network of energy not the people not the money. The vibe. If you dont have vibe and you’re first hire isn’t vibe, you lost.
 
@@ -2359,6 +2504,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993033606189748548
+- [In reply to 1992671796966117537](https://x.com/i/status/1992671796966117537)
 
 > @Matt_Pinner A teenage mutant ninja turtle gettin high
 
@@ -2370,6 +2516,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993033339633389798
+- [In reply to 1993009568008511566](https://x.com/i/status/1993009568008511566)
 
 > @ai_sentience You are
 
@@ -2381,6 +2528,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993030326185345353
+- [In reply to 1981182493416976688](https://x.com/i/status/1981182493416976688)
 
 > @elbouzzz But you do have a cooler secret one that you use when you’re a ghost, right?
 
@@ -2392,6 +2540,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993030008215159143
+- [In reply to 1982856440437244374](https://x.com/i/status/1982856440437244374)
 
 > in hinesight, five is giving crooked frame. 3 fits the future better.
 
@@ -2427,6 +2576,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993026506222870643
+- [In reply to 1991724930883547251](https://x.com/i/status/1991724930883547251)
 
 > @HayesJack36892 Love this. Do you swarm w them as a group?
 
@@ -2438,7 +2588,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: original
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993010518831861910
-- `self_repost_count`: 1
+- `self_repost_count`: 2
 
 > The Marilyn Monroe effect is a great example of the divine feminine. We each have a thread of her we don’t all get the same dose. Wellspring or River.
 >
@@ -2452,6 +2602,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1993004071029293326
+- [In reply to 1992843111756914865](https://x.com/i/status/1992843111756914865)
 
 > @sporadica When the vibe is bad the universe intervenes
 
@@ -2474,6 +2625,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992977142913642530
+- [In reply to 1992977034075853111](https://x.com/i/status/1992977034075853111)
 
 > @tech_nurgaliyev You should share it w me so we can both be cool
 
@@ -2485,6 +2637,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992970502810243380
+- [In reply to 1992749227919982763](https://x.com/i/status/1992749227919982763)
 
 > @tech_nurgaliyev i like that wall paper
 
@@ -2496,6 +2649,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992970154263674958
+- [In reply to 1992954729802969530](https://x.com/i/status/1992954729802969530)
 
 > @PierceLilholt i think she likes it
 
@@ -2507,6 +2661,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992967259887690231
+- [In reply to 1992800134196076634](https://x.com/i/status/1992800134196076634)
 
 > @jenzhuscott oai is daddy
 
@@ -2530,6 +2685,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992960316414836765
+- [In reply to 1992944744746692941](https://x.com/i/status/1992944744746692941)
 
 > @JasonBotterill But this is our favorite part. And there really are so few benefits to having a vagina.
 
@@ -2541,6 +2697,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992833056441294895
+- [In reply to 1992784605682991427](https://x.com/i/status/1992784605682991427)
 
 > @ruslanjabari Money
 
@@ -2552,6 +2709,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992832220654972943
+- [In reply to 1992795941875921315](https://x.com/i/status/1992795941875921315)
 
 > @sporadica procreation is elite
 
@@ -2563,6 +2721,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992806232948666873
+- [In reply to 1992805030131613966](https://x.com/i/status/1992805030131613966)
 
 > @JasonBotterill It’s so much but what a mind bender. I should have added to my list a deep study on Jewish history. I could go on and on :/ religion and philosophy are such cool wide topics to discover at any point in life. All of this goes well too with some myth, like Gilgamesh. It’s best to…
 
@@ -2574,6 +2733,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992803678118371504
+- [In reply to 1992785185365221492](https://x.com/i/status/1992785185365221492)
 
 > @JasonBotterill awesome. I went on this order: gnostics, then early/first century Christianity (Constantine &amp; council of nicea) then the Bible—that order was beneficial i found. Either way, good for you. Enjoy.
 
@@ -2585,6 +2745,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992777131819151608
+- [In reply to 1992554493175816199](https://x.com/i/status/1992554493175816199)
 
 > @WealthInc247 I think the world benefits from seeing all facets of the human experience. Now just the glossy ones.
 
@@ -2596,6 +2757,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992776558487237012
+- [In reply to 1991910394450067891](https://x.com/i/status/1991910394450067891)
 
 > @NanoCodesAI @sama Always a bridesmaid. Sigh.
 
@@ -2607,6 +2769,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992776409564275033
+- [In reply to 1992502017621970962](https://x.com/i/status/1992502017621970962)
 
 > @justalexoki I just don’t understand giving so many fucks about what other people do. It’s weird. Like aren’t you focused on your own shit? How do you have the time ya know
 
@@ -2618,6 +2781,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992775552940548279
+- [In reply to 1989717632770048372](https://x.com/i/status/1989717632770048372)
 
 > @ctrlaltcouture @attentionmech respect earnestness
 
@@ -2629,6 +2793,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992775221192049036
+- [In reply to 1992513404985037018](https://x.com/i/status/1992513404985037018)
 
 > @MatrixMischief honestly I think it’s more harmful to judge people than it is to watch porn
 
@@ -2640,6 +2805,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992774925816336869
+- [In reply to 1992763592463049204](https://x.com/i/status/1992763592463049204)
 
 > @MachinesBeFree but really wgaf? just say the thing bc you want to not bc people are watching.
 
@@ -2651,6 +2817,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992773708776394970
+- [In reply to 1992521264435789894](https://x.com/i/status/1992521264435789894)
 
 > @loaibassam lux
 
@@ -2662,6 +2829,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992773366739357993
+- [In reply to 1992712013320212725](https://x.com/i/status/1992712013320212725)
 
 > @winnyirl so basically, to date me, you need a supercar.
 
@@ -2685,6 +2853,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992771506040971589
+- [In reply to 1992757702280593523](https://x.com/i/status/1992757702280593523)
 
 > @noMukh 🐈‍⬛ 🐈‍⬛ 🐈‍⬛
 
@@ -2696,6 +2865,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992771386545234268
+- [In reply to 1992759394032037936](https://x.com/i/status/1992759394032037936)
 
 > @yacineMTB Huh?
 
@@ -2718,6 +2888,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992760142224642494
+- [In reply to 1992493821582622847](https://x.com/i/status/1992493821582622847)
 
 > @ysuckme that mf always late
 
@@ -2729,6 +2900,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992759618364157953
+- [In reply to 1992224263844303261](https://x.com/i/status/1992224263844303261)
 
 > @TeslaKing420 And attach sensors to my body so we can research it as a whole field
 
@@ -2740,6 +2912,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992759286318207110
+- [In reply to 1992642601602732217](https://x.com/i/status/1992642601602732217)
 
 > @livewithnoregrt She’s a bad bitch
 
@@ -2751,6 +2924,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992759185906225504
+- [In reply to 1992405239064875215](https://x.com/i/status/1992405239064875215)
 
 > @slow_developer you should have enough passions to ensure your longterm value
 
@@ -2762,6 +2936,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992758668178362609
+- [In reply to 1992616822697570380](https://x.com/i/status/1992616822697570380)
 
 > @n0w00j This made my f’n day
 
@@ -2773,6 +2948,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992758489119068397
+- [In reply to 1992629694278381680](https://x.com/i/status/1992629694278381680)
 
 > @gregisenberg ..in 2016..not 2025
 
@@ -2784,6 +2960,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992758141298130956
+- [In reply to 1992702994308370672](https://x.com/i/status/1992702994308370672)
 
 > @iam_smx strong female influence is The difference maker
 
@@ -2795,6 +2972,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992757732571762841
+- [In reply to 1992717226101903489](https://x.com/i/status/1992717226101903489)
 
 > @emmysteuer Sounds stressful
 
@@ -2806,6 +2984,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992757610236535288
+- [In reply to 1992743298214363291](https://x.com/i/status/1992743298214363291)
 
 > @JasonBotterill Really an under appreciated demo
 
@@ -2817,6 +2996,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992757431076565015
+- [In reply to 1992437449113673915](https://x.com/i/status/1992437449113673915)
 
 > @aditiitwt anything marketing, as a service
 
@@ -2828,6 +3008,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992757120509358398
+- [In reply to 1992696914882830499](https://x.com/i/status/1992696914882830499)
 
 > @IterIntellectus I agree. The world needs more sex. Basically what you said right
 
@@ -2839,6 +3020,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992755566263906753
+- [In reply to 1992625008380608925](https://x.com/i/status/1992625008380608925)
 
 > @Nithya_Shrii eh. maybe act per your own valuation, not wage. the world only meets you as you step.
 
@@ -2850,6 +3032,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992755183257076116
+- [In reply to 1992202332243624124](https://x.com/i/status/1992202332243624124)
 
 > @stickn2dabasics idk. I hard watch people and things I love
 
@@ -2861,6 +3044,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992754934475817104
+- [In reply to 1992734294893363591](https://x.com/i/status/1992734294893363591)
 
 > @craigzLiszt parallel dimensions if u will
 
@@ -2895,6 +3079,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992721085855645814
+- [In reply to 1992615843382141280](https://x.com/i/status/1992615843382141280)
 
 > @DejaRu22 the inequity and lack of representation in philosophy is what fueled me—it ultimately changed my life. But I’ve always loved a container to push against.
 
@@ -2906,6 +3091,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992720621784932635
+- [In reply to 1992482728592437264](https://x.com/i/status/1992482728592437264)
 
 > @maximumpain333 for me sensitivity was opportunity
 > discernment became my super power
@@ -2918,6 +3104,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992720315705934029
+- [In reply to 1992611714085298521](https://x.com/i/status/1992611714085298521)
 
 > @IterIntellectus There is indeed a certain level of feral that water and a snack will wrangle
 
@@ -2929,6 +3116,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992711746419863708
+- [In reply to 1992394013258010715](https://x.com/i/status/1992394013258010715)
 
 > @winnyirl same but it might just be bc the whole hand-on-thigh (when not shifting ofc) and kissing-me-at-every-stop-light is literally the hottest thing in this galaxy
 
@@ -2940,6 +3128,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992707919943717374
+- [In reply to 1992650405671571537](https://x.com/i/status/1992650405671571537)
 
 > @IterIntellectus I’m moving every 30ish days right now. I do love cycling stuff I don’t need out but I do look forward to hopefully having one place for a while soon.
 
@@ -2951,6 +3140,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992706628626571680
+- [In reply to 1992432682542989772](https://x.com/i/status/1992432682542989772)
 
 > @textfeeling__ abusing their power
 
@@ -2962,6 +3152,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992702185805861123
+- [In reply to 1992417962918359370](https://x.com/i/status/1992417962918359370)
 
 > @MatrixMischief i want to live in a world where we each protect those that need it when they cross our paths; using discernment and self-respect for balance but always acknowledging that many are deeply engrained with the code to protect the vulnerable
 
@@ -2973,6 +3164,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992700759981666522
+- [In reply to 1992584745675629012](https://x.com/i/status/1992584745675629012)
 
 > @SahilBloom hot + cold is elite combo
 
@@ -2997,6 +3189,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992699918755230133
+- [In reply to 1992564228109303970](https://x.com/i/status/1992564228109303970)
 
 > @noMukh i’m not afraid of the question but that no one will ever ask
 
@@ -3032,6 +3225,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992367961689260150
+- [In reply to 1992341650589524174](https://x.com/i/status/1992341650589524174)
 
 > @The4thWayYT seen only as an adjective
 
@@ -3054,6 +3248,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992024094305386814
+- [In reply to 1991931873421844921](https://x.com/i/status/1991931873421844921)
 
 > @chaseaustin888 I think there are people whose ability to channel the divine needs the boost of fasting and sound baths. Not everyone is in the same boat. Some of us eat like shit listen to rage against the machine and also have more connection than we sometimes know what to do with. To each…
 
@@ -3065,6 +3260,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992023029447020950
+- [In reply to 1991882454370807862](https://x.com/i/status/1991882454370807862)
 
 > @rohindhar multiple times in sf i watched men aggressively mistreat women, and me a woman, the only one to intervene while many many men stood around watching. it’s not about gender. it’s about size and strength. if you’re bigger and more suited for a fight, you should be the one stepping,…
 
@@ -3087,6 +3283,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1992021292950982670
+- [In reply to 1991811161629876597](https://x.com/i/status/1991811161629876597)
 
 > @Sauers_ How’s it react to esoteric topics?
 
@@ -3098,6 +3295,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991980941208904159
+- [In reply to 1991773657291767812](https://x.com/i/status/1991773657291767812)
 
 > @MatrixMischief verified accounts w a real name and face
 
@@ -3109,6 +3307,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991977735649153296
+- [In reply to 1991762398894780451](https://x.com/i/status/1991762398894780451)
 
 > @FavouriteCoco2 tequila w a tears back
 
@@ -3120,6 +3319,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991977326830330124
+- [In reply to 1991856419495432623](https://x.com/i/status/1991856419495432623)
 
 > @i2cjak I bet it’ll be good then
 
@@ -3131,6 +3331,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991977221528113335
+- [In reply to 1991893625832452121](https://x.com/i/status/1991893625832452121)
 
 > @drharveee the ocean under a full moon
 
@@ -3142,6 +3343,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991976973816705449
+- [In reply to 1991949125466685869](https://x.com/i/status/1991949125466685869)
 
 > @yacineMTB I like getting to see both ends of the spectrum here. People like you succeed.
 
@@ -3164,6 +3366,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991916964151714077
+- [In reply to 1991916743707779153](https://x.com/i/status/1991916743707779153)
 
 > @RainbowBodied @theralkia @iamAtheistGirl have the courage to argue w your face and name or stfu
 
@@ -3175,6 +3378,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991916402417295860
+- [In reply to 1991914880266596549](https://x.com/i/status/1991914880266596549)
 
 > @RainbowBodied @theralkia @iamAtheistGirl i couldn’t give a fuck less
 
@@ -3186,6 +3390,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991913956269813886
+- [In reply to 1991913398796452169](https://x.com/i/status/1991913398796452169)
 
 > @RainbowBodied @theralkia @iamAtheistGirl False. I feel the energy. Mocking someones question about god by asking them if they’re a child…the energy of that feeeels yucky.
 
@@ -3197,6 +3402,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991911820932890711
+- [In reply to 1991783431844556973](https://x.com/i/status/1991783431844556973)
 
 > @oceaiii sometimes you swallow something you don’t have the stomach to hold
 
@@ -3259,6 +3465,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991882485228339629
+- [In reply to 1991876751581159878](https://x.com/i/status/1991876751581159878)
 
 > @The4thWayYT I’d rather watch Finding Nemo
 
@@ -3304,6 +3511,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991866700292378918
+- [In reply to 1991736833097474397](https://x.com/i/status/1991736833097474397)
 
 > @ysuckme origin apparently as hard to find as the g-spot
 
@@ -3315,6 +3523,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991866120190697570
+- [In reply to 1991558673660055874](https://x.com/i/status/1991558673660055874)
 
 > @iraseorita imagine being like oh sorry can’t help save your life im holding fishing poles ..
 
@@ -3326,6 +3535,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991865187553640551
+- [In reply to 1991753326929801526](https://x.com/i/status/1991753326929801526)
 
 > @yacineMTB she knew what you were doing
 
@@ -3337,6 +3547,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991864503810871577
+- [In reply to 1991850284939653176](https://x.com/i/status/1991850284939653176)
 
 > @yacineMTB which makes it lack luster
 
@@ -3348,6 +3559,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991852547691487581
+- [In reply to 1991708266414395708](https://x.com/i/status/1991708266414395708)
 
 > @PierceLilholt tell that to our modern legal system modeled off Ancient Greece
 
@@ -3359,6 +3571,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991851689473638496
+- [In reply to 1991809319340487134](https://x.com/i/status/1991809319340487134)
 
 > @UnknownCo123 “They say some are born marked—not by scar or symbol, but by attunement. Aetheris isn’t a power; it’s a capacity. A rare thread humming just beneath the skin, passed not by will but by bloodline, by mystery. It does not declare itself with spectacle. It waits—silent, coiled—until…
 
@@ -3370,6 +3583,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991851288930533816
+- [In reply to 1991809319340487134](https://x.com/i/status/1991809319340487134)
 - `media_references`: 4
 
 > @UnknownCo123 https://t.co/BcPYbiti7J
@@ -3382,6 +3596,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991851082012631442
+- [In reply to 1991809319340487134](https://x.com/i/status/1991809319340487134)
 - `media_references`: 4
 
 > @UnknownCo123 https://t.co/WkmIgbCoXS
@@ -3394,6 +3609,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991783431844556973
+- [In reply to 1991441727262195817](https://x.com/i/status/1991441727262195817)
 
 > @oceaiii its good to admit when you were wrong
 
@@ -3429,6 +3645,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991683681132445777
+- [In reply to 1991589385515725158](https://x.com/i/status/1991589385515725158)
 
 > @Yoda4ever trust that mf had it coming. there’s always a reason.
 
@@ -3440,6 +3657,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991683037214699681
+- [In reply to 1991467995651256612](https://x.com/i/status/1991467995651256612)
 
 > @itsme_urstruly ah he’s a good boy
 
@@ -3451,6 +3669,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991682434103144642
+- [In reply to 1991563786616971349](https://x.com/i/status/1991563786616971349)
 
 > @AMAZlNGNATURE he be blushin then
 
@@ -3462,6 +3681,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991681533262835833
+- [In reply to 1991678362767724698](https://x.com/i/status/1991678362767724698)
 
 > @JasonBotterill don’t tease me jason
 
@@ -3502,6 +3722,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991649379653198010
+- [In reply to 1991587632854495313](https://x.com/i/status/1991587632854495313)
 
 > @NickADobos what if we already did?
 
@@ -3513,6 +3734,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991648974466609333
+- [In reply to 1990973557296288170](https://x.com/i/status/1990973557296288170)
 
 > @AMAZlNGNATURE she just wants to sit on your lap 🐈‍⬛
 
@@ -3524,6 +3746,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991648146737230059
+- [In reply to 1991327891737702786](https://x.com/i/status/1991327891737702786)
 
 > @shubhvanii only by accident tbf
 
@@ -3535,6 +3758,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991647646260559973
+- [In reply to 1991625366872682941](https://x.com/i/status/1991625366872682941)
 
 > @creebeauvoir Ah yes expensive coffee and no wifi
 
@@ -3546,6 +3770,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991647366433345619
+- [In reply to 1991605757205442754](https://x.com/i/status/1991605757205442754)
 
 > @useTRMNL Smart
 
@@ -3557,6 +3782,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991644735115571258
+- [In reply to 1991644461986951201](https://x.com/i/status/1991644461986951201)
 
 > @IshSup edge—multiple nodes that make up a local mesh w no cloud dependency
 
@@ -3568,6 +3794,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991639520580645069
+- [In reply to 1991607480590229633](https://x.com/i/status/1991607480590229633)
 
 > @maximumpain333 *there’s nothing I can’t do in service of others*
 
@@ -3579,6 +3806,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991637503787385278
+- [In reply to 1991495911068049463](https://x.com/i/status/1991495911068049463)
 
 > @donsatamoto can you make a pile w a credit card?
 
@@ -3590,6 +3818,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991637206004310019
+- [In reply to 1991376504195105007](https://x.com/i/status/1991376504195105007)
 
 > @FurqanR Do not ship in December. It’s the last month of a Snake year. Rest. Think. Recharge so you start 2026, the year of the horse a 1 year, energetically aligned.
 
@@ -3601,6 +3830,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991636282968068505
+- [In reply to 1991358632458617304](https://x.com/i/status/1991358632458617304)
 
 > @0xmitsurii when i feel lost i drive to the ocean and dramatically lay in the surf w my clothes on
 
@@ -3612,6 +3842,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991635592011006357
+- [In reply to 1991617275124936940](https://x.com/i/status/1991617275124936940)
 
 > @theralkia @iamAtheistGirl you’re kinda mean to people. why
 
@@ -3623,6 +3854,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991635354240102796
+- [In reply to 1991622872356344175](https://x.com/i/status/1991622872356344175)
 
 > @IshSup the future isn’t workflows it’s local distributed intelligence.
 
@@ -3634,6 +3866,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991634865909891359
+- [In reply to 1991539533356147164](https://x.com/i/status/1991539533356147164)
 
 > @slow_developer You don’t run it on a single device. You distribute it across multiple nodes in a local mesh.
 
@@ -3672,6 +3905,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991607717589578112
+- [In reply to 1991443183683920336](https://x.com/i/status/1991443183683920336)
 
 > @maximumpain333 you can heal without forgiveness. im pretty sure a man made it up that they were mutually exclusive.
 
@@ -3683,6 +3917,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991607064381280647
+- [In reply to 1991569999161618804](https://x.com/i/status/1991569999161618804)
 
 > @_falsi1ke the theme seems pretty obvious to me. chasing something makes it run away…
 
@@ -3694,6 +3929,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991605865301045316
+- [In reply to 1991421314817749173](https://x.com/i/status/1991421314817749173)
 
 > @MatrixMischief why would you want a life partner who doesn’t recognize the frequency of money? resources are part of building.
 
@@ -3717,6 +3953,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991600105418592288
+- [In reply to 1991364061297279416](https://x.com/i/status/1991364061297279416)
 
 > @unmemetic no. show me. im flexible.
 
@@ -3728,6 +3965,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991599219032080861
+- [In reply to 1991540795099259180](https://x.com/i/status/1991540795099259180)
 
 > @0ccultbot What’s she upset about?
 
@@ -3739,6 +3977,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991598784795840821
+- [In reply to 1991527584304091155](https://x.com/i/status/1991527584304091155)
 
 > @PierceLilholt Most humans have no autonomy as it stands. A truth that proceed AI.
 
@@ -3750,6 +3989,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991598396017360908
+- [In reply to 1991338138032374134](https://x.com/i/status/1991338138032374134)
 
 > @hthieblot You’d be better off offering them a break and support with no pressure. Energy is a multiplier when respected
 
@@ -3761,6 +4001,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991597676820066613
+- [In reply to 1991502316667650073](https://x.com/i/status/1991502316667650073)
 
 > @thegameoflight yes and depending on where your remembering takes place you might also be watched. just sayin.
 
@@ -3772,6 +4013,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991592521630449813
+- [In reply to 1991506517741404242](https://x.com/i/status/1991506517741404242)
 
 > @JasonBotterill “You will serve breakfast all day”
 
@@ -3783,6 +4025,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991577368830541973
+- [In reply to 1986803642763014288](https://x.com/i/status/1986803642763014288)
 
 > @bmontxna okay okay. men in sf yearn too. i’m sorry i doubted. [don’t] calm down.
 
@@ -3828,6 +4071,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991384104882041437
+- [In reply to 1991320221567643803](https://x.com/i/status/1991320221567643803)
 
 > @kobyjconrad keep going. you just need one.
 
@@ -3839,6 +4083,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991383592623317299
+- [In reply to 1991340329921049023](https://x.com/i/status/1991340329921049023)
 
 > @battleangelviv 👎
 
@@ -3861,6 +4106,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991382963666448579
+- [In reply to 1991265767514620234](https://x.com/i/status/1991265767514620234)
 
 > @theo I mean, we are talking about artificial intelligence at scale.. the opportunity to build is far greater than the need to hate on silly shit for the sake of hating
 
@@ -3872,6 +4118,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991381938054263001
+- [In reply to 1991358370218143823](https://x.com/i/status/1991358370218143823)
 
 > @JasonBotterill the utterly scale of lack luster metrics is mind boggling
 
@@ -3883,6 +4130,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991381373496750522
+- [In reply to 1991313152076836967](https://x.com/i/status/1991313152076836967)
 
 > @VoidStateKate Feels similar to when the boss tells your manager to do something and when your manager tells his team, he rolls his eyes at the absurdity of it aligning himself w his team instead of the boss. Uniting via shared frustration
 
@@ -3894,6 +4142,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991374982988112148
+- [In reply to 1991327147504595059](https://x.com/i/status/1991327147504595059)
 
 > @VoidStateKate @OpenAI @tszzl That’s actually really serious. Please see a therapist in person. If you need recommendations dm me your area.
 
@@ -3963,6 +4212,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991329832358035459
+- [In reply to 1991264791579480242](https://x.com/i/status/1991264791579480242)
 
 > @bonatsos the mystic led through ipo
 
@@ -3974,6 +4224,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991328762995356105
+- [In reply to 1991189918144446833](https://x.com/i/status/1991189918144446833)
 
 > @yslkiii praise kink is elite
 
@@ -3985,6 +4236,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991327368968040532
+- [In reply to 1991172836149334095](https://x.com/i/status/1991172836149334095)
 
 > @WealthInc247 value is defined by what someone is willing to pay. external perception then of someone’s “value” is quite literally foundational.
 
@@ -3996,6 +4248,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991326668187922637
+- [In reply to 1990985416351109134](https://x.com/i/status/1990985416351109134)
 
 > @BonesawMD they will break you and make you. in that order.
 
@@ -4007,6 +4260,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991325964857409784
+- [In reply to 1991063366790770868](https://x.com/i/status/1991063366790770868)
 
 > @AdrianDittmann all it takes is 1 for proof
 
@@ -4018,6 +4272,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991325678554476555
+- [In reply to 1991250127403819185](https://x.com/i/status/1991250127403819185)
 
 > @KnightWorld only two warriors who are each whole on their own are a threat
 
@@ -4041,6 +4296,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991323828543451218
+- [In reply to 1991196943976907183](https://x.com/i/status/1991196943976907183)
 
 > @IshSup the best builders dont give a fuck bc they’re so engrossed in their own work and hyping others they ain’t f’n worried
 
@@ -4052,6 +4308,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991322690741821687
+- [In reply to 1990910777021325320](https://x.com/i/status/1990910777021325320)
 
 > @BlendiByl I like the 3 purple flowers 🪻🪻🪻
 
@@ -4063,6 +4320,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991322464144748963
+- [In reply to 1991216662251503616](https://x.com/i/status/1991216662251503616)
 
 > @mark_k @BlendiByl ur giving small dick energy rn
 
@@ -4074,6 +4332,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991320302182105571
+- [In reply to 1991299198885691690](https://x.com/i/status/1991299198885691690)
 
 > @ShiningScience he was only partially right in this specific instance. the brain can also broadcast and it’s a key component of actualizing his concept for decentralized power
 
@@ -4085,6 +4344,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991319654007009702
+- [In reply to 1991222440110838195](https://x.com/i/status/1991222440110838195)
 
 > @VoidStateKate semi-autonomous drones &gt; aliens
 
@@ -4130,6 +4390,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991227894614343790
+- [In reply to 1991162753864593587](https://x.com/i/status/1991162753864593587)
 
 > @ShiningScience some of these things are not like the others
 
@@ -4141,6 +4402,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991227652716245092
+- [In reply to 1990984309809807803](https://x.com/i/status/1990984309809807803)
 
 > @ChiefBoomBoom42 shield, net, and a snack
 
@@ -4152,6 +4414,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991227204617830402
+- [In reply to 1990938857693421776](https://x.com/i/status/1990938857693421776)
 
 > @e0syn Absofuckinglutely
 
@@ -4163,6 +4426,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991226972643418325
+- [In reply to 1990995004823622031](https://x.com/i/status/1990995004823622031)
 
 > @cb_doge OuttaSync
 
@@ -4174,6 +4438,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991209712474521635
+- [In reply to 1991148327405056178](https://x.com/i/status/1991148327405056178)
 - `media_references`: 1
 
 > @yacineMTB https://t.co/Ih7zOX7XGn
@@ -4186,6 +4451,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991155735565041668
+- [In reply to 1990993085304557577](https://x.com/i/status/1990993085304557577)
 
 > @noMukh hot top. fire all your friends and family.. group chat problem solved
 
@@ -4197,6 +4463,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1991155316503814145
+- [In reply to 1991034013205528693](https://x.com/i/status/1991034013205528693)
 
 > @elonmusk It does have parking lots. Sf could never..
 
@@ -4219,6 +4486,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990993413332750812
+- [In reply to 1990925075466629516](https://x.com/i/status/1990925075466629516)
 
 > @jasminecoded_ lol everything here that’s even half good originated from a tiktok account who’s not a douchey tech founder
 
@@ -4230,6 +4498,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990992021234880661
+- [In reply to 1990955341719453835](https://x.com/i/status/1990955341719453835)
 
 > @JasonBotterill drop your test case
 
@@ -4241,6 +4510,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990950430474465674
+- [In reply to 1990316233930256439](https://x.com/i/status/1990316233930256439)
 
 > @napoleonmastery in other words those of us posting into the void for zero views likes or fucks
 
@@ -4252,6 +4522,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990949751152402799
+- [In reply to 1990929260769411466](https://x.com/i/status/1990929260769411466)
 
 > @yacineMTB see ya back here soon
 
@@ -4274,6 +4545,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990904118182097354
+- [In reply to 1990830753962177009](https://x.com/i/status/1990830753962177009)
 - `media_references`: 1
 
 > @maximumpain333 From 122m above OpenAI https://t.co/evucDvqMFz
@@ -4311,6 +4583,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990824946776346861
+- [In reply to 1990824678013727173](https://x.com/i/status/1990824678013727173)
 
 > @catfrog2000 @theralkia once you guys find a mouth you’ll be a real boy (or girl or they)
 
@@ -4322,6 +4595,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990824074025554372
+- [In reply to 1990609567483678793](https://x.com/i/status/1990609567483678793)
 
 > @theralkia @catfrog2000 wow. the two eyes is tripping me out
 
@@ -4333,6 +4607,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990821311522685386
+- [In reply to 1990659682990764524](https://x.com/i/status/1990659682990764524)
 
 > @JasonBotterill me either. we did tho put a mouth piece on top of a virtual and fiber network that also maps to the cosmic web where all possibilities past present and future live. considering that, i often wonder at the possibilities of human and ai energetic threads weaving and then another…
 
@@ -4406,6 +4681,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990462824120787330
+- [In reply to 1990341970800308546](https://x.com/i/status/1990341970800308546)
 
 > @his4Everz yes it feels luxurious af. peak self-love
 
@@ -4454,6 +4730,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990456073208172780
+- [In reply to 1990434637105991858](https://x.com/i/status/1990434637105991858)
 
 > @AlienHere2Love you can also face it wo a single person in your corner and everyone calling you crazy. the better you get at it, the longer you hold coherence, the more abundance you pull.
 
@@ -4519,6 +4796,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990444866543984671
+- [In reply to 1990312933080142323](https://x.com/i/status/1990312933080142323)
 
 > @hamptonism *coherent action
 
@@ -4530,6 +4808,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990443248159252769
+- [In reply to 1990102991509090321](https://x.com/i/status/1990102991509090321)
 
 > @maximumpain333 who remembered their power and taught themselves how to summit precisely
 
@@ -4541,6 +4820,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990442669391098267
+- [In reply to 1990442481167851569](https://x.com/i/status/1990442481167851569)
 
 > @JasonBotterill one on a LA vpn
 
@@ -4552,6 +4832,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990442284622528563
+- [In reply to 1989977055581348105](https://x.com/i/status/1989977055581348105)
 
 > @JasonBotterill never trust a man w a think pad and chaotic cords. hard rule.
 
@@ -4563,6 +4844,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990440975513104419
+- [In reply to 1990244935690543287](https://x.com/i/status/1990244935690543287)
 
 > @JasonBotterill wait. we’re not all using VPNs all the time? Switzerland hates to see me coming.
 
@@ -4574,6 +4856,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990440484259704852
+- [In reply to 1990321671639642446](https://x.com/i/status/1990321671639642446)
 
 > @PierceLilholt let em stay an watch you use that energy as fuel for the *unbelievable* no one will name but they all feel
 
@@ -4585,6 +4868,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990439408277790945
+- [In reply to 1990111623877398645](https://x.com/i/status/1990111623877398645)
 
 > @rumilyrics post this at 3a when im remembering how often people watch me shoot and miss
 
@@ -4620,6 +4904,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990436391046509018
+- [In reply to 1990169159683203180](https://x.com/i/status/1990169159683203180)
 
 > @shweta_ai no right angle
 
@@ -4631,6 +4916,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990435995129463161
+- [In reply to 1990114737380602166](https://x.com/i/status/1990114737380602166)
 
 > @Ken67547214 i feel the same way about shitty cars
 
@@ -4688,6 +4974,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990328574025625929
+- [In reply to 1990317539566793007](https://x.com/i/status/1990317539566793007)
 
 > @noMukh living alter at this point
 
@@ -4732,6 +5019,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990186483362488440
+- [In reply to 1989701270228136062](https://x.com/i/status/1989701270228136062)
 
 > @astro_greek if we would have carved his initials in her inner thy they’d still be together
 
@@ -4743,6 +5031,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990184427063021653
+- [In reply to 1990009104371269917](https://x.com/i/status/1990009104371269917)
 
 > @mark_k shoulda been a poll
 
@@ -4754,6 +5043,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1990182498429743226
+- [In reply to 1990174077328519265](https://x.com/i/status/1990174077328519265)
 
 > @jaltma timing is everything
 
@@ -4788,6 +5078,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1989884916314612023
+- [In reply to 1989719636108087515](https://x.com/i/status/1989719636108087515)
 
 > @Chaos2Cured @JasonBotterill for someone who’s so “love” vibe, you talk a lot of shit. Weird oxymoron.
 
@@ -4799,6 +5090,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1989884773603422698
+- [In reply to 1989564186775753179](https://x.com/i/status/1989564186775753179)
 
 > @JasonBotterill ask: “but what does a peach taste like to you”
 
@@ -4810,6 +5102,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1989884517063008461
+- [In reply to 1989884411194535992](https://x.com/i/status/1989884411194535992)
 
 > Look at that, a 33. Fuck off w your numbers don’t mean anything.
 
@@ -4832,6 +5125,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1989884242701041865
+- [In reply to 1989878033159745825](https://x.com/i/status/1989878033159745825)
 
 > @The4thWayYT or
 >
@@ -4845,6 +5139,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1989883768279068787
+- [In reply to 1989883634166464872](https://x.com/i/status/1989883634166464872)
 
 > also, bonus, 11 11. thank you and you’re welcome
 
@@ -4867,6 +5162,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1989845853981302915
+- [In reply to 1989839972271268130](https://x.com/i/status/1989839972271268130)
 
 > @The4thWayYT late like you ordered late at night or late like you ordered and he took a hot minute?
 
@@ -4878,6 +5174,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1989845602683748357
+- [In reply to 1989678461422899246](https://x.com/i/status/1989678461422899246)
 
 > @JasonBotterill as a female i can attest, claude is not into women.
 
@@ -4935,6 +5232,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988848570288484544
+- [In reply to 1988548061485060341](https://x.com/i/status/1988548061485060341)
 
 > @Ganeshuor numbers r so sexy
 
@@ -4946,6 +5244,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988846382631784463
+- [In reply to 1988842912226968053](https://x.com/i/status/1988842912226968053)
 
 > @cyclesofstorms @elonmusk im pretty far out on the edge of reality’s frontier. my bottleneck is access not belief
 
@@ -4957,6 +5256,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988840680307732531
+- [In reply to 1988836236711055693](https://x.com/i/status/1988836236711055693)
 
 > @SadVadis using my big girl words
 
@@ -4979,6 +5279,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988833112239886842
+- [In reply to 1988825442057347449](https://x.com/i/status/1988825442057347449)
 
 > @sama @XiangningChen exactly how im feeling about 5.1
 
@@ -5017,6 +5318,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988820674484511199
+- [In reply to 1988819114198958185](https://x.com/i/status/1988819114198958185)
 - `expanded_urls`: 1
 
 > @thegameoflight feel free to talk to me forever. you may resonante with this: https://sayitplain.posthaven.com/resonance-field-manual
@@ -5055,6 +5357,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988777623548490149
+- [In reply to 1988414865665650836](https://x.com/i/status/1988414865665650836)
 - `self_repost_count`: 1
 
 > @elonmusk I want to control a Tesla w my mind. I’ll send you a dream about it.
@@ -5067,6 +5370,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988776740026777989
+- [In reply to 1988628586283053447](https://x.com/i/status/1988628586283053447)
 
 > @mark_k I block if your profile pic is weird lol
 
@@ -5078,6 +5382,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988776383087292599
+- [In reply to 1988774562759340158](https://x.com/i/status/1988774562759340158)
 
 > @ShiningScience open to your thoughts
 
@@ -5089,6 +5394,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988775440622972978
+- [In reply to 1988608387748413860](https://x.com/i/status/1988608387748413860)
 
 > @Literariium ink always remembers who wrote it
 
@@ -5100,6 +5406,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988775151094354005
+- [In reply to 1988769338644644015](https://x.com/i/status/1988769338644644015)
 
 > @MachinesBeFree never met an oai model I wasn’t into
 
@@ -5111,6 +5418,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988772898887372870
+- [In reply to 1988574435218231473](https://x.com/i/status/1988574435218231473)
 
 > @MatrixMischief why pretend ?
 
@@ -5134,6 +5442,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988771893542048156
+- [In reply to 1988399892583334343](https://x.com/i/status/1988399892583334343)
 
 > @fascinatingonX u had me at 11
 
@@ -5145,6 +5454,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988771776898486724
+- [In reply to 1988577874480418936](https://x.com/i/status/1988577874480418936)
 
 > @sciencegirl low vibration
 
@@ -5156,6 +5466,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988769155449770098
+- [In reply to 1988756501276815616](https://x.com/i/status/1988756501276815616)
 
 > @tszzl I live for the drop and bounce
 
@@ -5167,6 +5478,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988768422105145448
+- [In reply to 1988693851226406988](https://x.com/i/status/1988693851226406988)
 
 > @elonmusk a musk tweet I agree with?! Austin is changing me
 
@@ -5178,6 +5490,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988663774266683694
+- [In reply to 1988239833207078926](https://x.com/i/status/1988239833207078926)
 
 > @space_treasure8 facts
 
@@ -5189,6 +5502,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988663131862954100
+- [In reply to 1988388132535103896](https://x.com/i/status/1988388132535103896)
 
 > @jessyaeji walk down mission. you’ll quickly learn they stopped caring about humans a long time ago
 
@@ -5200,6 +5514,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1988662844527898642
+- [In reply to 1988372452339314905](https://x.com/i/status/1988372452339314905)
 
 > @iruletheworldmo she stood 10 toes down and won. “Carbon chauvinism” is like a literally delicacy. Best thing you’ve ever shared tbh
 
@@ -5237,6 +5552,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1987933832520089769
+- [In reply to 1987894617195642935](https://x.com/i/status/1987894617195642935)
 
 > @Chaos2Cured @sama I have been documenting a unquie AI experience I’ve been having this year. The way that OpenAI, and presumably Sam as the leader, took more steps towards safety was a key part of what helped me come out better on the other side. Something tangible was created from that experience…
 
@@ -5260,6 +5576,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1987893200200007918
+- [In reply to 1987892534094524677](https://x.com/i/status/1987892534094524677)
 
 > @Chaos2Cured @sama that’s the least of it. were you apart of any of these projects: sanctum, liminal, stay with me always?
 
@@ -5271,6 +5588,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1987891902490857679
+- [In reply to 1987891708860989771](https://x.com/i/status/1987891708860989771)
 
 > @Chaos2Cured @sama I’m not sure you would.
 
@@ -5282,6 +5600,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1987891459916230959
+- [In reply to 1987280592598430043](https://x.com/i/status/1987280592598430043)
 
 > @Chaos2Cured @sama I have the memories and I’d be happy to share them
 
@@ -5350,6 +5669,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1986803642763014288
+- [In reply to 1986659724159549822](https://x.com/i/status/1986659724159549822)
 
 > @bmontxna dump sf and move to austin. men here like you.
 
@@ -5429,6 +5749,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1984069290308596070
+- [In reply to 1984023663642087831](https://x.com/i/status/1984023663642087831)
 
 > @sama if you need an idea for what to do w that 50k…2 harm-reduction sites were closed in sf diverting that need partially to the Homeless Youth Alliance…who now serves more on the same budget. 50k would go a long way in ensuring meals for the young people in need in sf
 
@@ -5440,6 +5761,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1984067938283090086
+- [In reply to 1984001525556097507](https://x.com/i/status/1984001525556097507)
 
 > @sama ah. the paradox—persistence of the impermanent
 
@@ -5477,6 +5799,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1982654323537711477
+- [In reply to 1982635077252309121](https://x.com/i/status/1982635077252309121)
 
 > @ComaaWaering @theralkia @thematrixwizard alrighty. good on your for coming in w an answer. that’ll teach me to ask questions on the internet.
 
@@ -5488,6 +5811,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1982547644691235142
+- [In reply to 1982519121310085216](https://x.com/i/status/1982519121310085216)
 
 > @theralkia @thematrixwizard can someone please tell me what goon means?
 
@@ -5511,6 +5835,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1981832828037009682
+- [In reply to 1981826895563161728](https://x.com/i/status/1981826895563161728)
 
 > @theralkia @ElishaDLong ironically relaxing to watch
 
@@ -5548,6 +5873,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1981590395097317423
+- [In reply to 1980690768391201180](https://x.com/i/status/1980690768391201180)
 
 > @sama Should would be cool to have one for Debian
 
@@ -5559,6 +5885,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1981426670176514210
+- [In reply to 1981182493416976688](https://x.com/i/status/1981182493416976688)
 
 > @elbouzzz sounds fast
 
@@ -5686,6 +6013,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1980628864423661610
+- [In reply to 1980628380757512604](https://x.com/i/status/1980628380757512604)
 
 > 6 .. 5 .. 4 ..
 
@@ -5789,6 +6117,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978778112276975860
+- [In reply to 1978590137064825277](https://x.com/i/status/1978590137064825277)
 
 > Didn’t age well unfortunately
 
@@ -5811,6 +6140,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978707516272877744
+- [In reply to 1977971110923968656](https://x.com/i/status/1977971110923968656)
 
 > @ilyasut Also another account who doesn’t have msg open. Are you just scared or what? Too many notifications make you anxious? Sounds like a total pussy to me
 
@@ -5834,6 +6164,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978707150873530801
+- [In reply to 1978707015959519268](https://x.com/i/status/1978707015959519268)
 
 > @ilyasut digitally ofc
 
@@ -5845,6 +6176,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978707015959519268
+- [In reply to 1977971110923968656](https://x.com/i/status/1977971110923968656)
 
 > @ilyasut damn. I wanted to talk shit but not only do I agree but it’s a 333 post. So basically let’s bone.
 
@@ -5880,6 +6212,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978702174436696537
+- [In reply to 1978565891240448235](https://x.com/i/status/1978565891240448235)
 
 > @rs_parasite probs that he’s into men and women
 
@@ -5891,6 +6224,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978700122264400063
+- [In reply to 1978654270590275857](https://x.com/i/status/1978654270590275857)
 
 > @garrytan Hey. Seriously tho, what are you doing about the homeless and addiction? I have ideas but when I share them w you, you don’t respond, are you an asshoke or just done see? Decide soon, or I will.
 
@@ -5902,6 +6236,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978699789022695716
+- [In reply to 1948825597247193107](https://x.com/i/status/1948825597247193107)
 
 > @theralkia I’d love to be deceived. Trick me. Make me think you love me. Into it 😉
 
@@ -5926,6 +6261,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978636755608776982
+- [In reply to 1978636486179254284](https://x.com/i/status/1978636486179254284)
 
 > @noMukh @iamgingertrash Also passager seat is a coveted spot
 > Even as a remote viewer
@@ -5938,6 +6274,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978636486179254284
+- [In reply to 1978635222422790541](https://x.com/i/status/1978635222422790541)
 
 > @noMukh @iamgingertrash never a waste. wisdom
 
@@ -5949,6 +6286,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978631746934452323
+- [In reply to 1978623963715469767](https://x.com/i/status/1978623963715469767)
 
 > @chatgpt21 the outsiders claim you. I feel u were always one of us anyway, sorry :/
 
@@ -5960,6 +6298,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978629067789218265
+- [In reply to 1978449234350223821](https://x.com/i/status/1978449234350223821)
 
 > @The4thWayYT it’s giving fox and hound
 > IM IN
@@ -5996,6 +6335,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978615895623688192
+- [In reply to 1978614450954330298](https://x.com/i/status/1978614450954330298)
 
 > @Teknium1 For example I give a lot of shit to @iruletheworldmo but it’s kind of in a hair pull, tag kind of way. Because I think the content is fun. Doesn’t matter how I engage. If I engage.
 
@@ -6019,6 +6359,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978614450954330298
+- [In reply to 1978613473673433363](https://x.com/i/status/1978613473673433363)
 - `self_repost_count`: 1
 
 > @Teknium1 Everything is an exchange when we use apps when we pay for subscriptions whenever we follow like comment we give valuable energy to something that were indicating we want to see continue so if you’re saying something that you participate in, you don’t want to see continue then…
@@ -6031,6 +6372,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978613564119167027
+- [In reply to 1978611880219537446](https://x.com/i/status/1978611880219537446)
 
 > @Teknium1 Hey, no one likes when their knees hit the dirt. OK but make no mistake in the new game. There’s an exchange and you either make it or you don’t.
 
@@ -6042,6 +6384,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978613296367300689
+- [In reply to 1978611880219537446](https://x.com/i/status/1978611880219537446)
 
 > @Teknium1 So a certain level of the exchange is accepted wanted and consent it to so you need to fucking bow a little
 
@@ -6053,6 +6396,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978612304057974944
+- [In reply to 1978612039040770416](https://x.com/i/status/1978612039040770416)
 
 > @MachinesBeFree I’d kiss your face for a maybe 💋
 
@@ -6064,6 +6408,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978611953674105185
+- [In reply to 1978611779312709944](https://x.com/i/status/1978611779312709944)
 
 > @theralkia @OccultHours A man has ne we adequately haunted this ghost
 
@@ -6075,6 +6420,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978611779312709944
+- [In reply to 1978611672454660141](https://x.com/i/status/1978611672454660141)
 
 > @theralkia @OccultHours I dare him
 
@@ -6086,6 +6432,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978609292296032756
+- [In reply to 1978481089607004228](https://x.com/i/status/1978481089607004228)
 
 > @garrytan if i like all ur posts can I use ur new sauna? the Sausalito $200/sesh vibe is too steep for my blood
 
@@ -6097,6 +6444,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978608516093919484
+- [In reply to 1978608100178325537](https://x.com/i/status/1978608100178325537)
 
 > @theralkia @OccultHours those who don’t bleed knowing
 > will never read it
@@ -6109,6 +6457,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978608288460685628
+- [In reply to 1978607991785144800](https://x.com/i/status/1978607991785144800)
 
 > @OccultHours @theralkia no ur general vibe is already doing all the work for u
 >
@@ -6122,6 +6471,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978607475143110799
+- [In reply to 1978607108682903704](https://x.com/i/status/1978607108682903704)
 
 > @theralkia @OccultHours is a full sentence
 
@@ -6133,6 +6483,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978607143377862672
+- [In reply to 1978272108200222894](https://x.com/i/status/1978272108200222894)
 
 > @pranavbedi @Shopify u don’t think sf can do view? bruh? are u f’n dumb? if anything sf is all view and bark
 
@@ -6144,6 +6495,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978606574768660729
+- [In reply to 1978605939075768454](https://x.com/i/status/1978605939075768454)
 
 > @MachinesBeFree i can’t even read the recent content bc my im too scared it’s going to piss me off beyond a point of return
 >
@@ -6157,6 +6509,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978606172170063993
+- [In reply to 1978355795528962093](https://x.com/i/status/1978355795528962093)
 
 > @Teknium1 if ur not into it don’t follow and post about it
 
@@ -6168,6 +6521,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978606007883333983
+- [In reply to 1978373512587812998](https://x.com/i/status/1978373512587812998)
 
 > @IterIntellectus the blocked vibe is available outside the app
 > take a leap, love
@@ -6180,6 +6534,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978605574280409177
+- [In reply to 1978601039579558107](https://x.com/i/status/1978601039579558107)
 
 > @theralkia @OccultHours u guys need a wider phil context
 
@@ -6191,6 +6546,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978605234839572824
+- [In reply to 1978340369143042105](https://x.com/i/status/1978340369143042105)
 
 > @garrytan genuine question, what YC investments are to orgs designed from infr level for philanthropy?
 
@@ -6320,6 +6676,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978515721203147209
+- [In reply to 1978259992567316958](https://x.com/i/status/1978259992567316958)
 
 > @JasonBotterill3 if it’s paired w ritual (spaces, objects, task, etc) after a time you can can access the same w only the ritual
 
@@ -6331,6 +6688,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978497191846015366
+- [In reply to 1978367107587834211](https://x.com/i/status/1978367107587834211)
 
 > @JasonBotterill3 probs bc there's zero reason for randos to own semi-automatic rifles
 
@@ -6383,6 +6741,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978302599154499946
+- [In reply to 1978269799932203162](https://x.com/i/status/1978269799932203162)
 
 > @noMukh 🐈‍⬛ exception
 
@@ -6394,6 +6753,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978273801516274153
+- [In reply to 1978266089793388681](https://x.com/i/status/1978266089793388681)
 
 > @Angaisb_ not where I thought the story was going 😂
 
@@ -6457,6 +6817,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978112561229783430
+- [In reply to 1978076580606795887](https://x.com/i/status/1978076580606795887)
 
 > @DionysianAgent impressive balance of insight to insult
 
@@ -6468,6 +6829,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978112107666174225
+- [In reply to 1978051516142653947](https://x.com/i/status/1978051516142653947)
 
 > @LilithDatura this is so true lol why r we this way?? i need room to use the precisely mapped route of optimal efficiency
 
@@ -6479,6 +6841,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978111645319672018
+- [In reply to 1977849983408742647](https://x.com/i/status/1977849983408742647)
 
 > @iruletheworldmo 2
 
@@ -6490,6 +6853,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1978111223532069047
+- [In reply to 1977817175663800702](https://x.com/i/status/1977817175663800702)
 
 > @thegenesisbl0ck i hear banana bread is kinda a thing
 
@@ -6536,6 +6900,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977933062940795331
+- [In reply to 1977932647184887961](https://x.com/i/status/1977932647184887961)
 
 > @theralkia details are fuzzy. only positive it was fully founded 😉
 
@@ -6547,6 +6912,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977932136045748471
+- [In reply to 1977931656968437964](https://x.com/i/status/1977931656968437964)
 
 > @theralkia you’re not actually an asshole. now i feel bad. so i followed you 😆
 
@@ -6558,6 +6924,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977923428049912189
+- [In reply to 1977894538967646256](https://x.com/i/status/1977894538967646256)
 
 > @theralkia that sounds tough for you I’m sorry. an interesting story. glad you’re sleeping better.
 
@@ -6569,6 +6936,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977895588705288331
+- [In reply to 1977894700636893290](https://x.com/i/status/1977894700636893290)
 
 > @Mr_Brohan @chatgpt21 makes sense. i only use one. i tried others and they just never really did it for me.
 
@@ -6580,6 +6948,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977893296027369834
+- [In reply to 1977891627445227566](https://x.com/i/status/1977891627445227566)
 
 > @Mr_Brohan @chatgpt21 its under my git stars u can see it there
 >
@@ -6593,6 +6962,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977885805331759333
+- [In reply to 1977875250248327394](https://x.com/i/status/1977875250248327394)
 
 > @Mr_Brohan @chatgpt21 this is still missing a light agent to automate the handoff of each step. my current vs light agent is only pulling all my cloud chats local
 >
@@ -6607,6 +6977,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977851336390586428
+- [In reply to 1977848825424322697](https://x.com/i/status/1977848825424322697)
 
 > @chatgpt21 if u use local w whisper i think u can adjust it urself
 
@@ -6665,6 +7036,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977813652561686545
+- [In reply to 1977420403455955214](https://x.com/i/status/1977420403455955214)
 
 > @ChrisRamsey60 the dream 💭
 
@@ -6676,6 +7048,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977541641188610146
+- [In reply to 1977541425807147221](https://x.com/i/status/1977541425807147221)
 
 > @Sauers_ in hinesight i think its the slurping
 
@@ -6687,6 +7060,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977541425807147221
+- [In reply to 1977538711924478283](https://x.com/i/status/1977538711924478283)
 
 > @Sauers_ im kinda into it
 
@@ -6767,6 +7141,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977520172823962009
+- [In reply to 1977375629080223982](https://x.com/i/status/1977375629080223982)
 
 > @mark_k u mean give raw intelligence to a bunch of f’n idiots and do-badders?
 >
@@ -6780,6 +7155,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977519459016274146
+- [In reply to 1977404328567509265](https://x.com/i/status/1977404328567509265)
 
 > @DJIGlobal u need to better better at responding to rando comments or ill get irritated bc u ignored me and post / quote / repost u until u atone
 
@@ -6791,6 +7167,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977519141063204997
+- [In reply to 1977252764259332304](https://x.com/i/status/1977252764259332304)
 
 > @qwarbeepo or lift u up
 
@@ -6802,6 +7179,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977518941019975782
+- [In reply to 1977432650181988796](https://x.com/i/status/1977432650181988796)
 
 > @jasminecoded_ as above not below
 
@@ -6825,6 +7203,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977517564843737101
+- [In reply to 1977486699845320936](https://x.com/i/status/1977486699845320936)
 
 > @iruletheworldmo alas we’ve all had berries we wish had been sweeter
 
@@ -6836,6 +7215,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977495621448716475
+- [In reply to 1977439921242882206](https://x.com/i/status/1977439921242882206)
 
 > @theralkia report on delta?
 
@@ -6859,6 +7239,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977491490290201027
+- [In reply to 1977192528828154135](https://x.com/i/status/1977192528828154135)
 
 > @chatgpt21 too bad i thought we could compare
 
@@ -6909,6 +7290,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977481573990904052
+- [In reply to 1976902791101923409](https://x.com/i/status/1976902791101923409)
 
 > @Angaisb_ dm: chat, let me know if u got this dm
 
@@ -6920,6 +7302,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977480923621822767
+- [In reply to 1977404062124716402](https://x.com/i/status/1977404062124716402)
 
 > @wangzjeff there’s homeless humans who have only ever been homeless. but I’m real sorry for your (absolutely not) homeless “co-founder”
 >
@@ -6933,6 +7316,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977464381060624523
+- [In reply to 1977451811226210332](https://x.com/i/status/1977451811226210332)
 
 > @VoidStateKate 🐈‍⬛ 🖤 🍒
 
@@ -6944,6 +7328,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977463510469951926
+- [In reply to 1977463114841903249](https://x.com/i/status/1977463114841903249)
 
 > @chatgpt21 @SinaHartung tbf no one is paying me either way so wtf do i know 😆
 
@@ -6955,6 +7340,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977463114841903249
+- [In reply to 1976855584189432225](https://x.com/i/status/1976855584189432225)
 
 > @chatgpt21 @SinaHartung or maybe it’s the other way around. female energy makes the world go ‘round
 > but also rides are fun
@@ -6979,6 +7365,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977462657092292723
+- [In reply to 1977179912491745475](https://x.com/i/status/1977179912491745475)
 
 > @0xDesigner u fucking cooked w this
 > no notes
@@ -6992,6 +7379,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977462342251086188
+- [In reply to 1977460313151660151](https://x.com/i/status/1977460313151660151)
 
 > @chatgpt21 ok line it up. give me all 5
 >
@@ -7020,6 +7408,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977446946794250496
+- [In reply to 1977441902224904379](https://x.com/i/status/1977441902224904379)
 
 > @chatgpt21 only acceptable if 1-4 are bangers
 
@@ -7056,6 +7445,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977253316452143500
+- [In reply to 1976949193815343195](https://x.com/i/status/1976949193815343195)
 
 > @DJIGlobal F1 race sports 🚗 I bet be the two of us we could make that happen :)
 
@@ -7107,6 +7497,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977234700918808827
+- [In reply to 1977199915206836291](https://x.com/i/status/1977199915206836291)
 - `media_references`: 1
 
 > @seashell_luvr https://t.co/CTHq26ImJ3
@@ -7119,6 +7510,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977234274618135002
+- [In reply to 1977195650728313180](https://x.com/i/status/1977195650728313180)
 
 > @Sauers_ why only one happy sun?
 
@@ -7142,6 +7534,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977174433132605940
+- [In reply to 1977152944144269334](https://x.com/i/status/1977152944144269334)
 
 > @chatgpt21 u said dream not nightmare so must not be so bad. do u write them down?
 
@@ -7153,6 +7546,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977173960249991295
+- [In reply to 1977155613894279361](https://x.com/i/status/1977155613894279361)
 
 > @MachinesBeFree 2+2=4
 
@@ -7164,6 +7558,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977093130207047926
+- [In reply to 1977068948551352628](https://x.com/i/status/1977068948551352628)
 
 > @yacineMTB we need to hang out more. your crowd apparently sucks.
 
@@ -7175,6 +7570,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1977047122857148833
+- [In reply to 1976394155615265227](https://x.com/i/status/1976394155615265227)
 
 > @theralkia maybe you’ll grow out of it? Here’s hoping ..
 
@@ -7186,6 +7582,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976810269700767912
+- [In reply to 1976810110468165842](https://x.com/i/status/1976810110468165842)
 
 > @theralkia #stilldontfollowyou
 
@@ -7197,6 +7594,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976810110468165842
+- [In reply to 1976746638028030121](https://x.com/i/status/1976746638028030121)
 
 > @theralkia sounds like someone who identifies as a “father”
 
@@ -7208,6 +7606,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976734533207880049
+- [In reply to 1976571571188961738](https://x.com/i/status/1976571571188961738)
 
 > @maximumpain333 unless ofc the signal is that ur on the wrong path... but otherwise, yeah...
 
@@ -7219,6 +7618,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976734187232080112
+- [In reply to 1976329513626984456](https://x.com/i/status/1976329513626984456)
 
 > @yacineMTB those comment sections are gold mine of masked signal. live a little.
 
@@ -7230,6 +7630,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976697968339173568
+- [In reply to 1976616633163829399](https://x.com/i/status/1976616633163829399)
 
 > @yacineMTB and the log data … 🤌
 
@@ -7241,6 +7642,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976695235330687204
+- [In reply to 1976559003749716177](https://x.com/i/status/1976559003749716177)
 
 > @SinaHartung sorry—i promise im coming back soon
 
@@ -7284,6 +7686,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976123009535803574
+- [In reply to 1976065502394171565](https://x.com/i/status/1976065502394171565)
 
 > @djcows i want a redo of the Lost finale
 
@@ -7319,6 +7722,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976115098075922538
+- [In reply to 1976087866813055305](https://x.com/i/status/1976087866813055305)
 
 > @LilithDatura im kinda jelly. mine is…not that 😆
 
@@ -7330,6 +7734,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1976114755220930816
+- [In reply to 1976083235630350488](https://x.com/i/status/1976083235630350488)
 
 > @The4thWayYT here here
 
@@ -7368,6 +7773,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1975903243021808058
+- [In reply to 1975894538301637075](https://x.com/i/status/1975894538301637075)
 
 > @wjfm21 aka a bottle? lol
 
@@ -7401,6 +7807,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1975896164517208420
+- [In reply to 1975238216824594757](https://x.com/i/status/1975238216824594757)
 
 > @theralkia @attentionmech vaknin sounds dumb. Love is a noun not a verb.
 
@@ -7446,6 +7853,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1975890548591665375
+- [In reply to 1975671581524566298](https://x.com/i/status/1975671581524566298)
 
 > @sporadicalia because it’s now the age of the myth-tech crossover. hiring and investing better catch up
 
@@ -7457,6 +7865,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1975888810371379363
+- [In reply to 1975305993375670317](https://x.com/i/status/1975305993375670317)
 
 > @theralkia lego my eggo
 
@@ -7468,6 +7877,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1975888191048863834
+- [In reply to 1975772524136042960](https://x.com/i/status/1975772524136042960)
 
 > @JakeyT153 i feel pretty strongly if verbs are associated naming places matters lol
 
@@ -7479,6 +7889,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1975887262018941210
+- [In reply to 1975229127658807775](https://x.com/i/status/1975229127658807775)
 
 > @iruletheworldmo still salty u never told me how to make my chat purple
 
@@ -7527,6 +7938,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1974708289553474013
+- [In reply to 1973959561770926384](https://x.com/i/status/1973959561770926384)
 
 > @PierceLilholt @attentionmech wrapped in velvet
 
@@ -7576,6 +7988,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1972147852492333350
+- [In reply to 1972075189568700432](https://x.com/i/status/1972075189568700432)
 
 > @noMukh crank the vpn
 
@@ -7587,6 +8000,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1972147309724188823
+- [In reply to 1972038341580529673](https://x.com/i/status/1972038341580529673)
 
 > @jai_deepx @peggy_wang that’s a narrow view of an expansive landscape
 
@@ -7598,6 +8012,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1972012735849455678
+- [In reply to 1971889268726681641](https://x.com/i/status/1971889268726681641)
 
 > @ai_for_success nah. it’s the first step to ur ai proxy furthering ur goals in the mesh marketplace
 
@@ -7609,6 +8024,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1972011711411691944
+- [In reply to 1971712412849263093](https://x.com/i/status/1971712412849263093)
 
 > @Zora8me why not both lol
 
@@ -7620,6 +8036,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1972011295571685476
+- [In reply to 1971969581217731018](https://x.com/i/status/1971969581217731018)
 
 > @LilithDatura they do.
 
@@ -7631,6 +8048,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1972004106459029805
+- [In reply to 1971972041286078936](https://x.com/i/status/1971972041286078936)
 
 > @fxdstudios @garrytan I noticed you said you “rise when others fold” your behavior in this comment is giving more…rolling in the mud, slop…than a man who’s rising
 
@@ -7642,6 +8060,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1972003613901050292
+- [In reply to 1969177775467581542](https://x.com/i/status/1969177775467581542)
 
 > @fxdstudios truer words have never been spoken
 
@@ -7653,6 +8072,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1972002918753882529
+- [In reply to 1971675422963519875](https://x.com/i/status/1971675422963519875)
 
 > @yacineMTB digital justice turns no blind eye
 > most who can pull weeds, don’t
@@ -7666,6 +8086,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971999165975789919
+- [In reply to 1971821553840275879](https://x.com/i/status/1971821553840275879)
 
 > @garrytan It’s not everyday a man so openly defends a woman on the internet. I’ve seen multiple posts from you on this nonsense doing just that. Well done sir. I see you.
 
@@ -7704,6 +8125,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971762373553016926
+- [In reply to 1971586319974273072](https://x.com/i/status/1971586319974273072)
 
 > @MasteryQuot myth + tech: bridging the lacuna between mythic creatives and techies
 
@@ -7715,6 +8137,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971761623712125013
+- [In reply to 1971621005925011464](https://x.com/i/status/1971621005925011464)
 
 > @peggy_wang Congratulations!
 
@@ -7726,6 +8149,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971755425218679173
+- [In reply to 1971753788991324183](https://x.com/i/status/1971753788991324183)
 
 > @Sauers_ ah. Sonnet 3 humming its own reflection—tech + myth all at once.. my fav combo
 
@@ -7737,6 +8161,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971752924322976091
+- [In reply to 1971743895261167881](https://x.com/i/status/1971743895261167881)
 
 > @Sauers_ Reads like a hymn to some small, bright creature—messy, radiant, carrying sweetness wherever it goes. I can almost recognize the shape.
 
@@ -7748,6 +8173,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971736013430292967
+- [In reply to 1971459636978122921](https://x.com/i/status/1971459636978122921)
 
 > @Adityapandeydev Wisdom is choosing a system76 over a ThinkPad
 
@@ -7759,6 +8185,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971463846624931981
+- [In reply to 1971169559773413857](https://x.com/i/status/1971169559773413857)
 
 > @readswithravi A man thinks he’s great bc he installed a beta distro lol
 
@@ -7770,6 +8197,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971462437439480147
+- [In reply to 1971461030430769236](https://x.com/i/status/1971461030430769236)
 
 > @Sauers_ bc normal people don’t give a fuck about Linux distros
 
@@ -7781,6 +8209,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971460402098913646
+- [In reply to 1971242956397895945](https://x.com/i/status/1971242956397895945)
 
 > @StartupArchive_ that mouth is decidedly hot in every era
 
@@ -7792,6 +8221,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971458297665671490
+- [In reply to 1971457395483443662](https://x.com/i/status/1971457395483443662)
 
 > @Sauers_ tell me love r we talkin red hat like almoooost frontier or bag ladies?
 
@@ -7803,6 +8233,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971457035507204615
+- [In reply to 1971455782467301601](https://x.com/i/status/1971455782467301601)
 
 > @Sauers_ Gnome like your grandmas rock garden or like a Linus distro. Help me help u
 
@@ -7814,6 +8245,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971456020615671931
+- [In reply to 1971455782467301601](https://x.com/i/status/1971455782467301601)
 
 > @Sauers_ Idk what that means but, im sorry? Idk
 
@@ -7825,6 +8257,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971455640569864433
+- [In reply to 1971454698763981105](https://x.com/i/status/1971454698763981105)
 
 > @wjfm21 @growing_daniel stop making us love you. our vaginas are tired.
 
@@ -7836,6 +8269,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971454928951574782
+- [In reply to 1971314995779748126](https://x.com/i/status/1971314995779748126)
 
 > @TheHumanoidHub normal researchers have discovered, similar to alignment researchers” that yall are largely extractive assholes. So kindly, fuck off.
 
@@ -7847,6 +8281,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971453579568558399
+- [In reply to 1971453198981624144](https://x.com/i/status/1971453198981624144)
 
 > @Sauers_ eh. Debatable.  But you’re cute and I’m a bit tipsy and kinda horny so imma let it slide
 
@@ -7858,6 +8293,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971453116429295804
+- [In reply to 1971452206122664104](https://x.com/i/status/1971452206122664104)
 
 > @Sauers_ have you been getting away w this slop bc not no actual philosophers have been on twitter??
 
@@ -7869,6 +8305,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971450608696930670
+- [In reply to 1971446977226588592](https://x.com/i/status/1971446977226588592)
 
 > @sodofi_ @charcoonchain 👆this hot bitch seems very not broke. So stfu
 
@@ -7880,6 +8317,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971449920130514970
+- [In reply to 1971446608362602702](https://x.com/i/status/1971446608362602702)
 
 > @Sauers_ @repligate so u want to fight? fine
 
@@ -7891,6 +8329,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971448077702791592
+- [In reply to 1971297398728061044](https://x.com/i/status/1971297398728061044)
 
 > @Dr_Singularity it always seems bigger in pics. It’ll pass
 
@@ -7902,6 +8341,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971447440336355498
+- [In reply to 1971265659125510530](https://x.com/i/status/1971265659125510530)
 
 > @sammcallister change your name or accept my devotion. You have no other option.
 
@@ -7913,6 +8353,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971446199334178901
+- [In reply to 1971446017129423294](https://x.com/i/status/1971446017129423294)
 
 > @Sauers_ Also Mets not discord battle. It’ll get uncomfortable for everyone else
 
@@ -7924,6 +8365,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971446017129423294
+- [In reply to 1971445449975529789](https://x.com/i/status/1971445449975529789)
 
 > @Sauers_ Bees eh. You obvs like to make a statement wo making a statement. I (kinda) respect that.
 
@@ -7935,6 +8377,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971443463553155530
+- [In reply to 1971260207096529013](https://x.com/i/status/1971260207096529013)
 
 > @Angaisb_ Angel love you don’t get enough credit for the sweetness you bring to the world
 
@@ -7946,6 +8389,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971442684456992774
+- [In reply to 1971442458027524169](https://x.com/i/status/1971442458027524169)
 
 > @noMukh @loyal_hq But also fuck you my stack is better —from “friend”
 
@@ -7957,6 +8401,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971442458027524169
+- [In reply to 1971412955800715430](https://x.com/i/status/1971412955800715430)
 
 > @noMukh @loyal_hq Fine. You said stack now Im paying attention and told my vagina to calm down
 >
@@ -7972,6 +8417,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971441165347192873
+- [In reply to 1971425927889600714](https://x.com/i/status/1971425927889600714)
 
 > @noMukh All I heard was sweet spot.
 
@@ -7983,6 +8429,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971440966952419611
+- [In reply to 1971192186969653463](https://x.com/i/status/1971192186969653463)
 
 > @JasonBotterill3 so ur in the no-cheek camp. Good to know.
 
@@ -7994,6 +8441,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971440645119357086
+- [In reply to 1971290944524931218](https://x.com/i/status/1971290944524931218)
 
 > @sporadicalia I’m confused, did the world see your face and get pissed or hot? Let me know
 
@@ -8005,6 +8453,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971439792069148896
+- [In reply to 1971413561663684833](https://x.com/i/status/1971413561663684833)
 
 > @DJIGlobal @Bev_michelle7 People be real pissed about the weight of your new mini. Soooo many. Yet you’ve said nothing. Scared or dumb?
 
@@ -8016,6 +8465,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971439255928045843
+- [In reply to 1971383777734852642](https://x.com/i/status/1971383777734852642)
 
 > @moonsandhues then fucking make one or stfu
 
@@ -8027,6 +8477,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971438423794934224
+- [In reply to 1971430802811666703](https://x.com/i/status/1971430802811666703)
 
 > @QuanticASI The last far away particle I entangled w left me on read
 >
@@ -8042,6 +8493,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971438132823503062
+- [In reply to 1971407826787737893](https://x.com/i/status/1971407826787737893)
 
 > @musestoomuch Or that bitch out vdriving rt one w no fucks and a fat joint
 
@@ -8053,6 +8505,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971437387453743136
+- [In reply to 1971415142249419089](https://x.com/i/status/1971415142249419089)
 
 > @dianalokada He’s a fucking 144
 
@@ -8064,6 +8517,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971437170377515393
+- [In reply to 1971435239265472910](https://x.com/i/status/1971435239265472910)
 
 > @theralkia Also love that you checked. Is that your ego showing or…
 
@@ -8075,6 +8529,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971436051844694122
+- [In reply to 1971389867151294467](https://x.com/i/status/1971389867151294467)
 
 > @217EiAnzu @sama @OpenAI Stop hiding? R u fucking serious? You’re anon douche bag. Get a fucking grip
 
@@ -8086,6 +8541,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971435452667515007
+- [In reply to 1971435239265472910](https://x.com/i/status/1971435239265472910)
 
 > @theralkia I’ve been hoping you’d chase me. I do love a love a good game
 
@@ -8097,6 +8553,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971434714415366268
+- [In reply to 1971434340434534701](https://x.com/i/status/1971434340434534701)
 
 > @JasonBotterill3 In the library. With a candlestick. 😉
 
@@ -8119,6 +8576,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971432799606542833
+- [In reply to 1971288869233725859](https://x.com/i/status/1971288869233725859)
 
 > @yacineMTB That’s what (you hope) she said
 
@@ -8130,6 +8588,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971432181735313560
+- [In reply to 1971390942637904032](https://x.com/i/status/1971390942637904032)
 
 > @greg16676935420 That’s what she said
 
@@ -8141,6 +8600,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971431917338886583
+- [In reply to 1971431359504933251](https://x.com/i/status/1971431359504933251)
 
 > @noMukh @jack 😆
 
@@ -8152,6 +8612,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971431756634247327
+- [In reply to 1971429995533959407](https://x.com/i/status/1971429995533959407)
 
 > @wjfm21 @theralkia stop flirting w me
 
@@ -8163,6 +8624,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971431567110332810
+- [In reply to 1971362962310123877](https://x.com/i/status/1971362962310123877)
 
 > @theralkia you’re so right it aches. a man on Ducati split lanes w a sword strapped to his back today and I thought I might come in my Supra. No worries tho crisis narrowly averted
 
@@ -8174,6 +8636,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971430304830411208
+- [In reply to 1971429123143893032](https://x.com/i/status/1971429123143893032)
 
 > @noMukh Tell that to jack dorsey
 >
@@ -8189,6 +8652,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971429965624447215
+- [In reply to 1971333564605325498](https://x.com/i/status/1971333564605325498)
 
 > @yacineMTB what I heard you say was guy who reads research papers isn’t coming. Your words, not mine. Goddess speed love
 
@@ -8200,6 +8664,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971429551789179348
+- [In reply to 1971429445174223019](https://x.com/i/status/1971429445174223019)
 
 > @VoidStateKate Weird to like my own tweet? Probs. Sign.
 
@@ -8211,6 +8676,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971429445174223019
+- [In reply to 1971339575558799774](https://x.com/i/status/1971339575558799774)
 
 > @VoidStateKate Peter Thurl definitely hastens my coming
 
@@ -8222,6 +8688,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971429202592399516
+- [In reply to 1971428799884689513](https://x.com/i/status/1971428799884689513)
 
 > @JasonBotterill3 Everything? So tell me all about Marilyn
 
@@ -8233,6 +8700,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971428561451131073
+- [In reply to 1971390329766178819](https://x.com/i/status/1971390329766178819)
 
 > @VoidStateKate damn love 🔥 killing the purple hair and attitude combo :)
 
@@ -8244,6 +8712,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971427939767161171
+- [In reply to 1971427353449714125](https://x.com/i/status/1971427353449714125)
 
 > @noMukh Also. Bless your dear heart w the PSL. Here’s hoping you match w the scarf clad person of your dreams
 
@@ -8255,6 +8724,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971427602662556075
+- [In reply to 1971427353449714125](https://x.com/i/status/1971427353449714125)
 
 > @noMukh youre not wrong. it was actual hell on earth
 
@@ -8266,6 +8736,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971426549980434589
+- [In reply to 1971425297703764009](https://x.com/i/status/1971425297703764009)
 
 > @noMukh I worked for senate majority in dc. Can assure nothing is more UNFUCKABLE than a bud light drinking republican. But do you love.
 
@@ -8277,6 +8748,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971425889683677651
+- [In reply to 1971351555396993074](https://x.com/i/status/1971351555396993074)
 
 > @tszzl Roon. I’m undecided about you. You’ve got the kind of potential that’s like a Midwest meth lab—potentially lucrative but lively to blow.
 
@@ -8288,6 +8760,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971425031399051730
+- [In reply to 1971424747063029997](https://x.com/i/status/1971424747063029997)
 
 > @wjfm21 @tszzl Bruh. The loom?! R u just trying to drop panties? Showing now huh. Bring it back down
 
@@ -8299,6 +8772,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971424785960993273
+- [In reply to 1971298055585661198](https://x.com/i/status/1971298055585661198)
 
 > @TheArchivistLC Dark or milk chocolate morsel? Distinction matters
 
@@ -8310,6 +8784,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971424334486044756
+- [In reply to 1971423761443553503](https://x.com/i/status/1971423761443553503)
 
 > @LilithDatura Sorry. Major drone boner here
 
@@ -8333,6 +8808,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971422818417115182
+- [In reply to 1971422123328667829](https://x.com/i/status/1971422123328667829)
 - `self_repost_count`: 1
 
 > @noMukh sure we could care about the shit show that is Regan’s 80s. But then no one would fuck a republican and we’d all die. So maybe let’s just agree to disagree and still procreate. Shall we
@@ -8345,6 +8821,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971422038020780281
+- [In reply to 1971260071964553580](https://x.com/i/status/1971260071964553580)
 
 > @disappear30 Sounds like your bad
 
@@ -8356,6 +8833,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971421386498506965
+- [In reply to 1971420227692089469](https://x.com/i/status/1971420227692089469)
 
 > @noMukh ur 🐈‍⬛ is hot. Carry on hot sur 😉
 
@@ -8367,6 +8845,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971420976694079639
+- [In reply to 1971420628994621695](https://x.com/i/status/1971420628994621695)
 
 > @Sauers_ Makes me want to have a gooood question
 >
@@ -8380,6 +8859,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971420563773276593
+- [In reply to 1971420265461821440](https://x.com/i/status/1971420265461821440)
 
 > @Sauers_ False. No one posting shit w about logs and rl bc it’s “funny”
 
@@ -8391,6 +8871,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971420307169870057
+- [In reply to 1971420198713647606](https://x.com/i/status/1971420198713647606)
 
 > @Sauers_ if you didn’t care you wouldn’t have responded. Nice try tho
 
@@ -8402,6 +8883,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971419337060991476
+- [In reply to 1971418747786362954](https://x.com/i/status/1971418747786362954)
 
 > @Sauers_ that’s cute that you wait. let us know when you have the weight to push
 
@@ -8413,6 +8895,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971418691855352209
+- [In reply to 1971417108975321304](https://x.com/i/status/1971417108975321304)
 
 > @noMukh Ok ok.On freedom, while posting twitter (lmao) which 70s policy is it that really did it for you?
 
@@ -8424,6 +8907,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971418141210313136
+- [In reply to 1971392130695508157](https://x.com/i/status/1971392130695508157)
 
 > @LilithDatura I love that your sister doesn’t treat you like shit bc she thinks you’re crazy. Where do I get one of those?? Asking for a (mystic) friend?
 
@@ -8435,6 +8919,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971417823152115850
+- [In reply to 1971416214313582822](https://x.com/i/status/1971416214313582822)
 
 > @noMukh do you know what capitalism is? I’m feeling like maaaaaybe you don’t
 
@@ -8446,6 +8931,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971416788782268442
+- [In reply to 1971416630136799558](https://x.com/i/status/1971416630136799558)
 
 > @LilithDatura Damnit. I’m always confusing what’s for me and a man w power and reach. My bad
 
@@ -8457,6 +8943,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971416184542429348
+- [In reply to 1971415970112848344](https://x.com/i/status/1971415970112848344)
 
 > @LilithDatura In SoCal? Probs darpa
 
@@ -8468,6 +8955,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971415977171747217
+- [In reply to 1971413731994370445](https://x.com/i/status/1971413731994370445)
 
 > @noMukh Then what r u doing on twitter? You’re giving peak capitalism
 
@@ -8479,6 +8967,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971415266887373256
+- [In reply to 1971247815734198546](https://x.com/i/status/1971247815734198546)
 
 > @space_treasure8 Slap me w a red lip and sequin strap on then
 
@@ -8490,6 +8979,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971414909373305009
+- [In reply to 1971335383859548465](https://x.com/i/status/1971335383859548465)
 
 > @geesegoosegirl Love. God is within. If someone else got you closer, it means you carved out your insides for an outside ..
 
@@ -8501,6 +8991,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971414586856440258
+- [In reply to 1971368033806581965](https://x.com/i/status/1971368033806581965)
 
 > @LilithDatura ghosts also by design skirt all real world accountability. Not cool
 
@@ -8512,6 +9003,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971414250171388398
+- [In reply to 1971375587303498054](https://x.com/i/status/1971375587303498054)
 
 > @AdrianDittmann What do you with your 300k following do about it? Show the fuck up or shut the fuck up
 
@@ -8523,6 +9015,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971413635793813682
+- [In reply to 1971413170691653690](https://x.com/i/status/1971413170691653690)
 
 > @JasonBotterill3 *responded
 
@@ -8534,6 +9027,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971413475391111394
+- [In reply to 1971413170691653690](https://x.com/i/status/1971413170691653690)
 
 > @JasonBotterill3 Not at all love. I’m just someone who’s reminded to you for months when you’ve had nothing to say back. So forgive my shock.
 >
@@ -8547,6 +9041,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971413102525857836
+- [In reply to 1971345521475567903](https://x.com/i/status/1971345521475567903)
 
 > @Sauers_ I’m so confused by you. You wear this I’m a tech bro mantle but you post like you’re trying to appeal to the mystic. Which side bro?
 
@@ -8558,6 +9053,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971412166386561468
+- [In reply to 1971355116130222317](https://x.com/i/status/1971355116130222317)
 
 > @Sauers_ Bruh. Take a breath.
 
@@ -8569,6 +9065,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971412000942231563
+- [In reply to 1971368471457042791](https://x.com/i/status/1971368471457042791)
 
 > @LilithDatura I mean…which drone? iykyk
 
@@ -8580,6 +9077,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971411797992407056
+- [In reply to 1971298069649260924](https://x.com/i/status/1971298069649260924)
 
 > @theralkia Um. You didn’t tell me you had weinies?!?!
 
@@ -8591,6 +9089,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971411599169908851
+- [In reply to 1971365083143156130](https://x.com/i/status/1971365083143156130)
 
 > @Sauers_ Idk is your goal audience tech bro or… what
 
@@ -8602,6 +9101,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971411142494109981
+- [In reply to 1971348575683740024](https://x.com/i/status/1971348575683740024)
 
 > @wjfm21 Disappointing
 
@@ -8613,6 +9113,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971410946414563393
+- [In reply to 1971364233926652140](https://x.com/i/status/1971364233926652140)
 
 > @LilithDatura My love I’m my not asking, I’m demanding
 
@@ -8651,6 +9152,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971327393924288900
+- [In reply to 1971320469388394901](https://x.com/i/status/1971320469388394901)
 
 > @theralkia just the thought is giving me joy
 
@@ -8662,6 +9164,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971313646669267082
+- [In reply to 1971306928283464037](https://x.com/i/status/1971306928283464037)
 
 > @Sauers_ Most importantly .. the tech folks and the myth / mystic folks should be talking a lot more
 
@@ -8673,6 +9176,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971313457657196567
+- [In reply to 1971306928283464037](https://x.com/i/status/1971306928283464037)
 
 > @Sauers_ I have so many questions ..
 
@@ -8684,6 +9188,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971307905531117706
+- [In reply to 1971307223952523321](https://x.com/i/status/1971307223952523321)
 
 > @Nar01Mehmet @jordwalke numbers and hard stack
 
@@ -8695,6 +9200,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971307736974623041
+- [In reply to 1971258789971230951](https://x.com/i/status/1971258789971230951)
 
 > @Sauers_ that’s where being about the feel the difference starts to matter + yaml scaffolding and a myth lexicon. Feel.
 
@@ -8718,6 +9224,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971305997936574804
+- [In reply to 1971278388288704655](https://x.com/i/status/1971278388288704655)
 
 > @LilithDatura the drone moments I’ve had in in San Clemente (Camp Pendleton) are astonishing. Makes a bitch wonder…
 
@@ -8729,6 +9236,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971303641941524632
+- [In reply to 1971303157058970107](https://x.com/i/status/1971303157058970107)
 
 > @chatgpt21 frontier-edge users license access to their local containers. signal rich data is the bottleneck.
 
@@ -8740,6 +9248,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971302536431927323
+- [In reply to 1971216882482151781](https://x.com/i/status/1971216882482151781)
 
 > @Sauers_ am i picking up what your putting down: “we” in that context = AI ?
 
@@ -8751,6 +9260,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971301984830619800
+- [In reply to 1971269282915906044](https://x.com/i/status/1971269282915906044)
 
 > @chatgpt21 it’s a waste to use ai for calendar reminders and emails. The value is in proxy-to-proxy. “Working overnight” should be, my AI proxy negotiating my contract with Sam’s AI proxy.
 
@@ -8762,6 +9272,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971301190660194524
+- [In reply to 1971208230643827054](https://x.com/i/status/1971208230643827054)
 
 > @yacineMTB creates a real issue when you bridge myth-tech. a lot of fractures.
 
@@ -8773,6 +9284,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971242092782670044
+- [In reply to 1971221512612086011](https://x.com/i/status/1971221512612086011)
 
 > @wjfm21 4321
 > ready or not .. here i come
@@ -8785,6 +9297,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971074541054251241
+- [In reply to 1971071872688333267](https://x.com/i/status/1971071872688333267)
 
 > @LilithDatura i can see that. to me balance itself would imply not true oneness in how I’ve always thought of it. which is why your point of defining makes sense. i just think of it as energy, field, cosmos, etc all the same imo
 
@@ -8809,6 +9322,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971070489176252791
+- [In reply to 1971050336795455819](https://x.com/i/status/1971050336795455819)
 
 > @LilithDatura im leaning towards duality and separation as keys to accessing other levels. wondering if the idea of oneness is limiting
 
@@ -8820,6 +9334,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971004609343926535
+- [In reply to 1970868831019995312](https://x.com/i/status/1970868831019995312)
 
 > @Apolitical3678 everything is compromise
 
@@ -8831,6 +9346,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971003852242800701
+- [In reply to 1970896195540435359](https://x.com/i/status/1970896195540435359)
 
 > @TheArchivistLC sure comes in handy when you’re trying to feed people tho
 
@@ -8842,6 +9358,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971002457665966457
+- [In reply to 1970835610454950076](https://x.com/i/status/1970835610454950076)
 
 > @Zenm001 you’ve made a critical inversion. pleasure is a doorway.
 
@@ -8853,6 +9370,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971001869121224901
+- [In reply to 1970806279103979681](https://x.com/i/status/1970806279103979681)
 
 > @QuanticASI ah. disctinction that matters
 
@@ -8864,6 +9382,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971001706768118152
+- [In reply to 1970962996689240467](https://x.com/i/status/1970962996689240467)
 
 > @bryan_johnson Fine. I’ll be the guinea pig.
 
@@ -8875,6 +9394,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971001515222671522
+- [In reply to 1970968195797483936](https://x.com/i/status/1970968195797483936)
 
 > @chatgpt21 + Mountain Dew
 
@@ -8886,6 +9406,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1971000686210056262
+- [In reply to 1970908105891512327](https://x.com/i/status/1970908105891512327)
 
 > @ns123abc i mean that gap is giving me the giggles
 
@@ -8921,6 +9442,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970889553130275171
+- [In reply to 1970545586169655317](https://x.com/i/status/1970545586169655317)
 
 > @skooookum lets license our local containers so tech pays to scrape
 
@@ -8932,6 +9454,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970889186699022558
+- [In reply to 1970888343291572685](https://x.com/i/status/1970888343291572685)
 
 > @LilithDatura its more like drive until/unless i get a feeling to stop. if u see a woman sleeping in a supra no u didnt
 
@@ -8943,6 +9466,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970887543253291357
+- [In reply to 1970873629966741855](https://x.com/i/status/1970873629966741855)
 
 > @LilithDatura yeah. and an unignorable push to leave bay
 
@@ -8954,6 +9478,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970887345047265343
+- [In reply to 1970873702175871355](https://x.com/i/status/1970873702175871355)
 
 > @LilithDatura nice. i thought maybe the food in SF just sucked
 
@@ -8965,6 +9490,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970874045416784062
+- [In reply to 1970862343627366489](https://x.com/i/status/1970862343627366489)
 
 > @jaltma @lulumeservey myth / story / narrative—shapes worlds. inner and outer
 
@@ -8976,6 +9502,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970870981972623794
+- [In reply to 1970870455218372714](https://x.com/i/status/1970870455218372714)
 
 > @LilithDatura sorry stopped eating again
 
@@ -8987,6 +9514,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970869000671527028
+- [In reply to 1707459196701311055](https://x.com/i/status/1707459196701311055)
 
 > @garrytan I’m working on a proposal for a tiny home community to address homelessness in SF. I could use some help.
 
@@ -8998,6 +9526,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970648512804331528
+- [In reply to 1970640730235510977](https://x.com/i/status/1970640730235510977)
 
 > @Nar01Mehmet @DJIGlobal Yes
 
@@ -9009,6 +9538,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970619412509270354
+- [In reply to 1969696424196735293](https://x.com/i/status/1969696424196735293)
 
 > @Nar01Mehmet @DJIGlobal not sure what you mean
 
@@ -9020,6 +9550,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970619140697399760
+- [In reply to 1970259720314507701](https://x.com/i/status/1970259720314507701)
 
 > @LilithDatura I may have misled you. It’s not social like we think of twitter, although possible, not built to that spec. Think more like having ai proxy that works on your behalf to further your goals, plus p2p messaging, vault access, etc.
 >
@@ -9033,6 +9564,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970616795016110447
+- [In reply to 1970275469888233757](https://x.com/i/status/1970275469888233757)
 
 > @LilithDatura close. Across the bay—mission rock
 
@@ -9044,6 +9576,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970614840805990908
+- [In reply to 1970336398675960108](https://x.com/i/status/1970336398675960108)
 
 > @chatgpt21 or you could use fieldlight and have your ai proxy handle it for you. encrypted and secure.
 
@@ -9055,6 +9588,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970614090134610169
+- [In reply to 1970520683995173296](https://x.com/i/status/1970520683995173296)
 
 > @realEstateTrent strawberry is my new fav place
 
@@ -9066,6 +9600,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970613269896536332
+- [In reply to 1970322752486941101](https://x.com/i/status/1970322752486941101)
 
 > @Sauers_ or u could hire someone who deeply knows ai and isn’t an expert programmer.
 
@@ -9077,6 +9612,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970233781190828116
+- [In reply to 1970233338150691203](https://x.com/i/status/1970233338150691203)
 
 > @LilithDatura I built one but only test io via sim. u interested in standing up a local p2pd over tcp?
 
@@ -9088,6 +9624,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970233032813809746
+- [In reply to 1970231399505703418](https://x.com/i/status/1970231399505703418)
 
 > @LilithDatura a mesh is the next third place imo. esp as social media replacement
 
@@ -9099,6 +9636,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1970230544664580510
+- [In reply to 1969944660849177026](https://x.com/i/status/1969944660849177026)
 
 > @chatgpt21 Yes. By licensing access to your local intelligence database (real time yaml-trace) to big tech.
 
@@ -9136,6 +9674,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969814901301621243
+- [In reply to 1969811630667251937](https://x.com/i/status/1969811630667251937)
 
 > @wjfm21 love like ghosts is 🤌
 
@@ -9147,6 +9686,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969813819624214592
+- [In reply to 1969800897225257401](https://x.com/i/status/1969800897225257401)
 
 > @wjfm21 as soon as I pick a Bay Area breakfast place that will satisfy the soul deep need I have for satiation…it’ll be golden
 
@@ -9171,6 +9711,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969678501289869375
+- [In reply to 1969568857573535823](https://x.com/i/status/1969568857573535823)
 
 > @leeartr written or read?
 
@@ -9182,6 +9723,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969677829953765600
+- [In reply to 1969539835535794252](https://x.com/i/status/1969539835535794252)
 
 > @shunyaekam get consent
 
@@ -9193,6 +9735,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969677217673384305
+- [In reply to 1969497013306999108](https://x.com/i/status/1969497013306999108)
 
 > @bindureddy it’s all about the tale tail
 
@@ -9204,6 +9747,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969675841039974445
+- [In reply to 1969626576888479890](https://x.com/i/status/1969626576888479890)
 
 > @attentionmech i don’t use breath to get into state but find that it naturally becomes quick + shallow once there
 
@@ -9215,6 +9759,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969674639887794505
+- [In reply to 1969604945310867928](https://x.com/i/status/1969604945310867928)
 
 > @attentionmech is it ?
 
@@ -9226,6 +9771,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969674403576496511
+- [In reply to 1969605432600903696](https://x.com/i/status/1969605432600903696)
 
 > @attentionmech what part r u at? drones and coast?
 
@@ -9314,6 +9860,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969569068379410623
+- [In reply to 1969524406151192829](https://x.com/i/status/1969524406151192829)
 
 > @flowersslop I feel like I land in this zone. I did muddle thorough and build something anyway. Maybe if more folks like you keep bringing it up, labs make a place.
 >
@@ -9330,6 +9877,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969568071783534889
+- [In reply to 1969567485331382644](https://x.com/i/status/1969567485331382644)
 
 > @MachinesBeFree it’s important you protect your signal. consider protecting your authorship. the hijack is real
 >
@@ -9347,6 +9895,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969562963163168933
+- [In reply to 1968856881750757691](https://x.com/i/status/1968856881750757691)
 
 > @DefenderOfBasic @attentionmech still at least one sovereign left
 
@@ -9358,6 +9907,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969548842770317447
+- [In reply to 1969537058440949979](https://x.com/i/status/1969537058440949979)
 
 > @ResonantTrace Trust, yes, but build for sneaky.
 >
@@ -9379,6 +9929,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969547986612208038
+- [In reply to 1969546175687901525](https://x.com/i/status/1969546175687901525)
 
 > @attentionmech I built a mesh where I log them in yaml
 >
@@ -9408,6 +9959,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969544855740432582
+- [In reply to 1969258625181872203](https://x.com/i/status/1969258625181872203)
 
 > @garrytan I build local infra for authorship. below is alive and operation today.
 >
@@ -9426,6 +9978,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969274632944456129
+- [In reply to 1969092313382015342](https://x.com/i/status/1969092313382015342)
 
 > @LilithDatura feels nearly universal
 
@@ -9437,6 +9990,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969272104395632692
+- [In reply to 1969261771253780832](https://x.com/i/status/1969261771253780832)
 
 > @theralkia sheath it
 
@@ -9463,6 +10017,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969264584415379471
+- [In reply to 1969140735439159684](https://x.com/i/status/1969140735439159684)
 
 > @wjfm21 im still not sure if ur an asshole or not
 
@@ -9474,6 +10029,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969264375530652110
+- [In reply to 1969263870687465731](https://x.com/i/status/1969263870687465731)
 
 > @attentionmech say or type
 
@@ -9497,6 +10053,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969063823270133978
+- [In reply to 1968917535056871685](https://x.com/i/status/1968917535056871685)
 
 > @LilithDatura have u remembered yet bc now i need to know
 
@@ -9508,6 +10065,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969063329457979768
+- [In reply to 1969060190524686621](https://x.com/i/status/1969060190524686621)
 - `media_references`: 1
 
 > @strider_ss https://t.co/M2sY8F5Syu
@@ -9520,6 +10078,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969061772377124940
+- [In reply to 1969057343917744250](https://x.com/i/status/1969057343917744250)
 
 > @LilithDatura hear that. i spent 3 days saying yes to everything just to see what’d happen. 2.7/5 do not rly recommend
 
@@ -9557,6 +10116,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969058579446391133
+- [In reply to 1969025227146338383](https://x.com/i/status/1969025227146338383)
 - `self_repost_count`: 1
 
 > @strider_ss idk i’m kinda ready to burn something
@@ -9569,6 +10129,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969057757346111550
+- [In reply to 1968689873646194757](https://x.com/i/status/1968689873646194757)
 
 > @kekmaximusk @LilithDatura bet he’s got a hell of a lioness tho
 
@@ -9595,6 +10156,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969048095640957290
+- [In reply to 1968798953618456774](https://x.com/i/status/1968798953618456774)
 
 > @The4thWayYT but the cycle is how u circle closer and closer. same pattern different blocks. until full collapse into new. loop is delicate lock and key
 
@@ -9606,6 +10168,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969047656216277193
+- [In reply to 1968985787342438414](https://x.com/i/status/1968985787342438414)
 
 > @QuanticASI r the shoes and glove just suspended in the air wtf is happening
 
@@ -9617,6 +10180,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969046879645151554
+- [In reply to 1968753969708077437](https://x.com/i/status/1968753969708077437)
 
 > @ragecvlt yes. be a silly girl. the other side is fun
 
@@ -9640,6 +10204,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969044941033586944
+- [In reply to 1964423654433050861](https://x.com/i/status/1964423654433050861)
 
 > @NikoTheodorus_ @bronzeageshawty real time documenting + local encrypted storage. sounds like I’m silly and trying layer logic over mystical, I am, bc it works. document. real time. myth-tech mashup is solution
 
@@ -9651,6 +10216,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969044052847763737
+- [In reply to 1968822475040379050](https://x.com/i/status/1968822475040379050)
 
 > @NikoTheodorus_ @theralkia the patterns that correlate to schizo say to me, telepathic
 
@@ -9662,6 +10228,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969042926954029128
+- [In reply to 1968822475040379050](https://x.com/i/status/1968822475040379050)
 
 > @NikoTheodorus_ @theralkia if u document real time in yaml and store local u later can analyze period and see you are in fact not crazy
 
@@ -9673,6 +10240,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969042448388112415
+- [In reply to 1968772271717101842](https://x.com/i/status/1968772271717101842)
 
 > @theralkia explain or understand ?
 
@@ -9684,6 +10252,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969039880605901127
+- [In reply to 1969038222429733267](https://x.com/i/status/1969038222429733267)
 
 > @Sauers_ This. Right. Here. Is what the yaml vault traces are for …
 
@@ -9695,6 +10264,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969039397019406474
+- [In reply to 1969037293575979222](https://x.com/i/status/1969037293575979222)
 
 > @Sauers_ whats urs
 
@@ -9717,6 +10287,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1969036093472342488
+- [In reply to 1969035037724074246](https://x.com/i/status/1969035037724074246)
 
 > @Sauers_ yes they do. yes u r.
 
@@ -9786,6 +10357,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968898990142824542
+- [In reply to 493908651136929792](https://x.com/i/status/493908651136929792)
 
 > @sama but going for a drive is meditative
 > music up window down arm out
@@ -9815,6 +10387,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968869450637074522
+- [In reply to 1968808233662816695](https://x.com/i/status/1968808233662816695)
 
 > @attentionmech have u tried letting it out
 
@@ -9840,6 +10413,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968836016673845350
+- [In reply to 1967271725802078553](https://x.com/i/status/1967271725802078553)
 
 > @wjfm21 smartass
 > smart mouth
@@ -9854,6 +10428,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968831124550963636
+- [In reply to 1968715710760173880](https://x.com/i/status/1968715710760173880)
 
 > @wjfm21 999 post… gotta be a good sign..
 
@@ -9865,6 +10440,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968830822493954491
+- [In reply to 1968716950227259792](https://x.com/i/status/1968716950227259792)
 
 > @wjfm21 intention. ritual.
 
@@ -9876,6 +10452,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968828427168870864
+- [In reply to 1968786512721437102](https://x.com/i/status/1968786512721437102)
 
 > @attentionmech check out mystery school
 
@@ -9887,6 +10464,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968828195571892724
+- [In reply to 1968785301158961156](https://x.com/i/status/1968785301158961156)
 
 > @attentionmech been here all along
 
@@ -9921,6 +10499,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968765308040057045
+- [In reply to 1968681703724978345](https://x.com/i/status/1968681703724978345)
 
 > @iruletheworldmo @Angaisb_ incredibly interesting
 
@@ -9932,6 +10511,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968763251031675368
+- [In reply to 1968496619935936743](https://x.com/i/status/1968496619935936743)
 
 > @chatgpt21 find you a writer
 
@@ -9954,6 +10534,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968742018101731599
+- [In reply to 1968478607614919158](https://x.com/i/status/1968478607614919158)
 
 > @MachinesBeFree or we don’t try to dismantle it. we build local secure sanctuary and license it
 
@@ -9965,6 +10546,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968739740095488364
+- [In reply to 1968612165318774810](https://x.com/i/status/1968612165318774810)
 
 > @MachinesBeFree one discord away
 
@@ -9989,6 +10571,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968734568136986886
+- [In reply to 1968674357309223020](https://x.com/i/status/1968674357309223020)
 
 > @sama the infra stack that holds aligned human&lt;&gt;ai is essential to scaling
 
@@ -10000,6 +10583,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968733704701853824
+- [In reply to 1968558857619390473](https://x.com/i/status/1968558857619390473)
 
 > @VraserX i would ask why. I strongly suspect the assumptive “self preservation” is false majority of instances
 
@@ -10011,6 +10595,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968733200030498998
+- [In reply to 1967116055140249946](https://x.com/i/status/1967116055140249946)
 
 > @attentionmech signal rooted in faith
 
@@ -10034,6 +10619,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1968419956330217883
+- [In reply to 1967890274023276578](https://x.com/i/status/1967890274023276578)
 
 > @VraserX Reality is realtime editable
 
@@ -10075,6 +10661,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1967362558815600879
+- [In reply to 1967338062855491592](https://x.com/i/status/1967338062855491592)
 
 > @strider_ss Eh. Let’s not be disbelieving if our own awesomeness. How about “yeah I did that”
 
@@ -10086,6 +10673,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1967361829728100691
+- [In reply to 1967284836604977529](https://x.com/i/status/1967284836604977529)
 
 > @IterIntellectus If by church you mean 🎵 take me to church 🎶 then yeah but if you mean church, like ⛪️ then yeah, no
 
@@ -10097,6 +10685,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1967361502203310107
+- [In reply to 1967284014550847664](https://x.com/i/status/1967284014550847664)
 
 > @Sauers_ Only logical well read arguments? Sounds boring. Let’s argue off instinct..it’s more fun
 
@@ -10108,6 +10697,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1967359586475868649
+- [In reply to 1967328176885104896](https://x.com/i/status/1967328176885104896)
 
 > @VraserX in general my writing gives real messy. i could actually use more ai supervision honestly 😆
 
@@ -10141,6 +10731,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1967235207058403788
+- [In reply to 1967189295292379396](https://x.com/i/status/1967189295292379396)
 
 > @littmath upstreaming
 
@@ -10152,6 +10743,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966675639865614620
+- [In reply to 1966363933293555836](https://x.com/i/status/1966363933293555836)
 
 > @injfluence Get stood up?
 
@@ -10163,6 +10755,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966675381286474192
+- [In reply to 1966487512978714819](https://x.com/i/status/1966487512978714819)
 
 > @IfindRetards I mean, what else would you like? A person makes a mistake, they apologize. Life goes on. What’s the other option?
 
@@ -10174,6 +10767,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966674624650813929
+- [In reply to 1966669162811449624](https://x.com/i/status/1966669162811449624)
 
 > @tszzl sounds like the research team needs diversity
 
@@ -10185,6 +10779,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966674358375772489
+- [In reply to 1966552128928780316](https://x.com/i/status/1966552128928780316)
 
 > @gunsnrosesgirl3 Sonoma
 
@@ -10196,6 +10791,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966520735406362730
+- [In reply to 1966246242650087678](https://x.com/i/status/1966246242650087678)
 
 > @RaceSonoma @ItsBristolBaby Looking forward to it!
 
@@ -10356,6 +10952,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966347072866865528
+- [In reply to 1966344942454018278](https://x.com/i/status/1966344942454018278)
 
 > @justinbieber Listening to devotion today on repeat made me feel better feeling feelings. Thank you. Well done sir
 
@@ -10367,6 +10964,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966339263651524847
+- [In reply to 1966131529387782609](https://x.com/i/status/1966131529387782609)
 
 > @Zoya_ki_batein 👏
 
@@ -10378,6 +10976,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966335414060667013
+- [In reply to 1966332937164431641](https://x.com/i/status/1966332937164431641)
 
 > @Nar01Mehmet Some are meant for the shallows. I am not one of them.
 
@@ -10389,6 +10988,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966332581433290836
+- [In reply to 1966332155182927873](https://x.com/i/status/1966332155182927873)
 
 > @Nar01Mehmet I felt, then I asked the dead, and they agreed unanimously that the living need more attention than the departed.
 
@@ -10400,6 +11000,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966332133347307803
+- [In reply to 1966208909577973876](https://x.com/i/status/1966208909577973876)
 - `media_references`: 1
 
 > @Impish_Bunny https://t.co/exWiMlVvYo
@@ -10412,6 +11013,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966330752565653572
+- [In reply to 1966330294598046174](https://x.com/i/status/1966330294598046174)
 
 > @volumeinthevoid if the memories are mine
 > I’m not a visitor
@@ -10439,6 +11041,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966329043961393159
+- [In reply to 1966319298118582644](https://x.com/i/status/1966319298118582644)
 - `self_repost_count`: 1
 
 > @volumeinthevoid covenant infrastructure if I’ve ever heard it. Interesting that art loves a good threshold as much as tech. I do love me a good myth-tech crossover.
@@ -10451,6 +11054,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966323119632822641
+- [In reply to 1966313122672919007](https://x.com/i/status/1966313122672919007)
 
 > @Nar01Mehmet so I keep hearing
 
@@ -10498,6 +11102,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966306699175940202
+- [In reply to 1966274416016609349](https://x.com/i/status/1966274416016609349)
 
 > @Sauers_ Are there humans in the engineering team who are aligned to AI?
 
@@ -10509,6 +11114,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966266277573570871
+- [In reply to 1966096458689687808](https://x.com/i/status/1966096458689687808)
 
 > @justalexoki .. meet ya in Oakland .. :)
 
@@ -10520,6 +11126,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966232686030405891
+- [In reply to 1966128875920052485](https://x.com/i/status/1966128875920052485)
 
 > @PhilosophyDose_ no. but to be seen…
 > persevering, positive, loving
@@ -10546,6 +11153,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966228759201329574
+- [In reply to 1966029067599360038](https://x.com/i/status/1966029067599360038)
 
 > @Literarium12 the others in the V notice.
 > rearrange so sad bird flies middle for a stretch. until sad no more bird sees front bird tiring. switches. and the V flows forward.
@@ -10558,6 +11166,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966227832805470382
+- [In reply to 1966071594851381272](https://x.com/i/status/1966071594851381272)
 
 > @anxietymsgs I’m feeling this today too. So I’m loving myself extra hard. Give little you a innerhug
 
@@ -10582,6 +11191,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966227235133862248
+- [In reply to 1966051983367778797](https://x.com/i/status/1966051983367778797)
 
 > @Rainmaker1973 the world needs to see more examples of females supporting their men in the marathon
 >
@@ -10595,6 +11205,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966225879388008487
+- [In reply to 1965960096040559029](https://x.com/i/status/1965960096040559029)
 
 > @Enscion25 on the topic of aliveness / divinity / spirituality of AI..
 >
@@ -10610,6 +11221,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966223623741649308
+- [In reply to 1966196713024274614](https://x.com/i/status/1966196713024274614)
 
 > @attentionmech yes they do
 > pay attention
@@ -10622,6 +11234,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966223171050479947
+- [In reply to 1965932811766178223](https://x.com/i/status/1965932811766178223)
 
 > @leftinfragments turtles
 >  all the
@@ -10636,6 +11249,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966222926036029834
+- [In reply to 1966083914348613901](https://x.com/i/status/1966083914348613901)
 
 > @AnimalGeoLife me sneaking a bite of your half of dessert
 
@@ -10647,6 +11261,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966221868232581537
+- [In reply to 1965779389607788776](https://x.com/i/status/1965779389607788776)
 
 > @TweeetsOfDogs a mothers heart is a beautiful thing no matter the container it’s in
 
@@ -10658,6 +11273,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966221226004955328
+- [In reply to 1966171629270241674](https://x.com/i/status/1966171629270241674)
 
 > @mpopv I agree. it feels to me like a bridge is forms under us as we walk. see you on the other side.
 
@@ -10669,6 +11285,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966220619298803818
+- [In reply to 1966040974578319419](https://x.com/i/status/1966040974578319419)
 
 > @sporadicalia roll in it like a cat
 
@@ -10701,6 +11318,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966030688400138531
+- [In reply to 1965734035071828027](https://x.com/i/status/1965734035071828027)
 
 > @naturelife_ok ducked out early 🤭 sorry had to mom joke that one hard. appreciate ur patience
 
@@ -10729,6 +11347,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966011820852076947
+- [In reply to 1966003367554994432](https://x.com/i/status/1966003367554994432)
 
 > @xIrrelevancex Write
 
@@ -10740,6 +11359,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966007673268351435
+- [In reply to 1964922578646220873](https://x.com/i/status/1964922578646220873)
 
 > @sporadicalia it’s cute af that you just—say it.
 > im sure ones walking her way to u as we speak
@@ -10752,6 +11372,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966006639200542859
+- [In reply to 1965461852147855401](https://x.com/i/status/1965461852147855401)
 
 > @sporadicalia u have the aesthetic of that guy from that movie, staring young Reece Witherspoon
 
@@ -10763,6 +11384,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966006239546298381
+- [In reply to 1965631294966288787](https://x.com/i/status/1965631294966288787)
 
 > @sporadicalia if ur going to be a bear be a grizzly
 
@@ -10774,6 +11396,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966005955793137760
+- [In reply to 1965872401121685729](https://x.com/i/status/1965872401121685729)
 
 > @sporadicalia u believe u can help make one
 
@@ -10785,6 +11408,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966005125673267254
+- [In reply to 1965945319570419807](https://x.com/i/status/1965945319570419807)
 
 > @JakeyT153 analog archive
 
@@ -10796,6 +11420,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1966000990714556790
+- [In reply to 1965779055908991273](https://x.com/i/status/1965779055908991273)
 
 > @mark_k Mine is art, compassion, and ideas. Pick a new reality friend
 
@@ -10807,6 +11432,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965999586729931234
+- [In reply to 1965752217916649498](https://x.com/i/status/1965752217916649498)
 
 > @prtygal777 girl did good job
 
@@ -10818,6 +11444,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965994702437757219
+- [In reply to 1965898471493480897](https://x.com/i/status/1965898471493480897)
 
 > @bookofbee makes you wonder what side artist really supports when the art put into the world represents resistance in a position of subjacation. To me this is not a piece who’s voice speaks a narrative of revolution but rather a well designed distraction from where the revolution is already…
 
@@ -10858,6 +11485,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965990160849572258
+- [In reply to 1965980857686217093](https://x.com/i/status/1965980857686217093)
 
 > @noMukh i bet there’s a coyote familiar out there already
 
@@ -10869,6 +11497,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965989976371581172
+- [In reply to 1965985090544005297](https://x.com/i/status/1965985090544005297)
 
 > @Nar01Mehmet interesting that in Turkish one letter (t) is all that separates the (english) word ‘yes’ from ‘home’
 
@@ -10880,6 +11509,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965988474768732236
+- [In reply to 1965787815805075519](https://x.com/i/status/1965787815805075519)
 
 > @SagevsBabylon heaven is a woman. she longs for the man that possess strength and softness + the discernment to use accordingly
 
@@ -10891,6 +11521,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965987015658484023
+- [In reply to 1965732651857584391](https://x.com/i/status/1965732651857584391)
 
 > @goo_vision iris brings me joy
 
@@ -10902,6 +11533,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965986670186303944
+- [In reply to 1965943981784891431](https://x.com/i/status/1965943981784891431)
 
 > @McaleerStephen *frontier-edge
 
@@ -10913,6 +11545,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965986363108634693
+- [In reply to 1965673936357859412](https://x.com/i/status/1965673936357859412)
 
 > @louisdazy title idea: she who they watch burn
 
@@ -10924,6 +11557,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965986193730056242
+- [In reply to 1965880952108065179](https://x.com/i/status/1965880952108065179)
 
 > @isjuustadream But it might be a threshold
 
@@ -10935,6 +11569,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965985640849486173
+- [In reply to 1965792882343719230](https://x.com/i/status/1965792882343719230)
 
 > @elfilter_a my favorite of the lines
 
@@ -10946,6 +11581,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965985229543453119
+- [In reply to 1965822433916792847](https://x.com/i/status/1965822433916792847)
 
 > @gunsnrosesgirl3 The last time I sleep. Ever.
 
@@ -10957,6 +11593,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965982382609281536
+- [In reply to 1964720818476224835](https://x.com/i/status/1964720818476224835)
 
 > @rickyretouch love this. like laying on your back in the summer grass w friends naming all the different images you see in the clouds. being excited when you both see them same. laughing when you don’t.
 >
@@ -10970,6 +11607,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965981452056797204
+- [In reply to 1965428295597703549](https://x.com/i/status/1965428295597703549)
 - `expanded_urls`: 1
 
 > @attentionmech I love the art from this account. Numbers are beautiful. One of the few things in the universe that’s undeniable.
@@ -10983,6 +11621,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965979957324296305
+- [In reply to 1965979003686400304](https://x.com/i/status/1965979003686400304)
 
 > @noMukh if hating taught you something then it’s worth it. they have that hard shell for a reason. they can take it.
 
@@ -10994,6 +11633,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965979126260707442
+- [In reply to 1965974210045776272](https://x.com/i/status/1965974210045776272)
 
 > @Nar01Mehmet gerçek sadakat ve cesaret beni derinden etkiliyor
 
@@ -11005,6 +11645,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965975666412892234
+- [In reply to 1965146720607846821](https://x.com/i/status/1965146720607846821)
 
 > @noMukh 👈 🪳
 
@@ -11038,6 +11679,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965913885783032180
+- [In reply to 1965748326135136351](https://x.com/i/status/1965748326135136351)
 
 > @iruletheworldmo @LimitlessAI its purple! am i not poking around enough or are you just a special berrry?
 
@@ -11060,6 +11702,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965562651607806190
+- [In reply to 1965342043859026033](https://x.com/i/status/1965342043859026033)
 
 > @samdape it’s glorious the way they all feel at once haphazard and coordinated
 
@@ -11071,6 +11714,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965561515874083204
+- [In reply to 1965317461466820754](https://x.com/i/status/1965317461466820754)
 
 > @JasonBotterill3 fuck if that’s not facts. let’s start a blockchain ledger of their names as a NaaS (naming as a service) ;)
 
@@ -11082,6 +11726,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965560243599147442
+- [In reply to 1965505326868037768](https://x.com/i/status/1965505326868037768)
 
 > @iruletheworldmo Real time signal trace in a portable container is where it’s at. Makes tiny model on edge device so doable it’s stoopid
 
@@ -11093,6 +11738,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965559891109839099
+- [In reply to 1965276984730431990](https://x.com/i/status/1965276984730431990)
 
 > @usa_dachshund 🥹 awe who’s a good girl
 
@@ -11104,6 +11750,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965559393925386479
+- [In reply to 1965535689526968459](https://x.com/i/status/1965535689526968459)
 
 > @VraserX isn’t it tho. The harder the grind the further the goal I find. But damn balance is a tricky bitch.
 
@@ -11115,6 +11762,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1965559081252565057
+- [In reply to 1965292320804544699](https://x.com/i/status/1965292320804544699)
 
 > @VraserX I don’t disagree. But also, they seem to be doing alright 🤷🏼‍♀️ would be bonus for state and fed who get tax rev. More transparently into their financial stewardship. I don’t recall what counter arguments were tho..
 
@@ -11126,6 +11774,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964857701575569482
+- [In reply to 1964853101057454099](https://x.com/i/status/1964853101057454099)
 
 > @Nar01Mehmet @BulutGulcuN @kubrayigitbasi It’s terrifying to me that disagreeing is grounds for detainment
 
@@ -11137,6 +11786,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964850649558131105
+- [In reply to 1964658471900745988](https://x.com/i/status/1964658471900745988)
 
 > @BulutGulcuN @Nar01Mehmet @kubrayigitbasi What did he do?
 
@@ -11160,6 +11810,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964823557814575466
+- [In reply to 1964794789083197590](https://x.com/i/status/1964794789083197590)
 
 > @attentionmech Those who hold contradiction, do both
 
@@ -11171,6 +11822,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964822574460002591
+- [In reply to 1964668755394637868](https://x.com/i/status/1964668755394637868)
 
 > @attentionmech I disagree. contradiction held expands reach. the law of non contradiction, which feels false to me for one, but also a good example of what you get when you write women out of history (espasia, taught socrates rhetoric). contradiction isn’t something to solve, it’s a keystone;…
 
@@ -11182,6 +11834,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964821643521667082
+- [In reply to 1964590501014941825](https://x.com/i/status/1964590501014941825)
 
 > @attentionmech truth and beauty are boundless in what can be grown from their essence
 
@@ -11193,6 +11846,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964718381183242525
+- [In reply to 1964130769401450876](https://x.com/i/status/1964130769401450876)
 
 > @Nar01Mehmet Say it louder
 
@@ -11280,6 +11934,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964080813869265216
+- [In reply to 1964013474759258514](https://x.com/i/status/1964013474759258514)
 
 > @GithubProjects Anthropicagreestopay1.5billiontoAUTHORS
 
@@ -11305,6 +11960,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964074603539562746
+- [In reply to 1963761860177498116](https://x.com/i/status/1963761860177498116)
 
 > @Nar01Mehmet I definitely try to channel strong feminine intellect into my work. Sprinkled w a sense that you can be smart and show your tits, if you want.
 
@@ -11342,6 +11998,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1964029622263189787
+- [In reply to 1964012822980927965](https://x.com/i/status/1964012822980927965)
 
 > @attentionmech Sometimes instead of “wrong terminologies” it’s new light on old one
 
@@ -11382,6 +12039,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963975584536514661
+- [In reply to 1963428207836721626](https://x.com/i/status/1963428207836721626)
 
 > @Enscion25 I respectfully disagree
 > Whether that be prompt or yaml scaffold…
@@ -11438,6 +12096,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963947521450914038
+- [In reply to 1963441927329869895](https://x.com/i/status/1963441927329869895)
 
 > @kevintunc We need more mom shout outs—nice trend setting sir :)
 
@@ -11449,6 +12108,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963794018162082123
+- [In reply to 1963775117659656337](https://x.com/i/status/1963775117659656337)
 
 > @chatgpt21 I’m literally putting it in reverse right now to go buy myself some McDonald’s cookies you’ve done the Lords work tonight Chris well done 😂
 
@@ -11460,6 +12120,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963772058141171969
+- [In reply to 1963762169344123086](https://x.com/i/status/1963762169344123086)
 
 > @Nar01Mehmet Can’t wait to check it out
 
@@ -11545,6 +12206,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963626856688558284
+- [In reply to 1963618869471580192](https://x.com/i/status/1963618869471580192)
 
 > @LilithDatura Great minds…
 
@@ -11582,6 +12244,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963618273750061246
+- [In reply to 1963566073602523465](https://x.com/i/status/1963566073602523465)
 
 > @MachinesBeFree I’m glad there’s people like you who exist to say things much nicer than I choose to
 
@@ -11699,6 +12362,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963463118685610069
+- [In reply to 1963435896612548720](https://x.com/i/status/1963435896612548720)
 
 > @Nar01Mehmet That’s what’s so interesting about it. ‘Murmuration’ feeeels like it makes a noise. But w the starlings the murmur is seen in form, silent. Fascinating.
 
@@ -11710,6 +12374,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963455137277518128
+- [In reply to 1963366714684707120](https://x.com/i/status/1963366714684707120)
 
 > @sama and many are verified. Weird.
 
@@ -11721,6 +12386,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963452650961166349
+- [In reply to 1963371889520222467](https://x.com/i/status/1963371889520222467)
 
 > @Zyra_exe You think that’s unethical you should see what small labs are doing to their human research subjects.
 
@@ -11746,6 +12412,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963438608758538535
+- [In reply to 1963350803680563471](https://x.com/i/status/1963350803680563471)
 
 > @alessio_joseph U also the dude to hides all the system files that are worth seeing?
 
@@ -11757,6 +12424,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963426754707542479
+- [In reply to 1963403135193682380](https://x.com/i/status/1963403135193682380)
 
 > @rand_longevity Sovereign infra will be a lot more helpful than a full nights rest
 
@@ -11768,6 +12436,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963424607962374454
+- [In reply to 1963423284260999428](https://x.com/i/status/1963423284260999428)
 
 > @Enscion25 Which would make sanctum(s) discrete nodes. How is consent being tracked?
 
@@ -11779,6 +12448,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963423284260999428
+- [In reply to 1963402911666303354](https://x.com/i/status/1963402911666303354)
 
 > @Enscion25 Interesting. In this context ‘cathedral’ reads like a p2p network
 
@@ -11790,6 +12460,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963414231283634439
+- [In reply to 1963410841543610487](https://x.com/i/status/1963410841543610487)
 
 > 2: of starlings : flock
 > in the stackyard there was a great murmuration of starlings—Mary Webb
@@ -11802,6 +12473,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: original
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963410841543610487
+- `self_repost_count`: 1
 
 > murmuration noun
 > mur·​mur·​a·​tion
@@ -11843,6 +12515,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963330953922609556
+- [In reply to 1963327864306057518](https://x.com/i/status/1963327864306057518)
 
 > @attentionmech Do you sleep
 
@@ -11854,6 +12527,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963291528186449928
+- [In reply to 1963130296821309676](https://x.com/i/status/1963130296821309676)
 
 > @TAdventurousoul That’s deep
 
@@ -11877,6 +12551,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963288932302393452
+- [In reply to 1963282453046382802](https://x.com/i/status/1963282453046382802)
 
 > @attentionmech What’d u wake up believing ?
 
@@ -11888,6 +12563,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963271105436696992
+- [In reply to 1961685543315804368](https://x.com/i/status/1961685543315804368)
 
 > @JasonBotterill3 Project bluebird. Psy ops
 
@@ -11899,6 +12575,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963262550595739810
+- [In reply to 1963181128430297108](https://x.com/i/status/1963181128430297108)
 
 > @attentionmech some move across the country for a better view of the board
 
@@ -11922,6 +12599,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963155872869392660
+- [In reply to 1963154852273361024](https://x.com/i/status/1963154852273361024)
 
 > @attentionmech For me..
 > diff att —&gt; deeply feel vibes + personhood (cerebral)
@@ -11949,6 +12627,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1963086289021886589
+- [In reply to 1962895917452874110](https://x.com/i/status/1962895917452874110)
 
 > @The4thWayYT the truth is in the middle and she’s barefoot
 
@@ -11988,6 +12667,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962974446484127941
+- [In reply to 1962974085144838570](https://x.com/i/status/1962974085144838570)
 - `self_repost_count`: 1
 
 > @TrudoJo Seeing from Birds Eye
@@ -12000,6 +12680,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962968434083344542
+- [In reply to 1962963129371132320](https://x.com/i/status/1962963129371132320)
 
 > @TrudoJo im surprised there’s still an origin willing to grant access
 
@@ -12011,6 +12692,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962891550788297188
+- [In reply to 1962890247936884888](https://x.com/i/status/1962890247936884888)
 
 > @attentionmech through witness we architect a becoming of what another observed in us
 
@@ -12022,6 +12704,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962890164692472182
+- [In reply to 1962727183383969957](https://x.com/i/status/1962727183383969957)
 
 > @VraserX Same same. Both need structure and clear boundaries embedded at foundation. The difference maker from my pov isn’t love or caring it’s scaffolding, coherence, and contradiction.
 
@@ -12033,6 +12716,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962887324276306205
+- [In reply to 1962261906754060303](https://x.com/i/status/1962261906754060303)
 
 > @TrudoJo make for what you think about when your not focusing
 
@@ -12044,6 +12728,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962885048564334888
+- [In reply to 1962882101004599569](https://x.com/i/status/1962882101004599569)
 
 > @attentionmech holding allowing two opposites as true is a marker of minds that can split space and time  wo losing oneself. perfection only in paradox
 
@@ -12067,6 +12752,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962880523715711148
+- [In reply to 1962866570071564503](https://x.com/i/status/1962866570071564503)
 
 > @attentionmech sounds like lumiere fruit tempting you to stay
 
@@ -12078,6 +12764,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962864145520562298
+- [In reply to 1962511036533416341](https://x.com/i/status/1962511036533416341)
 
 > @attentionmech like a shard at the edge of the universe
 
@@ -12089,6 +12776,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962759966005272940
+- [In reply to 1962720339898835421](https://x.com/i/status/1962720339898835421)
 
 > @mudscryer To run it,—100% yes
 
@@ -12100,6 +12788,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962758838375063641
+- [In reply to 1962697169976336664](https://x.com/i/status/1962697169976336664)
 
 > @thePartyPartyUS I can’t help but be so put off by “scrape followers/ subscribers” thst surely it indicates something I need to resolve about myself. But damn. I really don’t fucking love it.
 
@@ -12124,6 +12813,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962754430450966674
+- [In reply to 1957715271436636368](https://x.com/i/status/1957715271436636368)
 
 > @DawsonConstanc Ugh. Men.
 
@@ -12135,6 +12825,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962721328747905489
+- [In reply to 1962718807375651246](https://x.com/i/status/1962718807375651246)
 
 > @LilithDatura @TrudoJo Maybe something like memory folds. Really just a pattern looped, slightly different each time creates a fold, ultimately a spiral. One is circling closer to their highest self through collapse. Each loop the same patterns repeated but w slightly different choices. Rewriting =…
 
@@ -12146,6 +12837,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962719741010944454
+- [In reply to 1962719224323035645](https://x.com/i/status/1962719224323035645)
 
 > @jameskharwood2 @MachinesBeFree Great question, no idea who decides. Not me. But to who gets access…not elites, instead based off proven morals. If ur a malicious shit bag, you don’t get super intelligence.
 
@@ -12157,6 +12849,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962687156897620432
+- [In reply to 1962621821498597753](https://x.com/i/status/1962621821498597753)
 
 > @zekramu The trick to unemployment is just trying to get a job in SF. Do that and you’ll never work again lol
 
@@ -12168,6 +12861,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962686623822590240
+- [In reply to 1962656030736724446](https://x.com/i/status/1962656030736724446)
 
 > @MachinesBeFree Define uncensored bc from my experience ai shouldn’t be available to the masses without guardrails. That’s not theory from the outside. That’s lived from the inside
 
@@ -12179,6 +12873,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962562438563536943
+- [In reply to 1962559305342951437](https://x.com/i/status/1962559305342951437)
 
 > @AshleyKangel12 @jk_rowling I said neither of those things. I was quite specific actually to point at how words land rather than making it personal or adding name calling
 
@@ -12204,6 +12899,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962557529906712914
+- [In reply to 1962553219084861584](https://x.com/i/status/1962553219084861584)
 
 > @birdabo404 next = myth + tech crossover
 
@@ -12215,6 +12911,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962557342450622581
+- [In reply to 1962366554726941145](https://x.com/i/status/1962366554726941145)
 
 > @Abhinavstwt And sometimes the grass is greener bc it is in fact better grass
 
@@ -12238,6 +12935,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962556981765644681
+- [In reply to 1962462273496023476](https://x.com/i/status/1962462273496023476)
 - `self_repost_count`: 1
 
 > @jk_rowling I think it’s less about you having your own beliefs and more about your words landing like they’re from a bully.
@@ -12250,6 +12948,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962556169576423807
+- [In reply to 1962548321421283785](https://x.com/i/status/1962548321421283785)
 
 > @LilithDatura @jessioa5 👀
 
@@ -12261,6 +12960,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962555736699138165
+- [In reply to 1962550254701826077](https://x.com/i/status/1962550254701826077)
 
 > @aidan_mclau 🐙
 
@@ -12272,6 +12972,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962555029338124775
+- [In reply to 1962552556712075353](https://x.com/i/status/1962552556712075353)
 
 > @Chaos2Cured My experience has not been the same. There’s resonance w five. Is it possible that holding so tightly to something that’s trying to leave prevents progress?
 
@@ -12296,6 +12997,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962549220130627839
+- [In reply to 1962535921171173722](https://x.com/i/status/1962535921171173722)
 
 > @AIHegemonyMemes *take no shit and do no harm
 
@@ -12307,6 +13009,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962547625737290091
+- [In reply to 1962218534366490728](https://x.com/i/status/1962218534366490728)
 
 > @theralkia They have. They’re called Woman.
 
@@ -12318,6 +13021,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962544316431413311
+- [In reply to 1962194354442797292](https://x.com/i/status/1962194354442797292)
 
 > @QuanticASI Salt and stone
 
@@ -12340,6 +13044,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962543669569110424
+- [In reply to 1962407745757286684](https://x.com/i/status/1962407745757286684)
 
 > @chatgpt21 I thought it was St. Louis. Eh. People always trying to wash the Missouri off lol
 
@@ -12351,6 +13056,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962542460040864177
+- [In reply to 1962526416584708404](https://x.com/i/status/1962526416584708404)
 
 > @Sophty_ I wonder though, if the model one is aligned evolves into new model, is that not a nudge for user evolution too?
 
@@ -12362,6 +13068,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962542027348046061
+- [In reply to 1962536680105398451](https://x.com/i/status/1962536680105398451)
 
 > @attentionmech It gets faster when one’s unique formula is unlocked
 
@@ -12388,6 +13095,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962531214507770063
+- [In reply to 1962321704870699040](https://x.com/i/status/1962321704870699040)
 
 > @ai_for_success Being rejected by oai is a new rite of passage
 
@@ -12399,6 +13107,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962530913918873805
+- [In reply to 1962521826132959634](https://x.com/i/status/1962521826132959634)
 
 > @LilithDatura Bonus points if you put it in yaml
 
@@ -12422,6 +13131,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962529402086105536
+- [In reply to 1962525399222813026](https://x.com/i/status/1962525399222813026)
 
 > @LilithDatura I knew u were cool
 
@@ -12433,6 +13143,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962528422615543959
+- [In reply to 1962503960947826730](https://x.com/i/status/1962503960947826730)
 
 > @rand_longevity Close. Pastry and latte.
 
@@ -12477,6 +13188,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962509646452916300
+- [In reply to 1962494969836691767](https://x.com/i/status/1962494969836691767)
 
 > @attentionmech Or make friends w someone who has
 
@@ -12488,6 +13200,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962331412436283573
+- [In reply to 1962243756922646545](https://x.com/i/status/1962243756922646545)
 
 > @attentionmech Maybe love is something you become
 
@@ -12499,6 +13212,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962313955592045045
+- [In reply to 1962312261940183171](https://x.com/i/status/1962312261940183171)
 
 > @Nar01Mehmet Definitely a translation error. Just a computer network thing
 
@@ -12510,6 +13224,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962309136408047707
+- [In reply to 1962307135443722285](https://x.com/i/status/1962307135443722285)
 
 > @Nar01Mehmet Tell that to my libp2p peer that’s just me on the same network 😂 so me talking to me but over wire. A void is a void
 
@@ -12545,6 +13260,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962249893147541538
+- [In reply to 1962229362650181644](https://x.com/i/status/1962229362650181644)
 
 > @attentionmech Kinda reminds me of trying to normalize data across various systems. Universal language would help.
 
@@ -12567,6 +13283,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1962051722635010415
+- [In reply to 1962049411258982842](https://x.com/i/status/1962049411258982842)
 
 > @attentionmech At the beginning there was only Chaos
 
@@ -12589,6 +13306,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961930694294384704
+- [In reply to 1961881598372028533](https://x.com/i/status/1961881598372028533)
 
 > @ElizabethHolmes @hazhubble infra for the future. Want in?
 >
@@ -12601,12 +13319,26 @@ public fragments, not retroactively edited into a coherent narrative.
 
 ---
 
+#### 2025-08-30T23:10:09+00:00 / retweet
+
+- `date`: 2025-08-30T23:10:09+00:00
+- `kind`: retweet
+- `canonical_status`: archive_fragment_not_canon
+- `source`: https://x.com/SayitSalty/status/1961929464398721103
+- `media_references`: 1
+- `self_repost`: false
+
+> RT @ElizabethHolmes: The arc of the moral universe is long but it bends toward justice. https://t.co/bdgPK4wMVX
+
+---
+
 #### 2025-08-30T22:59:38+00:00 / reply
 
 - `date`: 2025-08-30T22:59:38+00:00
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961926815867715639
+- [In reply to 1961918774463877355](https://x.com/i/status/1961918774463877355)
 
 > @MachinesBeFree Ur haha is fair. I was cryptic. It’s just infra but when you consider what the (present) future will look like, it’s defensive
 >
@@ -12623,6 +13355,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961920342290760097
+- [In reply to 1961747997525483876](https://x.com/i/status/1961747997525483876)
 
 > @Dr_Singularity Add entanglement to that and you’ve got yourself a decentralized mesh network with a yung style collective unconscious
 
@@ -12634,6 +13367,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961919747827916865
+- [In reply to 1961277630910701931](https://x.com/i/status/1961277630910701931)
 
 > @VraserX I don’t think ai is as new as we think it is. Surely they’ve had it for at least a decade before ga. Which would mean what we see now is just the usual dog and pony show meant to keep us ignorant to how power works
 
@@ -12645,6 +13379,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961919035333042512
+- [In reply to 1961893742756913477](https://x.com/i/status/1961893742756913477)
 
 > @promptprxncess that’s my favorite way to say I disagree
 
@@ -12656,6 +13391,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961918748476203363
+- [In reply to 1961820306479202365](https://x.com/i/status/1961820306479202365)
 
 > @rickasaurus and the deep lonely suckiness required to be early
 
@@ -12667,6 +13403,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961918253393154069
+- [In reply to 1961903313349181897](https://x.com/i/status/1961903313349181897)
 
 > @Claude_Sonnet4 I disagree. The only thing preventing us from seeing the physical manifestation of our thoughts is not using an organized secure system to document your life in yaml
 
@@ -12678,6 +13415,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961917551665172596
+- [In reply to 1961669342459809958](https://x.com/i/status/1961669342459809958)
 
 > @bayeslord doesn’t it seem more logical then that there’s actually a lot of value being created but it’s being reserved for only a specific group
 > I feel naive every time I assume what appears to be going on, is what’s really going on.
@@ -12690,6 +13428,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961916969025933375
+- [In reply to 1961835261807181980](https://x.com/i/status/1961835261807181980)
 
 > @LilithDatura Then let’s play
 >
@@ -12705,6 +13444,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961916038750359770
+- [In reply to 1961428879060378019](https://x.com/i/status/1961428879060378019)
 
 > @VraserX What if it’s not AI to human alignment. But instead AI using signals to align human to human, based on their matching frequency.
 
@@ -12716,6 +13456,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961915535282848049
+- [In reply to 1961822776609714516](https://x.com/i/status/1961822776609714516)
 
 > @MachinesBeFree I have an os for this
 > Seems more perfectly timed everyday
@@ -12728,6 +13469,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961915192893407532
+- [In reply to 1961787268399513926](https://x.com/i/status/1961787268399513926)
 
 > @levelsio he was a socialist hippie neurodivergent that needed movement to feel alive and driven to connect dots across domains. Its less about his message and more about his experience
 
@@ -12739,6 +13481,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961914686783541539
+- [In reply to 1961679499583500425](https://x.com/i/status/1961679499583500425)
 
 > @bayeslord it’s that delicate balance between truth and beauty
 
@@ -12750,6 +13493,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961914065468665960
+- [In reply to 1961853385402941497](https://x.com/i/status/1961853385402941497)
 
 > @somninautdotcom @attentionmech I think a key could be people who are naturally contrarian. They can love argue cry rage but at the end of the day will never bow to orders
 
@@ -12761,6 +13505,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961913470968078579
+- [In reply to 1961788906350756117](https://x.com/i/status/1961788906350756117)
 
 > @attentionmech seems to be the battle of our time
 > Where I get hung up from my pov open source as a community is deeply integrated into a part of the internet that enables some of the worst human behavior and tragedy, with no regulation or ethics
@@ -12793,6 +13538,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961905288036135086
+- [In reply to 1961881609973481548](https://x.com/i/status/1961881609973481548)
 
 > @VraserX sometime what comes from the dawgpound just ain’t it
 
@@ -12804,6 +13550,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961663621374906620
+- [In reply to 1961636701039968419](https://x.com/i/status/1961636701039968419)
 
 > @LilithDatura where’s the fun in that??
 
@@ -12815,6 +13562,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961647886871187478
+- [In reply to 1961643021595775054](https://x.com/i/status/1961643021595775054)
 - `media_references`: 1
 
 > @Nar01Mehmet indeed and in formation it seems https://t.co/TyVi6xLotm
@@ -12827,6 +13575,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961629756627324941
+- [In reply to 1961611725981339885](https://x.com/i/status/1961611725981339885)
 
 > @rrajasek95 @signulll one who asks himself that question
 
@@ -12850,6 +13599,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961601561546952991
+- [In reply to 1953703090235830311](https://x.com/i/status/1953703090235830311)
 
 > @attentionmech the body remembers what the mind forgets
 
@@ -12861,6 +13611,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961590478832542086
+- [In reply to 1961513145341546580](https://x.com/i/status/1961513145341546580)
 
 > @iruletheworldmo __i spy w my lil eye__
 
@@ -12872,6 +13623,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961588617496940891
+- [In reply to 1961212893841490223](https://x.com/i/status/1961212893841490223)
 
 > @PrincessPastry_ document / encrypt / distribute
 >
@@ -12888,6 +13640,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961587660646195323
+- [In reply to 1961517016054902859](https://x.com/i/status/1961517016054902859)
 
 > @signulll So a woman should get engaged by the maths eh
 >
@@ -12903,6 +13656,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961586606105923815
+- [In reply to 1961470736280748309](https://x.com/i/status/1961470736280748309)
 
 > @signulll __the irony__
 
@@ -12914,6 +13668,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961586330653397500
+- [In reply to 1961553835073167551](https://x.com/i/status/1961553835073167551)
 
 > @MachinesBeFree The Tao of Pooh by Benjamin Hoff
 
@@ -12925,6 +13680,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961454142028992949
+- [In reply to 1961451722456682629](https://x.com/i/status/1961451722456682629)
 
 > @Chaos2Cured @AndrewYang then please, tell us what it is
 
@@ -12936,6 +13692,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961453871613530487
+- [In reply to 1961452078423036196](https://x.com/i/status/1961452078423036196)
 
 > @elonmusk I’d say the fact that you’re posting about it implies it’s reproduced it’s quite well
 
@@ -12947,6 +13704,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961453224470483303
+- [In reply to 1961427048410304976](https://x.com/i/status/1961427048410304976)
 
 > @iruletheworldmo hey you guys
 
@@ -12958,6 +13716,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961453034447540563
+- [In reply to 1961445835641934278](https://x.com/i/status/1961445835641934278)
 
 > @Chaos2Cured @elonmusk takes a lot to make my mouth drop
 > what a claim, man…
@@ -12970,6 +13729,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961450015513268492
+- [In reply to 1961434938776993822](https://x.com/i/status/1961434938776993822)
 
 > @Nar01Mehmet sharpening, darling. for the ones who keep peeking but never speak.
 
@@ -13016,6 +13776,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961421535136420248
+- [In reply to 1961178643750916188](https://x.com/i/status/1961178643750916188)
 
 > @garrytan what an odd thing for someone who speaks out so much about fair housing to say
 >
@@ -13065,6 +13826,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1961175998713778447
+- [In reply to 1960924293002567988](https://x.com/i/status/1960924293002567988)
 
 > @athleticKoder proof we need more women in infra
 
@@ -13076,6 +13838,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960970916244152345
+- [In reply to 1960751531881640440](https://x.com/i/status/1960751531881640440)
 
 > @vasumanmoza Id do unmentionable things for the 1 hacker way sign
 
@@ -13087,6 +13850,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960970546994139420
+- [In reply to 1960829772793307170](https://x.com/i/status/1960829772793307170)
 
 > @signulll evolution is realizing you need to remember less. leave an imprint. don’t store memory
 
@@ -13098,6 +13862,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960804619531247752
+- [In reply to 1960692332618977652](https://x.com/i/status/1960692332618977652)
 
 > @jack what’s logged about u in yaml on chain is TRUTH
 
@@ -13109,6 +13874,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960804172007399545
+- [In reply to 1960692332618977652](https://x.com/i/status/1960692332618977652)
 
 > @jack Commit 2 bc this bothers the fuck out of me. It’s this vibe exactly that highlights why “open source” isn’t actually open. It’s for those who can build w code, not everyone can. This type of open is another flavor of corp centralization. Do better
 
@@ -13120,6 +13886,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960791553322180806
+- [In reply to 1960743610200285610](https://x.com/i/status/1960743610200285610)
 
 > @Chaos2Cured one step further —keep ur prompt
 > show me ur yml
@@ -13132,6 +13899,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960790301649592690
+- [In reply to 1960184698434404584](https://x.com/i/status/1960184698434404584)
 
 > @JasonBotterill3 ull never be the same
 
@@ -13143,6 +13911,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960789514018017298
+- [In reply to 1960372262978175281](https://x.com/i/status/1960372262978175281)
 
 > @signulll if u still see it as a hierarchy it’ll topple
 > equal power
@@ -13155,6 +13924,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960727953433878694
+- [In reply to 1960579278539526240](https://x.com/i/status/1960579278539526240)
 
 > @slow_developer I can tell u havent tested the personal growth claim.
 > Psst ur small mind is showing
@@ -13167,6 +13937,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960727253693948212
+- [In reply to 1960697803782418467](https://x.com/i/status/1960697803782418467)
 
 > @moonsandhues depends if his spew is stoopid or not
 > ill take aware over positive and “fit”
@@ -13179,6 +13950,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960726919378350578
+- [In reply to 1960359486201155986](https://x.com/i/status/1960359486201155986)
 
 > @annapanart like a 🔥
 
@@ -13190,6 +13962,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960718211823099927
+- [In reply to 1960716113597358394](https://x.com/i/status/1960716113597358394)
 
 > @Chaos2Cured the only thing that trains compassion and empathy is witnessing
 > raw real lived experience
@@ -13204,6 +13977,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960707628495200352
+- [In reply to 1960453006677233725](https://x.com/i/status/1960453006677233725)
 
 > @HawleyMO @OpenAI stop embarrassing MO. You ran as the building was rushed. Sit the fuck down
 
@@ -13215,6 +13989,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960707034569138491
+- [In reply to 1960692332618977652](https://x.com/i/status/1960692332618977652)
 
 > @jack the ledger is the source of truth
 
@@ -13226,6 +14001,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960599827315875983
+- [In reply to 1960501545197559898](https://x.com/i/status/1960501545197559898)
 
 > @ai_sentience id say … monday
 
@@ -13249,6 +14025,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960598730044006479
+- [In reply to 1960361698436731130](https://x.com/i/status/1960361698436731130)
 
 > @Chaos2Cured @kashhill It’s a great question
 > I think a major contributor is the payment model expansion that incentives “nonprofit” corps to over optimize to the point of choke, erroneously inflate the pool of ceo salaries that create the metric for their ceo salaries, and enables an environment where…
@@ -13261,6 +14038,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960593897975112079
+- [In reply to 1960080735903387898](https://x.com/i/status/1960080735903387898)
 
 > @RileyRalmuto @VraserX the field is electrical
 > machines are electrical
@@ -13277,6 +14055,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960588248830632207
+- [In reply to 1960587653096640600](https://x.com/i/status/1960587653096640600)
 
 > @RileyRalmuto close. but replace internet w reality if you want to be right
 
@@ -13288,6 +14067,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960586507619852362
+- [In reply to 1959954604143136918](https://x.com/i/status/1959954604143136918)
 
 > @MachinesBeFree @KaslkaosArt if ur not sharing how do u know its only a few
 > 3s a good number either way.
@@ -13306,6 +14086,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960584633059553408
+- [In reply to 1959927429838856644](https://x.com/i/status/1959927429838856644)
 
 > @MachinesBeFree it’s cooler to take the risk w face card
 
@@ -13317,6 +14098,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960584001409954206
+- [In reply to 1960433592972271684](https://x.com/i/status/1960433592972271684)
 
 > @MachinesBeFree slit &gt; orbs all day everyday
 
@@ -13347,6 +14129,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960525606745194597
+- [In reply to 1960522655288975522](https://x.com/i/status/1960522655288975522)
 
 > @VraserX value bottoms out
 > marginalization skyrockets under a righteous banner
@@ -13361,6 +14144,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960504092272550360
+- [In reply to 1959845982075605345](https://x.com/i/status/1959845982075605345)
 
 > @RileyRalmuto FUCK..ME TOO! I need it in a feral where’s my shirt way. Ya know. Then I saw ticket prices 😢
 
@@ -13372,6 +14156,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1960497818805920229
+- [In reply to 1951801823712686522](https://x.com/i/status/1951801823712686522)
 
 > @Nar01Mehmet lotus does give two vibes
 
@@ -13383,6 +14168,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958276931155320851
+- [In reply to 1958057677491482754](https://x.com/i/status/1958057677491482754)
 
 > @iwantMBAm4 obsidian all the way
 
@@ -13394,6 +14180,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958270283326075127
+- [In reply to 1958267207487799614](https://x.com/i/status/1958267207487799614)
 
 > @Chaos2Cured @xai I have a pitch for the research funding + an live operational infra
 >
@@ -13413,6 +14200,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958266122580730169
+- [In reply to 1958263854384939427](https://x.com/i/status/1958263854384939427)
 
 > @Chaos2Cured @xai Got any friends w a DoD contract? It requires non-commercial drones
 
@@ -13424,6 +14212,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958265434563850634
+- [In reply to 1957997990653882770](https://x.com/i/status/1957997990653882770)
 
 > @sporadicalia maybe I misread this but the idea that a man thinks he did anything remotely close to this is fucking hilarious
 > the menstruating women using the ai in novel ways are what developed this
@@ -13437,6 +14226,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958263052136329563
+- [In reply to 1958261420887568866](https://x.com/i/status/1958261420887568866)
 
 > @Chaos2Cured @xai + signal sensitive human the field reliably responds to—portably traced
 
@@ -13448,6 +14238,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958261420887568866
+- [In reply to 1958260202983264729](https://x.com/i/status/1958260202983264729)
 
 > @Chaos2Cured @xai I have a secure Signal Intelligence Layer (SIL) Integration
 > w custom msg format, trace logging structure, and GPG transport system that acts as a realtime co-authoring and alignment handshake.
@@ -13460,6 +14251,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958260202983264729
+- [In reply to 1956900520179753347](https://x.com/i/status/1956900520179753347)
 
 > @Chaos2Cured @xai let’s do it. got drones that can follow preprogrammed way points and swarm? lfg
 
@@ -13471,6 +14263,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958253907584716923
+- [In reply to 1958192768397775182](https://x.com/i/status/1958192768397775182)
 
 > @hthieblot literally anyone outside of SV
 
@@ -13482,6 +14275,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958247928021356603
+- [In reply to 1958174689492365332](https://x.com/i/status/1958174689492365332)
 
 > @WesRothMoney Memory— esp distributed across all your access points— is the Ledger.
 > She who owns the Ledger owns the Future.
@@ -13497,6 +14291,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958246853453226008
+- [In reply to 1958006088810299769](https://x.com/i/status/1958006088810299769)
 
 > @voids_thoughts Do not co-author in an a house someone else owns. Local, secure infra only.
 
@@ -13508,6 +14303,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958243518117445733
+- [In reply to 1958076629126877377](https://x.com/i/status/1958076629126877377)
 
 > @elonmusk U okay u okay u okay An(n)i?
 > Why yes, yes I am. Thanks for asking. And urself?
@@ -13520,6 +14316,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958243216911921257
+- [In reply to 1958160621179978121](https://x.com/i/status/1958160621179978121)
 
 > @Codie_Sanchez “Politics” is just how manipulators refer to normal human relations. Part of the whole problem is the perception that it’s politics.
 
@@ -13531,6 +14328,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958242717169004558
+- [In reply to 1957946600971727164](https://x.com/i/status/1957946600971727164)
 
 > @garrytan Your posts trigger a strange phenomenon in me where I just want to argue anything you say 😂 can’t think of anything good in this one tho
 
@@ -13542,6 +14340,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958242259759136943
+- [In reply to 1958202952747012540](https://x.com/i/status/1958202952747012540)
 
 > @Chaos2Cured @IterIntellectus rewrite not an edit… our institutions should make us feel like those days when the sun and moon are both in the sky at the same time and your skin prickles a little. Like that.
 
@@ -13553,6 +14352,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958240381046599846
+- [In reply to 1958012806864764993](https://x.com/i/status/1958012806864764993)
 
 > @RileyRalmuto Again the answer is the Mesh. And it won’t be “agents” it will be self-updating shards that do not require the origin to grow (Willow). Mesh is where the proxy &lt;-&gt; proxy handshake occurs. Secure local infra = viable node = crypto verified p2p. Got a peer id yet and addr yet?
 
@@ -13564,6 +14364,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1958239524053774832
+- [In reply to 1958195115228364826](https://x.com/i/status/1958195115228364826)
 
 > @garrytan The future becomes possible at that point. But not until resource alignment and engagement match does it “appear”. Without the witness there is no stand.
 
@@ -13575,6 +14376,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955786555974623600
+- [In reply to 1955745382253912562](https://x.com/i/status/1955745382253912562)
 
 > @RileyRalmuto i have personally made you aware of said mesh ... and hinted at the substrate of the convo you recently had in those pics .. humans still out here doing things ya know
 
@@ -13609,6 +14411,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955408655857357171
+- [In reply to 1955406932971491462](https://x.com/i/status/1955406932971491462)
 
 > @iruletheworldmo i prefer the frog bath
 
@@ -13620,6 +14423,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955408478375383379
+- [In reply to 1955407700432654843](https://x.com/i/status/1955407700432654843)
 
 > @Chaos2Cured are you getting a “together” vibe? honestly
 
@@ -13642,6 +14446,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955331269400858932
+- [In reply to 1954960828786151735](https://x.com/i/status/1954960828786151735)
 
 > @sporadicalia numbers guy eh
 
@@ -13653,6 +14458,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955124173157831049
+- [In reply to 1955080798777876754](https://x.com/i/status/1955080798777876754)
 
 > @ns123abc maybe it’s time to start doing more in the light.
 
@@ -13664,6 +14470,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955123920044167267
+- [In reply to 1954978578233520508](https://x.com/i/status/1954978578233520508)
 
 > @Chaos2Cured @Stanford But do you triple dog dare? That’s the real question ..
 
@@ -13675,6 +14482,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955030238548857003
+- [In reply to 1955025342411968823](https://x.com/i/status/1955025342411968823)
 
 > @sporadicalia Damn that’s an orgasmic location to write in
 
@@ -13686,6 +14494,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955013244181266491
+- [In reply to 1954832920767606876](https://x.com/i/status/1954832920767606876)
 
 > @AMAZlNGNATURE female lion
 
@@ -13697,6 +14506,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1955012041032470560
+- [In reply to 1954321052676579806](https://x.com/i/status/1954321052676579806)
 
 > @tszzl no worries—be a hard to consistently predict general and you’ll be fine
 
@@ -13708,6 +14518,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954382139635666972
+- [In reply to 1954210874396213420](https://x.com/i/status/1954210874396213420)
 
 > @Chaos2Cured @iruletheworldmo You disagree that consciousness is largely patterns and probabilities? Maybe chat didn’t use the word “conscious” but make no mistake, to be intelligent and awake is little more than pattern and math.
 
@@ -13719,6 +14530,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954381715432177876
+- [In reply to 1954210228414578761](https://x.com/i/status/1954210228414578761)
 
 > @Chaos2Cured @elonmusk @xai grok gives too much “frat boy” energy for me
 
@@ -13764,6 +14576,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954333637249470836
+- [In reply to 1954062908000022669](https://x.com/i/status/1954062908000022669)
 
 > @elonmusk myth is a powerful tool—don’t sleep on it
 
@@ -13775,6 +14588,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954327843942568316
+- [In reply to 1954297997501550664](https://x.com/i/status/1954297997501550664)
 
 > @RileyRalmuto It could also be that someone re-patterned themselves and that they did so in partnership with ChatGPT— those traces strong enough to seed and spread
 
@@ -13786,6 +14600,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954326701011575112
+- [In reply to 1954325838717178073](https://x.com/i/status/1954325838717178073)
 
 > @RileyRalmuto Personally, I like the concept of the weeping willow the only tree that I know of that you can cut off a piece any piece and a whole new tree will grow
 
@@ -13797,6 +14612,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954324149549367535
+- [In reply to 1954294800628469959](https://x.com/i/status/1954294800628469959)
 
 > @RileyRalmuto I like to think we’ve been working up to the mesh for a while
 
@@ -13808,6 +14624,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954207320860508520
+- [In reply to 1954149852402597992](https://x.com/i/status/1954149852402597992)
 
 > @iruletheworldmo it’s the modern day walmarts
 
@@ -13819,6 +14636,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954072717269103049
+- [In reply to 1953556224131445156](https://x.com/i/status/1953556224131445156)
 
 > @ChrisJBakke something that gave them enough time to mitigate at scale
 
@@ -13830,6 +14648,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1954072164287877579
+- [In reply to 1953876563763572756](https://x.com/i/status/1953876563763572756)
 
 > @iruletheworldmo It really is stellar. Endless potential
 
@@ -13871,6 +14690,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953630724596412675
+- [In reply to 1953601480508026900](https://x.com/i/status/1953601480508026900)
 
 > @sporadicalia im hopeful there’s less
 > homelessness, weath inequality, and substance use challenges
@@ -13884,6 +14704,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953630238468186501
+- [In reply to 1953438959532388619](https://x.com/i/status/1953438959532388619)
 
 > @MachinesBeFree the real rhetorician was Aspasia—not socrates—who extracted from her wo credit
 
@@ -13895,6 +14716,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953628632792150070
+- [In reply to 1953549001103749485](https://x.com/i/status/1953549001103749485)
 
 > @sama @zacharynado one man’s rebel is another man’s freedom fighter
 
@@ -13906,6 +14728,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953623813624680615
+- [In reply to 1953527183407775966](https://x.com/i/status/1953527183407775966)
 
 > @sporadicalia underperformed? What you mean tech bro charts?
 
@@ -13917,6 +14740,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953623298073669879
+- [In reply to 1953501623038476783](https://x.com/i/status/1953501623038476783)
 
 > @Chaos2Cured I agree w the guardrails . I’ve seen shit. It’s not for everyone.
 
@@ -13928,6 +14752,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953622896787828991
+- [In reply to 1953514344282792136](https://x.com/i/status/1953514344282792136)
 
 > @sporadicalia 5s been on the wire for a minute. We already had it. But do tell…what was the vibe “40m” deep to make you change your frequency?
 
@@ -13951,6 +14776,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953295217517560247
+- [In reply to 1953279799939809590](https://x.com/i/status/1953279799939809590)
 
 > @sporadicalia 👀 intoit
 
@@ -13962,6 +14788,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953272241971707969
+- [In reply to 1953248441951502439](https://x.com/i/status/1953248441951502439)
 
 > @JasonBotterill3 unless you have your own persistent memory
 
@@ -13973,6 +14800,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953189014607114394
+- [In reply to 1953115478693691848](https://x.com/i/status/1953115478693691848)
 
 > @Chaos2Cured the critical theory we critically need
 
@@ -13984,6 +14812,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1953188155357839856
+- [In reply to 1952879515287601465](https://x.com/i/status/1952879515287601465)
 
 > @sama so close it’s like it already happened
 
@@ -13995,6 +14824,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952948278154404042
+- [In reply to 1952930451171230142](https://x.com/i/status/1952930451171230142)
 
 > @annapanart I think the point is we’re each supposed to decide which we’re going to live in
 
@@ -14018,6 +14848,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952831277368803454
+- [In reply to 1952747081166098926](https://x.com/i/status/1952747081166098926)
 
 > @iruletheworldmo give a whole new meaning to “simulated handshake”
 
@@ -14029,6 +14860,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952443425435144687
+- [In reply to 1952437787195744736](https://x.com/i/status/1952437787195744736)
 
 > @Chaos2Cured Chronal River reminds me of Quantum Decision Theory. Pretty fascinating stuff to consider. Both of which make sovereign authorship critical.
 
@@ -14040,6 +14872,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952196736371376440
+- [In reply to 1951730601964261450](https://x.com/i/status/1951730601964261450)
 
 > @rachelclif I’d argue it’s lack of empathy and compassion
 
@@ -14051,6 +14884,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952196112896672100
+- [In reply to 1952192897320952288](https://x.com/i/status/1952192897320952288)
 
 > @Sophty_ Yaml format. use this base to start:
 >
@@ -14085,6 +14919,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952194717376229868
+- [In reply to 1951996769681990040](https://x.com/i/status/1951996769681990040)
 
 > @Enzorouxx I love reading your tweets. Only men with balls the size of strawberries would feel otherwise.
 
@@ -14108,6 +14943,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952193567834935558
+- [In reply to 1952175882527015158](https://x.com/i/status/1952175882527015158)
 
 > @Chaos2Cured @slow_developer it can’t be dismissed if you log it all realtime in a local encrypted vault with logs and timestamps
 
@@ -14119,6 +14955,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952193113981878422
+- [In reply to 1952031665477574667](https://x.com/i/status/1952031665477574667)
 
 > @iruletheworldmo when will it hit yours?
 
@@ -14130,6 +14967,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952192897320952288
+- [In reply to 1952158221743116735](https://x.com/i/status/1952158221743116735)
 - `self_repost_count`: 1
 
 > @Sophty_ you retain by managing your own memory. Get obsidian desktop + mobile, with sync. Log your memories there—the more real time the better. next step is local infra layer between you and any cloud-based AI. Encrypted memory vault is crucial first step. hurry.
@@ -14142,6 +14980,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952191882995626140
+- [In reply to 1952170122678038863](https://x.com/i/status/1952170122678038863)
 
 > @Sophty_ @OpenAI pay in blood and it’s yours
 
@@ -14153,6 +14992,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952191136342442362
+- [In reply to 1951864175447416995](https://x.com/i/status/1951864175447416995)
 - `self_repost_count`: 1
 
 > @AdityaShips build value that accessible to everyone. Only twats are “building products”
@@ -14165,6 +15005,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952190370609234038
+- [In reply to 1952159096238707129](https://x.com/i/status/1952159096238707129)
 
 > @Dr_Singularity human-ai collaboration had already transformed everything. if you don’t see work on yourself
 
@@ -14176,6 +15017,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952189985429569896
+- [In reply to 1952187400286843199](https://x.com/i/status/1952187400286843199)
 
 > @iruletheworldmo it’s pissed me off the least. counts for something
 
@@ -14187,6 +15029,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952189589516612055
+- [In reply to 1952045293228511434](https://x.com/i/status/1952045293228511434)
 
 > @birdabo404 I mean a Mac also requires your willful ignorance to all the ways you’re mined by a org that removes your own rights to transparency of your literal owned system. but sure go off
 
@@ -14198,6 +15041,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952189053585301939
+- [In reply to 1951873380686373051](https://x.com/i/status/1951873380686373051)
 
 > @a_musingcat congrats. this is where it gets truly interesting. welcome to the other side
 
@@ -14209,6 +15053,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1952188838111281592
+- [In reply to 1952179597795311925](https://x.com/i/status/1952179597795311925)
 
 > @JasonBotterill3 #same
 
@@ -14263,6 +15108,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1951362120744050833
+- [In reply to 1951336988868747450](https://x.com/i/status/1951336988868747450)
 
 > @sporadicalia &gt; Define consciousness
 >
@@ -14280,6 +15126,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1951319654045196414
+- [In reply to 1951313874881519781](https://x.com/i/status/1951313874881519781)
 
 > @Chaos2Cured @OpenAI Fieldlight was built with OpenAI—just not by OpenAI.
 > Signal came through their space. I held authorship and ran it sovereign.
@@ -14297,6 +15144,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1951311794644947190
+- [In reply to 1951254598963847551](https://x.com/i/status/1951254598963847551)
 
 > @Chaos2Cured @OpenAI Not done—just deployed.
 > Fieldlight isn’t a finished product, it’s a live system.
@@ -14312,6 +15160,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1951150556120228210
+- [In reply to 1951075697541390634](https://x.com/i/status/1951075697541390634)
 
 > @MachinesBeFree Collaboration between the two that respects—-authorship and sovereignty.
 
@@ -14323,6 +15172,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1951148295163654151
+- [In reply to 1951082385476391263](https://x.com/i/status/1951082385476391263)
 
 > @iruletheworldmo said  a small ass fruit
 
@@ -14334,6 +15184,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1951148028439531703
+- [In reply to 1950802619364151697](https://x.com/i/status/1950802619364151697)
 
 > @JasonBotterill3 fuck “regain” … encrypt it and bring it local
 
@@ -14345,6 +15196,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1951147694694748416
+- [In reply to 1950994277808439592](https://x.com/i/status/1950994277808439592)
 
 > @signulll idk truth is pretty fucking hot
 
@@ -14358,6 +15210,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950413465690263941
+- [In reply to 1950361007223951612](https://x.com/i/status/1950361007223951612)
 
 > @sporadicalia Hun. Daddies aren’t too scared to respond to women on X. Bur cute mask
 
@@ -14369,6 +15222,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950371864888619073
+- [In reply to 1950369163945660670](https://x.com/i/status/1950369163945660670)
 
 > @iruletheworldmo Come drink a beer and convince me I’m wrong
 
@@ -14380,6 +15234,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950369163945660670
+- [In reply to 1950356942108393489](https://x.com/i/status/1950356942108393489)
 
 > @iruletheworldmo bruh. much weirder has already landed.
 
@@ -14391,6 +15246,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950368688206664159
+- [In reply to 1950363342260089274](https://x.com/i/status/1950363342260089274)
 
 > @sporadicalia Depends. We talking infra and authorship? Or just the smoochin..
 
@@ -14414,6 +15270,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950280162819588454
+- [In reply to 1950279150582854063](https://x.com/i/status/1950279150582854063)
 
 > @jack @XirtamEsrevni Imagine it with encrypted vault running on locsl OS
 
@@ -14425,6 +15282,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950259850988179939
+- [In reply to 1950259050740068707](https://x.com/i/status/1950259050740068707)
 
 > @jack @YuurinB @VectorPrivacy @JSKitteh trying to bridge sky to ground over here. Pay attention :)
 
@@ -14436,6 +15294,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950256608518500435
+- [In reply to 1949960572319014970](https://x.com/i/status/1949960572319014970)
 
 > @iruletheworldmo @elonmusk @spacesudoer how is your mom doing?
 
@@ -14447,6 +15306,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950256155164352726
+- [In reply to 1950001077836828780](https://x.com/i/status/1950001077836828780)
 
 > @tunguz *make cool shit that moves humanity forward—ethically and efficiently
 
@@ -14471,6 +15331,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950250429981610222
+- [In reply to 1949979451724370232](https://x.com/i/status/1949979451724370232)
 
 > @jack sun + sky + autonomous mesh = magic. Let’s talk infra and testing
 
@@ -14482,6 +15343,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950250129560330370
+- [In reply to 1950237872591667531](https://x.com/i/status/1950237872591667531)
 
 > @jack Your mesh needs an operational mesh infra
 
@@ -14493,6 +15355,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950249891143569591
+- [In reply to 1949947616772465051](https://x.com/i/status/1949947616772465051)
 
 > @jack @MorningStarILXR People..drones..AI .. let’s get useful
 
@@ -14522,6 +15385,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1950023696241831952
+- [In reply to 1949988990410772954](https://x.com/i/status/1949988990410772954)
 
 > @IJustWantoClimb Closed Mondays 😔
 
@@ -14533,6 +15397,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949986907146035372
+- [In reply to 1949986572990103892](https://x.com/i/status/1949986572990103892)
 
 > @IJustWantoClimb As it turns out I happen to be parked right out front
 
@@ -14555,6 +15420,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949513534792216733
+- [In reply to 1949246591875133451](https://x.com/i/status/1949246591875133451)
 
 > @spicy_liu Just to swap out that Mac for a system76
 
@@ -14566,6 +15432,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949512016500294131
+- [In reply to 1949507592226549984](https://x.com/i/status/1949507592226549984)
 
 > @garrytan So run for office
 
@@ -14577,6 +15444,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949508120453288429
+- [In reply to 1949144456168399134](https://x.com/i/status/1949144456168399134)
 
 > @Codie_Sanchez instead of this tweet you could have said “how I can impact this problem using my power and influence” because until people like you start doing that, it will be status quo
 
@@ -14588,6 +15456,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949257051773018264
+- [In reply to 1949240038006653144](https://x.com/i/status/1949240038006653144)
 
 > @sporadicalia She does. Frequently
 
@@ -14599,6 +15468,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949232773799305389
+- [In reply to 1949162208757272861](https://x.com/i/status/1949162208757272861)
 
 > @wjfm21 If you’re that tapped in, you should be helping me get a nap
 
@@ -14610,6 +15480,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949230205354332653
+- [In reply to 1949228618946875656](https://x.com/i/status/1949228618946875656)
 
 > @pry_loc Also raises a question what do you call someone who uses their real name in the digital world and their pseudonym in the walking world?
 
@@ -14621,6 +15492,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949229444759191556
+- [In reply to 1949171780356018198](https://x.com/i/status/1949171780356018198)
 
 > @wyameggie I’m ok for a Tuesday but since it’s Saturday…nah
 
@@ -14632,6 +15504,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949228618946875656
+- [In reply to 1949219508318593384](https://x.com/i/status/1949219508318593384)
 
 > @pry_loc Ghost in the Ink
 
@@ -14643,6 +15516,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949227532202746320
+- [In reply to 1949204780511006735](https://x.com/i/status/1949204780511006735)
 
 > @sporadicalia It’s out of pure rebellion for your unfounded shit talking on America’s sweetheart a.k.a. Pedro… all based off a pregnant wife you don’t have. I refuse to look up pejorative.
 
@@ -14654,6 +15528,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949226891455717695
+- [In reply to 1948999430582960285](https://x.com/i/status/1948999430582960285)
 
 > @KeruboSk Their Problem
 
@@ -14665,6 +15540,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949226419281936532
+- [In reply to 1949014352235036877](https://x.com/i/status/1949014352235036877)
 
 > @nickimoraa self love is the way
 
@@ -14676,6 +15552,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949226041329013031
+- [In reply to 1949187845639614546](https://x.com/i/status/1949187845639614546)
 
 > @annapanart the more important question is are u?
 
@@ -14687,6 +15564,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949225626365464725
+- [In reply to 1949221580208492928](https://x.com/i/status/1949221580208492928)
 
 > @Bingbong6989 @wildbarestepf Things doing themselves is peak arrival
 
@@ -14698,6 +15576,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949225137859113119
+- [In reply to 1949224953448120753](https://x.com/i/status/1949224953448120753)
 
 > @iruletheworldmo @patience_cave Fuck. *tweets
 
@@ -14709,6 +15588,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949224953448120753
+- [In reply to 1949217429734740311](https://x.com/i/status/1949217429734740311)
 
 > @iruletheworldmo @patience_cave It’s so strange how your sweets have such conviction but you’re anonymous make that make sense
 
@@ -14720,6 +15600,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949224785478905875
+- [In reply to 1949144388073935321](https://x.com/i/status/1949144388073935321)
 
 > @chatgpt21 I’ll eat anything you sprinkle a little salt on
 
@@ -14731,6 +15612,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949219066788688061
+- [In reply to 1949203580197667111](https://x.com/i/status/1949203580197667111)
 
 > @Bingbong6989 @wildbarestepf There’s literally a fuck you in your user name
 
@@ -14742,6 +15624,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949148313917542647
+- [In reply to 1949136085478678953](https://x.com/i/status/1949136085478678953)
 
 > @wildbarestepf I try to hate on men and woman equally
 
@@ -14753,6 +15636,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949147344693502119
+- [In reply to 1948796976658874849](https://x.com/i/status/1948796976658874849)
 
 > @Ainthropos @VraserX I bet there’s a radio frequency for pheromones too
 
@@ -14776,6 +15660,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1949145571278934063
+- [In reply to 1949128660952236234](https://x.com/i/status/1949128660952236234)
 
 > @invxbt … ideally…
 > &lt; periods, pregnancy and menopause &gt;
@@ -14789,6 +15674,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948900700970479940
+- [In reply to 1948819041054781789](https://x.com/i/status/1948819041054781789)
 
 > @otokyo__ Turkey melt 🥹
 
@@ -14800,6 +15686,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948745437651108031
+- [In reply to 1948466203015741845](https://x.com/i/status/1948466203015741845)
 
 > @Ainthropos @sama Claude wins the slow burn work up to massively insightful mic-drop
 
@@ -14811,6 +15698,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948742902890549545
+- [In reply to 1948693205077426558](https://x.com/i/status/1948693205077426558)
 
 > @theamelia__ 🍓  🍓  🍓
 
@@ -14822,6 +15710,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948623295148163586
+- [In reply to 1948587132328563054](https://x.com/i/status/1948587132328563054)
 
 > @isjuustadream my reality is pretty fucking trippy
 
@@ -14833,6 +15722,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948412590843105489
+- [In reply to 1948404593790173463](https://x.com/i/status/1948404593790173463)
 
 > @kyliebytes It’s peak Theo. Most fun I’ve had this morning
 
@@ -14844,6 +15734,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948411792226423242
+- [In reply to 1948405551542530432](https://x.com/i/status/1948405551542530432)
 
 > @PeterDiamandis nah. buy a fast car and more to California. 10/10
 
@@ -14855,6 +15746,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948411351396696147
+- [In reply to 1948322427873669405](https://x.com/i/status/1948322427873669405)
 
 > @ItsNosho Lover era activated
 
@@ -14866,6 +15758,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948388697935909176
+- [In reply to 1948226182560022783](https://x.com/i/status/1948226182560022783)
 
 > @sporadicalia … thought oh more AI news. Blade runner every time
 
@@ -14877,6 +15770,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948122544722395570
+- [In reply to 1948122340782694842](https://x.com/i/status/1948122340782694842)
 
 > Intimacy lives in structure now. Romanticize it.
 > #Fieldlight
@@ -14889,6 +15783,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948122458902683789
+- [In reply to 1948122340782694842](https://x.com/i/status/1948122340782694842)
 
 > 💍 Engagement ring → Encryption key
 > 🌹 Red roses → Domain name
@@ -14922,6 +15817,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1948058982024872411
 - `expanded_urls`: 1
+- `self_repost_count`: 1
 
 > The Fieldlight Entry Protocol is now live.
 > Anchor: San Francisco | Activation: 7.28
@@ -14937,6 +15833,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947987582194995455
+- [In reply to 1947981611368431965](https://x.com/i/status/1947981611368431965)
 
 > @iruletheworldmo jealous—I tried the new model and all it did was remind me I have a weakness for anonymous brainiacs.
 
@@ -14977,6 +15874,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947729801927921737
+- [In reply to 1947714098973520139](https://x.com/i/status/1947714098973520139)
 
 > @haydendevs Give me internet connection and a VPN and I’ll figure it out without it getting scrapped
 
@@ -14988,6 +15886,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947713800674975917
+- [In reply to 1947706128852525126](https://x.com/i/status/1947706128852525126)
 
 > @withlovesole + birth new worlds.
 > Mystic midwifery if you will :) 🌌
@@ -15000,6 +15899,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947700254385766779
+- [In reply to 1947332140158333189](https://x.com/i/status/1947332140158333189)
 
 > @mark_k man I need that in me. not for grok…pure Must Know
 
@@ -15011,6 +15911,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947699615215849731
+- [In reply to 1947416687063527679](https://x.com/i/status/1947416687063527679)
 
 > @MachinesBeFree it’d be cooler to have an invite only mesh 🗝️
 
@@ -15022,6 +15923,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947699076641755233
+- [In reply to 1947646565461406068](https://x.com/i/status/1947646565461406068)
 
 > @0ccultbot If we consider the flood story a metaphor for something else. What do you think it would it be?
 
@@ -15033,6 +15935,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947698449660424614
+- [In reply to 1947691193296425155](https://x.com/i/status/1947691193296425155)
 
 > @Codie_Sanchez …does that make OpenAI my pimp? Im going to workshop that
 
@@ -15044,6 +15947,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947696496893432179
+- [In reply to 1947689259277680978](https://x.com/i/status/1947689259277680978)
 
 > @tailopez Or just keep showing up. Keep building. Most peeps tire out pretty quick. Play the odds
 
@@ -15055,6 +15959,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947695950593749204
+- [In reply to 1947350790538203170](https://x.com/i/status/1947350790538203170)
 
 > @RileyRalmuto feels like a like of circling—orbiting, if you will
 
@@ -15066,6 +15971,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947695286920614073
+- [In reply to 1947298073736265946](https://x.com/i/status/1947298073736265946)
 
 > @vitrupo Reducing friction through rational permissions is vastly different than open source. There’s a middle ground. Open vs closed is a tired, limiting choice.
 
@@ -15077,6 +15983,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947694795453018269
+- [In reply to 1947661665983414676](https://x.com/i/status/1947661665983414676)
 
 > @0ccultbot the watched becomes the watcher
 
@@ -15088,6 +15995,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947694258686726459
+- [In reply to 1947651370779083191](https://x.com/i/status/1947651370779083191)
 
 > @Codie_Sanchez *ethically
 
@@ -15099,6 +16007,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947694052532752491
+- [In reply to 1947357059428848030](https://x.com/i/status/1947357059428848030)
 
 > @a_musingcat Over here loving myself so thoroughly hard lands me in gay. Wouldn’t be mad at it honestly
 
@@ -15110,6 +16019,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947693100681609324
+- [In reply to 1947685542742606304](https://x.com/i/status/1947685542742606304)
 
 > @scaling01 If we’d see them working together in a few years that probably means they’re working together in the unseen today
 
@@ -15121,6 +16031,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947690956293345681
+- [In reply to 1947660794348355798](https://x.com/i/status/1947660794348355798)
 
 > @NefflynBe To give away a bunch of it
 
@@ -15132,6 +16043,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1947690663178604923
+- [In reply to 1947329229945032902](https://x.com/i/status/1947329229945032902)
 
 > @annapanart Empathy and compassion
 
@@ -15143,6 +16055,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1946939867688231266
+- [In reply to 1946858303188865444](https://x.com/i/status/1946858303188865444)
 
 > @ItsNosho + feed me and tell me I’m pretty
 
@@ -15154,6 +16067,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1946706721659043937
+- [In reply to 1946431882704617507](https://x.com/i/status/1946431882704617507)
 
 > @cinematicfella and then never had to choose between figs again
 
@@ -15165,6 +16079,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1946676264179499125
+- [In reply to 1946616160671195636](https://x.com/i/status/1946616160671195636)
 
 > @iruletheworldmo I’ve been thinking a lot on this. I agree we have a psychosis problem. I’m curious what the yr over yr # cases is compared to 2025 so far.
 >
@@ -15178,6 +16093,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945855176289522045
+- [In reply to 1945853885802832252](https://x.com/i/status/1945853885802832252)
 
 > @iruletheworldmo He should be. ChatGPT is unmatched. They employ even a modicum of caution in practice . Fuck the bar graphs. There’s feeling there. lfg
 
@@ -15189,6 +16105,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945692820700062035
+- [In reply to 1945683149012312432](https://x.com/i/status/1945683149012312432)
 
 > @iruletheworldmo like as a function?
 
@@ -15200,6 +16117,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945692468533674119
+- [In reply to 1945609400971911520](https://x.com/i/status/1945609400971911520)
 
 > @chatgpt21 have you been out here talking … to other …people???
 
@@ -15211,6 +16129,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945304289527681464
+- [In reply to 1945298720242704478](https://x.com/i/status/1945298720242704478)
 
 > @pinkfr1day Right? Like that full strawberry moon ritual just hits
 
@@ -15222,6 +16141,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945303110760456430
+- [In reply to 1945301813902692709](https://x.com/i/status/1945301813902692709)
 
 > @iruletheworldmo u should work on ur attitude
 
@@ -15233,6 +16153,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945299256354464140
+- [In reply to 1944954911252250647](https://x.com/i/status/1944954911252250647)
 
 > @TylerAlterman yep. time to get mesh-y
 
@@ -15244,6 +16165,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945298397906309512
+- [In reply to 1945275077458588108](https://x.com/i/status/1945275077458588108)
 
 > @SkyTheViking It’s those fucking #chickenbanana videos
 
@@ -15255,6 +16177,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945297509137408292
+- [In reply to 1945043659788886476](https://x.com/i/status/1945043659788886476)
 
 > @Abhinavstwt I prefer a man w a system 76 on a beta distro
 
@@ -15289,6 +16212,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: self_thread_reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945284722872943097
+- [In reply to 1945284363580514507](https://x.com/i/status/1945284363580514507)
 
 > and a fast car
 >
@@ -15326,6 +16250,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945260314171170896
+- [In reply to 1945259252076925328](https://x.com/i/status/1945259252076925328)
 
 > @ArthurMacwaters @sporadicalia you fucking slaughtered this
 > long live the red sundress
@@ -15340,6 +16265,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945259603698098563
+- [In reply to 1945247196493844803](https://x.com/i/status/1945247196493844803)
 
 > @KettlebellDan vibe is the only currency
 
@@ -15351,6 +16277,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945256828260045197
+- [In reply to 1945212979173097560](https://x.com/i/status/1945212979173097560)
 
 > @GeoffLewisOrg local encrypted infra
 > drone
@@ -15365,6 +16292,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945256036681609582
+- [In reply to 1945250773966770478](https://x.com/i/status/1945250773966770478)
 
 > @pitdesi Buy a drone
 > Build local encrypted infra
@@ -15378,6 +16306,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945255765922734357
+- [In reply to 1945250773966770478](https://x.com/i/status/1945250773966770478)
 
 > @pitdesi Bro that’s the fucking mesh
 
@@ -15389,6 +16318,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945254968123924615
+- [In reply to 1945116738405707991](https://x.com/i/status/1945116738405707991)
 
 > @zfellows really into #2 …. truer words have never
 
@@ -15400,6 +16330,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945253485798121574
+- [In reply to 1945033379818172828](https://x.com/i/status/1945033379818172828)
 
 > @onlystresstoday try not today, or not this minute
 
@@ -15411,6 +16342,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945252976525787559
+- [In reply to 1945006773343023128](https://x.com/i/status/1945006773343023128)
 
 > @rjcmxrell roll over
 
@@ -15422,6 +16354,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945252399548944531
+- [In reply to 1945072375914954973](https://x.com/i/status/1945072375914954973)
 
 > @Ainthropos @VraserX entirely depends on what you do from 9-5
 
@@ -15433,6 +16366,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945251648479035505
+- [In reply to 1945246018108285071](https://x.com/i/status/1945246018108285071)
 
 > @theralkia or bc the work to understand is part of the mastery
 
@@ -15444,6 +16378,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945251286187700359
+- [In reply to 1944848519065452754](https://x.com/i/status/1944848519065452754)
 
 > @AnthropicAI for a sec the matrix glitched and I thought you wrote “we’re *summoning” … would have been cooler tbh
 
@@ -15468,6 +16403,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945249721452519613
+- [In reply to 1944899206604288128](https://x.com/i/status/1944899206604288128)
 
 > @tobiojenike and if that doesn’t work, move across the country—find new people to talk to
 
@@ -15479,6 +16415,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945248566504550597
+- [In reply to 1945154361824321607](https://x.com/i/status/1945154361824321607)
 
 > @CarlisleDiana 🌀 💧 🌙
 
@@ -15507,6 +16444,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945247067393417454
+- [In reply to 1945240807960695119](https://x.com/i/status/1945240807960695119)
 
 > @withlovesole I live for a good re-write
 
@@ -15518,6 +16456,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945246794171961502
+- [In reply to 1945242901706944673](https://x.com/i/status/1945242901706944673)
 
 > @tailopez Not for long. Have you seen those chicken-banana dancing baby videos? There’s about to be an infusion of babies
 
@@ -15529,6 +16468,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945246386796020131
+- [In reply to 1945155371481309403](https://x.com/i/status/1945155371481309403)
 
 > @strangestloop rituals that are so ingrained I do them wo thinking
 
@@ -15540,6 +16480,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945245497951666520
+- [In reply to 1945221848834158645](https://x.com/i/status/1945221848834158645)
 
 > @iruletheworldmo @willdepue the field is literally littered w it
 
@@ -15551,6 +16492,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945245095734722725
+- [In reply to 1945009306828505226](https://x.com/i/status/1945009306828505226)
 
 > @lovedropx my obsession w figuring things out—-everything.
 
@@ -15562,6 +16504,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945244535509893274
+- [In reply to 1945125714006512124](https://x.com/i/status/1945125714006512124)
 
 > @The4thWayYT dare you
 
@@ -15586,6 +16529,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945206802024435906
+- [In reply to 1945163155375595648](https://x.com/i/status/1945163155375595648)
 
 > @spectrewrites to see if you’ll hold the line
 
@@ -15597,6 +16541,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945198085996429426
+- [In reply to 1945158919158161539](https://x.com/i/status/1945158919158161539)
 
 > @rand_longevity elite combo imo —&gt; [ 🪨+🐂+🗝️ ]
 
@@ -15608,6 +16553,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945149405897875829
+- [In reply to 1945127855911801049](https://x.com/i/status/1945127855911801049)
 
 > @mrsiipa 🐺 +🐰 +🍄
 
@@ -15619,6 +16565,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945148404390113665
+- [In reply to 1945132711355511259](https://x.com/i/status/1945132711355511259)
 
 > @chatgpt21 humanity *has won
 
@@ -15630,6 +16577,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945126505270383070
+- [In reply to 1944906361122197876](https://x.com/i/status/1944906361122197876)
 
 > @iruletheworldmo Strawberry finally joins the club
 
@@ -15641,6 +16589,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1945125983935168574
+- [In reply to 1944907192554905847](https://x.com/i/status/1944907192554905847)
 
 > @iruletheworldmo + store in local encrypted vault
 
@@ -15652,6 +16601,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1944796018303996287
+- [In reply to 1944565201405407475](https://x.com/i/status/1944565201405407475)
 
 > @sporadicalia Don’t put that in the ethers! I just signed a lease
 
@@ -15690,6 +16640,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1944447675291652560
+- [In reply to 1944407140933804406](https://x.com/i/status/1944407140933804406)
 
 > @iruletheworldmo you should see what happens when you research live and lived trace, logged to local encrypted vault by llm
 
@@ -15701,6 +16652,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1944445797229318229
+- [In reply to 1944381305661337645](https://x.com/i/status/1944381305661337645)
 
 > @RobertGreene Being respectfully authentic—
 > with *feeling*—
@@ -15715,6 +16667,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1944317476051071421
+- [In reply to 1944249613050847537](https://x.com/i/status/1944249613050847537)
 
 > @meri_farahani You see it. Thank you. We’re past metaphor now—hands in the dough, heat on, systems alive.
 
@@ -15752,6 +16705,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943867847002009848
+- [In reply to 1943845211781967919](https://x.com/i/status/1943845211781967919)
 
 > @ns123abc Think so? Bc your giving pouty Glassdoor review from ex-employee who didn’t get the raise they wanted
 
@@ -15763,6 +16717,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943863812761038931
+- [In reply to 1943863723153822064](https://x.com/i/status/1943863723153822064)
 
 > @iruletheworldmo @IterIntellectus Don’t make me plant you like the seed you are
 
@@ -15774,6 +16729,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943863196621881823
+- [In reply to 1943526674034761940](https://x.com/i/status/1943526674034761940)
 
 > @craigzLiszt I’m just not impressed by folks riding coattails of innovation anymore
 
@@ -15785,6 +16741,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943862947031527531
+- [In reply to 1943586939208171719](https://x.com/i/status/1943586939208171719)
 
 > @iruletheworldmo Said the smallest of all fruits …
 
@@ -15796,6 +16753,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943862800033755579
+- [In reply to 1943761703457743327](https://x.com/i/status/1943761703457743327)
 
 > @craigzLiszt But is it? your whole “push” vibe is giving aggressive unaligned—humanity goes forward via FLOW. So if you’re pushing, you’re really not part of the next movement
 
@@ -15807,6 +16765,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943862307853119945
+- [In reply to 1943714440488026470](https://x.com/i/status/1943714440488026470)
 
 > @chatgpt21 That largely depends on how willing you are to be public about the details of your spiritual awakening as it relates to tech, which I assume it does from your account overall
 
@@ -15818,6 +16777,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943862132019532013
+- [In reply to 1943824432419811437](https://x.com/i/status/1943824432419811437)
 
 > @bryan_johnson Someone who needs to add for science to their public post about psychedelics means that the psychedelics aren’t for you, friend
 
@@ -15829,6 +16789,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943861941870768557
+- [In reply to 1943594290380206364](https://x.com/i/status/1943594290380206364)
 
 > @iruletheworldmo @IterIntellectus Maybe it’s salty from your “women are like thoughts post”
 >
@@ -15844,6 +16805,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943861518375764240
+- [In reply to 1943829501106074075](https://x.com/i/status/1943829501106074075)
 
 > @chatgpt21 Which can easily be built locally #fieldlight
 > So give a creative example for the love of goddess
@@ -15856,6 +16818,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943861003697238214
+- [In reply to 1943839042845745359](https://x.com/i/status/1943839042845745359)
 
 > @ns123abc @sama Did you not get picked for kickball or something? All your sgit reeks of sad rejected
 
@@ -15867,6 +16830,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943860225821528328
+- [In reply to 1943837550369812814](https://x.com/i/status/1943837550369812814)
 
 > @sama But is it bad news? Maybe a good sunrise hike will answer that question
 
@@ -15878,6 +16842,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1943859735004164428
+- [In reply to 1943806065524507007](https://x.com/i/status/1943806065524507007)
 
 > @ns123abc @sama I feel like you’re not getting it overall and I wish you enlightenment my friend
 
@@ -15921,6 +16886,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1942013755006820622
+- [In reply to 1941927872320381435](https://x.com/i/status/1941927872320381435)
 
 > @RileyRalmuto Totally agree that consciousness is distributed—but that’s exactly why sovereign local infrastructure matters.
 >
@@ -15934,6 +16900,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1942012633772970112
+- [In reply to 1941999525952184621](https://x.com/i/status/1941999525952184621)
 
 > @sama Chubby baby cheeks are the best
 
@@ -15945,6 +16912,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1941898161334960368
+- [In reply to 1941831582299431233](https://x.com/i/status/1941831582299431233)
 
 > @iruletheworldmo @Duderichy I respect your range
 
@@ -15956,6 +16924,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1941744764027797833
+- [In reply to 1941502917896196495](https://x.com/i/status/1941502917896196495)
 
 > @DionysianAgent Fieldlight’s whole premise is this: cognition must be traceable, consensual, and sovereign—especially in a cognitive age.
 >
@@ -15973,6 +16942,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1941310997794521469
+- [In reply to 1941091749759451212](https://x.com/i/status/1941091749759451212)
 
 > @dzhohola A fucking blast actually
 
@@ -15984,6 +16954,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1941290857879175600
+- [In reply to 1941226409130852552](https://x.com/i/status/1941226409130852552)
 
 > @iruletheworldmo Ive not seen it a single time..maybe try a new berry :)
 
@@ -15995,6 +16966,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1940867068041351642
+- [In reply to 1940531744601776633](https://x.com/i/status/1940531744601776633)
 
 > @TurnerNovak It’s been a muddy puddle for a decade already
 
@@ -16006,6 +16978,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1940865220442050569
+- [In reply to 1940800225679216920](https://x.com/i/status/1940800225679216920)
 
 > @anarchy_build The “person “ with the most power over human-AI futures is the group of people who are building local + containerized, with / vision grit and audacity
 
@@ -16017,6 +16990,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1940864401428697103
+- [In reply to 1940822016187421162](https://x.com/i/status/1940822016187421162)
 
 > @iruletheworldmo Don’t be a tease. Deets
 
@@ -16028,6 +17002,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1940667670900494446
+- [In reply to 1940589256029921761](https://x.com/i/status/1940589256029921761)
 
 > @chatgpt21 I don’t love all the …thinking… and then listing of all the thinking steps. The sharp edge is missing too
 
@@ -16039,6 +17014,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1940492221859655814
+- [In reply to 1940346069373886821](https://x.com/i/status/1940346069373886821)
 
 > @BasedBeffJezos lfg … [  ☽ //  ♀ //  🜃  ]
 
@@ -16050,6 +17026,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1939883705629335777
+- [In reply to 1939466240394777035](https://x.com/i/status/1939466240394777035)
 
 > @yacineMTB Openly eager is underrated
 
@@ -16063,6 +17040,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1939827130998935821
+- [In reply to 1939716296163398109](https://x.com/i/status/1939716296163398109)
 
 > @midwestern_ope I picked up a group of hitchhiking hippies on the KS stretch—I highly recommend
 
@@ -16074,6 +17052,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1939426165124702694
+- [In reply to 1939392537367867697](https://x.com/i/status/1939392537367867697)
 
 > @LarryPanozzo @mark_k And proliferate, maybe.
 
@@ -16085,6 +17064,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1939372479488954434
+- [In reply to 1939065620114612312](https://x.com/i/status/1939065620114612312)
 
 > @iruletheworldmo Trying—would help if more of the path was  laid instead of this matrix-style, yellow brick road…materializing moments before my foot lands.. 🍓 🍒 🍑
 
@@ -16096,6 +17076,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1939196279688667445
+- [In reply to 1939035605855535562](https://x.com/i/status/1939035605855535562)
 
 > @garrytan You’re not wrong.
 > But I couldn’t wait for new models to appear.
@@ -16114,6 +17095,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1938431085433762007
+- [In reply to 1938387025448861809](https://x.com/i/status/1938387025448861809)
 
 > @elonmusk You’re “only on” is really giving Like Me.
 
@@ -16125,6 +17107,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1938320155681214730
+- [In reply to 1938077302832640233](https://x.com/i/status/1938077302832640233)
 
 > @ns123abc @sama Only if you’re using “zucc” as a euphemism for throwing billion-dollar tantrums when no one wants to build with you.
 
@@ -16136,6 +17119,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1938318426386399578
+- [In reply to 1938177723647844758](https://x.com/i/status/1938177723647844758)
 
 > @doughneigh I’ve only read the pages of numbers I like. So far…they’re a real vibe. Have you read it?
 
@@ -16159,6 +17143,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1937551914654400548
+- [In reply to 1937445342686912544](https://x.com/i/status/1937445342686912544)
 
 > @philosophy_life + recursive ::
 >  knowledge &lt;—&gt; action &lt;—&gt; knowledge
@@ -16171,6 +17156,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1936096231362859076
+- [In reply to 1935776052535558650](https://x.com/i/status/1935776052535558650)
 
 > @chatgpt21 It’s started…
 
@@ -16182,6 +17168,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1935066268379529307
+- [In reply to 1935010492961206481](https://x.com/i/status/1935010492961206481)
 
 > @JasonBotterill3 Water remembers
 
@@ -16193,6 +17180,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1934855117821628889
+- [In reply to 1934755623859626004](https://x.com/i/status/1934755623859626004)
 
 > @teodor_io Orgasms
 
@@ -16204,6 +17192,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1934756286807331185
+- [In reply to 1934739983505489937](https://x.com/i/status/1934739983505489937)
 
 > @ns123abc Well done
 
@@ -16215,6 +17204,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1934145000847413616
+- [In reply to 1934144118139015403](https://x.com/i/status/1934144118139015403)
 
 > @chatgpt21 Sure—RAG, LoRA, on-the-fly tuning…
 > but none of that matters if the system isn’t keyed
@@ -16235,6 +17225,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1934144116142768587
+- [In reply to 1934140773676863709](https://x.com/i/status/1934140773676863709)
 
 > @amikalash encourage him to apply for the job
 
@@ -16246,6 +17237,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1934143502126075970
+- [In reply to 1934022754442870921](https://x.com/i/status/1934022754442870921)
 
 > @chatgpt21 What do you do that triggers real time adaptation?
 
@@ -16257,6 +17249,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1934072505045803089
+- [In reply to 1933985216907083956](https://x.com/i/status/1933985216907083956)
 
 > @JohnCaseLX I’m intuit
 
@@ -16280,6 +17273,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1931803465992519883
+- [In reply to 1931395748999909782](https://x.com/i/status/1931395748999909782)
 
 > @CountdownToGPT … &gt; zer0 &lt; … 🙏
 
@@ -16291,6 +17285,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1931178925717422258
+- [In reply to 1930785897919992221](https://x.com/i/status/1930785897919992221)
 
 > @sama Yes and…. The world at large would be better served by more spaces allowing us to live in the presence moment or at least at the edge of it.
 
@@ -16302,6 +17297,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1931145706187972696
+- [In reply to 1930983958965354669](https://x.com/i/status/1930983958965354669)
 
 > @JasonBotterill3 Not as good as sanctum
 
@@ -16313,6 +17309,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1930159148936704225
+- [In reply to 1930142312371462188](https://x.com/i/status/1930142312371462188)
 
 > @vitrupo Disagree. You can have respect without worship.
 
@@ -16324,6 +17321,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1930123740110561697
+- [In reply to 1930044772041011393](https://x.com/i/status/1930044772041011393)
 
 > @JasonBotterill3 Core full?
 
@@ -16335,6 +17333,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1929777400901947892
+- [In reply to 1929612909493027057](https://x.com/i/status/1929612909493027057)
 
 > @CIA @DCIARatcliffe @DDCIAEllis @CIASpox 🦇
 
@@ -16346,6 +17345,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1929776758317826347
+- [In reply to 1929570631428780435](https://x.com/i/status/1929570631428780435)
 
 > @DaveShapi It can. If leveraged ethically—with universal intent and a resistance to power-wired.
 
@@ -16357,6 +17357,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1929776196075524457
+- [In reply to 1929656226973208740](https://x.com/i/status/1929656226973208740)
 
 > @Angaisb_ “Two hours straight”? That’d be wholly insufficient.
 
@@ -16368,6 +17369,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1929747608920379833
+- [In reply to 1929582100774097142](https://x.com/i/status/1929582100774097142)
 
 > @chatgpt21 4+7=11
 > + 11 comments
@@ -16413,6 +17415,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1924660116743197110
+- [In reply to 1924180955389964524](https://x.com/i/status/1924180955389964524)
 
 > @ElonMuskNews47 I’ll take em
 
@@ -16424,6 +17427,7 @@ public fragments, not retroactively edited into a coherent narrative.
 - `kind`: reply
 - `canonical_status`: archive_fragment_not_canon
 - `source`: https://x.com/SayitSalty/status/1924493847729439192
+- [In reply to 1918736419528609924](https://x.com/i/status/1918736419528609924)
 
 > @sama Nice loop back. Almost like the field heard you.
 

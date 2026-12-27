@@ -2,15 +2,30 @@
   "schema_version": 2,
   "account_username": "SayitSalty",
   "source_manifest": "archive/twitter/staging/export-manifest.json",
-  "post_count": 3478,
-  "last_archived_post_id": "2119545057850384457",
-  "last_archived_at_utc": "2026-11-08T21:38:15.691000+00:00",
+  "post_count": 3697,
+  "last_archived_post_id": "2136707806292001025",
+  "last_archived_at_utc": "2026-12-26T06:16:53+00:00",
   "publication_mode": "human_review_required",
   "private_data_policy": "excluded_by_architecture",
   "last_publish": {
-    "published_at_utc": "2026-11-10T19:15:59.283491+00:00",
-    "new_public_posts": 114,
-    "provisional_repost_observations": 5,
-    "source_adapter": "public_profile_accessibility"
+    "published_at_utc": "2026-12-27T06:45:46.184619+00:00",
+    "new_public_posts": 219,
+    "provisional_repost_observations": 0,
+    "source_adapter": "official_export_active_latest_edits",
+    "restored_reply_parents": 148
+  },
+  "review": {
+    "status": "approved",
+    "source_adapter": "official_export_active_latest_edits",
+    "export_generated_at_utc": "2026-12-27T01:10:34.895Z",
+    "baseline_commit": "8168779a06fdb96763a23ee53aab59c8873e9523",
+    "new_records": 219,
+    "new_authored_posts_and_replies": 198,
+    "new_reposts": 21,
+    "restored_reply_parents": 148,
+    "superseded_edits_excluded_from_additions": 21,
+    "prior_only_records_retained": 8,
+    "provisional_observations_retained": 106,
+    "approval": "explicit_human_approval"
   }
 }

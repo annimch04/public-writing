@@ -85,6 +85,36 @@ class TwitterSyncTests(unittest.TestCase):
             }
         ]
 
+    def test_edit_chain_stages_only_latest_and_repeat_is_empty(self) -> None:
+        ids = {"editTweetIds": ["101", "102", "103"]}
+        rows = [public_record(str(i)) for i in range(101, 104)]
+        rows[0]["tweet"]["edit_info"] = {"initial": ids}
+        for row in rows[1:]:
+            row["tweet"]["edit_info"] = {"edit": {"editControlInitial": ids}}
+        fresh, report = stage(rows, self.baseline, "SayitSalty")
+        self.assertEqual([r["id"] for r in fresh], ["103"])
+        self.assertEqual(report["superseded_versions_skipped"], 2)
+        self.assertEqual(stage(rows, self.baseline + fresh, "SayitSalty")[0], [])
+        self.assertEqual(stage(rows[:1], [], "SayitSalty")[0], [])
+
+    def test_inconsistent_edit_history_stops_review(self) -> None:
+        for ids in ([], ["102"], ["101", "101"], ["101", ""]):
+            row = public_record("101")
+            row["tweet"]["edit_info"] = {"initial": {"editTweetIds": ids}}
+            with self.assertRaises(ValueError):
+                stage([row], [], "SayitSalty")
+
+    def test_year_page_links_only_valid_reply_ids(self) -> None:
+        from twitter_archive_export import write_year_markdown
+        records = [dict(self.baseline[0], in_reply_to_status_id=p)
+                   for p in ["99", None, "99](invalid)"]]
+        with tempfile.TemporaryDirectory() as temp:
+            write_year_markdown(records, {}, Path(temp))
+            page = (Path(temp) / "2026" / "README.md").read_text()
+            self.assertEqual(page.count("In reply to"), 1)
+            self.assertIn("https://x.com/i/status/99", page)
+            self.assertNotIn("invalid", page)
+
     def test_duplicate_is_skipped_and_new_post_is_staged(self) -> None:
         rows = [public_record("100"), public_record("101")]
         new_records, report = stage(rows, self.baseline, "SayitSalty")

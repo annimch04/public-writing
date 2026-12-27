@@ -53,6 +53,12 @@ python3 tools/twitter_sync.py dry-run \
   --input /path/to/twitter-archive/data/tweets.js
 ```
 
+The incremental review reads the ordered edit IDs when X supplies them. Only
+the last version is eligible for addition. Repeating the review after a merge
+must return zero additions for that export. A malformed chain stops review.
+Earlier records stay intact. Compare reply parents, self-repost links and
+long-form previews separately since the ID check skips existing records.
+
 Before the first run, Safari must allow local page automation:
 
 1. Keep the signed-in `x.com/SayitSalty` profile tab open in Safari.
@@ -187,7 +193,7 @@ These are not review categories. They are outside the architecture.
 
 ## Next Milestones
 
-1. Reconcile provisional repost observations against the next official archive export.
+1. Recheck the three unresolved and one conditional matches from the [December reconciliation](2026-12-27-review.md) when another export arrives.
 2. Run the collector on a daily schedule.
 3. Link archival fragments and recurring self-reposts to essays by theme and provenance over time.
 

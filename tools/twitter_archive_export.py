@@ -319,8 +319,8 @@ def write_year_markdown(records: list[dict[str, Any]], manifest: dict[str, Any],
     index_lines = [
         "# Twitter/X Signal Feed Archive",
         "",
-        "This is a sanitized public export of active Twitter/X posts from the official archive",
-        "and explicitly approved incremental syncs.",
+        "This collection preserves public posts and reposts across dated captures.",
+        "See the [archive guide](README.md) for coverage and counting rules.",
         "It is preserved as primary source material, not as the canonical expression of developed ideas.",
         "",
         "Essays remain the canonical surface. These posts are archival fragments that can be linked",
@@ -371,6 +371,9 @@ def write_year_markdown(records: list[dict[str, Any]], manifest: dict[str, Any],
             ]
             if record.get("tweet_url"):
                 meta.append(f"- `source`: {record.get('tweet_url')}")
+            parent = str(record.get("in_reply_to_status_id") or "")
+            if parent.isascii() and parent.isdigit():
+                meta.append(f"- [In reply to {parent}](https://x.com/i/status/{parent})")
             if record.get("media"):
                 meta.append(f"- `media_references`: {len(record.get('media') or [])}")
             if record.get("urls"):

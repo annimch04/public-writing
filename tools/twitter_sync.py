@@ -482,9 +482,24 @@ def stage(
     seen_input: set[str] = set()
     new_records: list[dict[str, Any]] = []
     duplicate_count = 0
+    superseded = 0
 
     for row in rows:
         record = canonical_record(row, username)
+        # Older versions have their own IDs in an official download. Never
+        # propose a discarded version as another newly published post.
+        edit = parse_tweet(row).get("edit_info")
+        if edit is not None:
+            initial = edit.get("initial") or (edit.get("edit") or {}).get("editControlInitial") or {}
+            ids = initial.get("editTweetIds")
+            if not isinstance(ids, list) or not ids or any(not str(i).isdigit() for i in ids):
+                raise ValueError("Cannot verify the latest edit in the official export.")
+            chain = [str(i) for i in ids]
+            if str(record["id"]) not in chain or len(set(chain)) != len(chain):
+                raise ValueError("Inconsistent post ID in official edit history.")
+            if str(record["id"]) != chain[-1]:
+                superseded += 1
+                continue
         post_id = str(record["id"])
         if post_id in baseline_ids or post_id in seen_input:
             duplicate_count += 1
@@ -501,6 +516,7 @@ def stage(
         "input_records": len(rows),
         "baseline_records": len(baseline),
         "duplicate_records": duplicate_count,
+        "superseded_versions_skipped": superseded,
         "new_public_records": len(new_records),
         "new_kind_counts": dict(Counter(row["kind"] for row in new_records)),
         "baseline_cursor": archive_cursor(baseline),

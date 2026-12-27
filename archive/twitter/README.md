@@ -102,6 +102,6 @@ The website layer should therefore show selected pathways, theme collections, an
 
 ## Current coverage
 
-The November 10, 2026 update preserves 3,478 post/event records plus 106 separately counted public repost observations. The newest collected authored post is dated November 8; Posts, Replies, and Reposts were checked November 10. Media are retained as public references. Public-profile collection does not establish completeness for unavailable posts or exact repost-action dates.
+The [December 27, 2026 review](sync/2026-12-27-review.md) brings the collection to 3,697 distinct records through December 26. The 106 profile observations remain separate. Earlier captures may include prior versions of edited posts or material absent from the latest export.
 
 [September count reconciliation and collection corrections](sync/2026-09-14-review.md#gap-repair--september-14-2026).

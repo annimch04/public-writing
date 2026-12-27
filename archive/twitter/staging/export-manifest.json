@@ -1,31 +1,31 @@
 {
-  "generated_at_utc": "2026-11-10T19:15:59.283491+00:00",
-  "source": "Twitter/X official archive plus approved public-profile incremental sync",
+  "generated_at_utc": "2026-12-27T06:34:24.763617+00:00",
+  "source": "Earlier public captures plus the December 27 official X export. Counts describe cumulative records across captures.",
   "account_username": "SayitSalty",
-  "active_tweets": 3478,
+  "active_tweets": 3697,
   "kind_counts": {
-    "original": 1367,
-    "post": 111,
-    "public_post_unclassified": 229,
+    "original": 1450,
+    "post": 86,
+    "public_post_unclassified": 175,
     "quote": 3,
-    "reply": 1381,
-    "retweet": 94,
-    "self_thread_reply": 293
+    "reply": 1487,
+    "retweet": 115,
+    "self_thread_reply": 381
   },
   "repost_meta": {
-    "canonical_repost_events": 94,
-    "canonical_self_repost_events": 39,
-    "distinct_original_posts_self_reposted": 38,
-    "resolved_self_repost_events": 38,
+    "canonical_repost_events": 115,
+    "canonical_self_repost_events": 48,
+    "distinct_original_posts_self_reposted": 46,
+    "resolved_self_repost_events": 47,
     "ambiguous_self_repost_events": 1,
     "unresolved_self_repost_events": 0,
-    "interpretation": "Self-reposts are preserved as recursive resurfacing: a record of ideas returning, repeating, and gathering meaning across time."
+    "counting_basis": "Distinct repost event IDs across preserved captures. The December export alone contains 111 reposts, including 47 self-reposts. Profile sightings are separate."
   },
   "year_counts": {
-    "2025": 1385,
-    "2026": 2093
+    "2025": 1386,
+    "2026": 2311
   },
-  "media_references": 318,
+  "media_references": 337,
   "excluded_by_policy": [
     "data/deleted-tweets.js",
     "data/deleted-tweet-headers.js",
@@ -47,11 +47,25 @@
   ],
   "canonical_note": "Public posts are archival fragments, not canonical essays.",
   "incremental_sync": {
-    "latest_batch_published_at_utc": "2026-11-10T19:15:59.283491+00:00",
-    "latest_batch_collected_at_utc": null,
-    "latest_batch_new_posts": 114,
-    "source_adapter": "public_profile_accessibility",
+    "latest_batch_published_at_utc": "2026-12-27T06:45:46.184619+00:00",
+    "latest_batch_collected_at_utc": "2026-12-27T01:10:34.895Z",
+    "latest_batch_new_posts": 219,
+    "source_adapter": "official_export_active_latest_edits",
     "approval": "explicit_human_approval",
     "canonical_status": "archive_fragment_not_canon"
+  },
+  "review": {
+    "status": "approved",
+    "source_adapter": "official_export_active_latest_edits",
+    "export_generated_at_utc": "2026-12-27T01:10:34.895Z",
+    "baseline_commit": "8168779a06fdb96763a23ee53aab59c8873e9523",
+    "new_records": 219,
+    "new_authored_posts_and_replies": 198,
+    "new_reposts": 21,
+    "restored_reply_parents": 148,
+    "superseded_edits_excluded_from_additions": 21,
+    "prior_only_records_retained": 8,
+    "provisional_observations_retained": 106,
+    "approval": "explicit_human_approval"
   }
 }
