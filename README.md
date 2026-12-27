@@ -8,6 +8,12 @@ It is separate from Fieldlight Institute. Fieldlight Institute may cite, link, l
 
 Cross-repository works are tracked in the [Institutional Works Register](INSTITUTIONAL-WORKS-REGISTER.md), which distinguishes personal authorship sources, institutionally canonical artifacts, and public reading surfaces.
 
+## Start here
+
+[One Export Is Not an Archive](field-notes-and-signal-work/one-export-is-not-an-archive.md) compares three ChatGPT exports. The newest contained 608 conversations. Combining the three brought the count to 654. Even within a conversation, an alternate branch can disappear from view.
+
+[Run Mella Core’s offline recovery example](https://github.com/fieldlight-institute/mella-core#try-a-complete-example) to see how to test for that loss. It restores a sample project and checks that both branches survived. Recovery can preserve what the sources contain. A branch missing from every source stays missing.
+
 ## Latest publication
 
 [What an Orchard Makes Possible](meaning-power-and-symbolism/what-an-orchard-makes-possible.md) — [Read on Fieldlight](https://fieldlight.com/writing/what-an-orchard-makes-possible/). 2 December 2026.
