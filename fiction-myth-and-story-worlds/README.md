@@ -4,6 +4,10 @@ Fiction, fragments, mythic systems, and story-world architecture.
 
 These pieces are not separate from the Fieldlight system; they are one of the places its symbolic logic becomes narrative, character, image, body, and consequence.
 
+## Illustrated fiction
+
+- [How to Keep a Gardener](./how-to-keep-a-gardener.md) by Anni McHenry and Codex · [Read the book](https://fieldlight.com/writing/how-to-keep-a-gardener/)
+
 ## Migrated Pieces
 
 - [On…](./on-collage/on.md) — a five-part literary collage; [read at Fieldlight](https://fieldlight.com/writing/on/)
