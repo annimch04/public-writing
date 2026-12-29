@@ -6,7 +6,7 @@ These pieces are not separate from the Fieldlight system; they are one of the pl
 
 ## Illustrated fiction
 
-- [How to Keep a Gardener](./how-to-keep-a-gardener.md) by Anni McHenry and Codex · [Read the book](https://fieldlight.com/writing/how-to-keep-a-gardener/)
+- [How to Keep a Gardener](./how-to-keep-a-gardener.md) by Anni McHenry · [Read the book](https://fieldlight.com/writing/how-to-keep-a-gardener/)
 
 ## Migrated Pieces
 

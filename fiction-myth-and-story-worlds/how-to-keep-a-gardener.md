@@ -1,6 +1,6 @@
 ---
 title: How to Keep a Gardener
-authors: [Anni McHenry, Codex]
+authors: [Anni McHenry]
 date: 2026-12-27
 type: illustrated-fiction
 reading_surface: https://fieldlight.com/writing/how-to-keep-a-gardener/
@@ -10,7 +10,7 @@ reading_surface: https://fieldlight.com/writing/how-to-keep-a-gardener/
 
 *A garden fiction*
 
-Anni McHenry and Codex
+Anni McHenry
 
 [Read the illustrated edition at Fieldlight](https://fieldlight.com/writing/how-to-keep-a-gardener/)
 
@@ -696,9 +696,9 @@ Memory, protection and resurrection.
 
 The gardener is fictional. Her world grew from McHenry’s plant inventory, notebooks, photographs and conversations. The plants have supplied their own account.
 
-Story by Anni McHenry and Codex
+Story by Anni McHenry
 
-Book design by Codex
+Writing and design assistance by Codex
 
 Illustrations created with OpenAI image generation
 
